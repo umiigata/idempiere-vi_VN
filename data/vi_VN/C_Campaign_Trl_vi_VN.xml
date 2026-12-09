@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="C_Campaign">
+ <row id="101" trl="Y">
+  <value column="Name" original="Standard">Chuẩn</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="102" trl="Y">
+  <value column="Name" original="Spring Mailer">Thư quảng cáo mùa xuân</value>
+  <value column="Description" original="Brochure Mailing for Spring">Gửi tài liệu quảng cáo mùa xuân</value>
+ </row>
+</idempiereTrl>

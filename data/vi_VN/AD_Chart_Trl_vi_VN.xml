@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_Chart">
+ <row id="50000" trl="Y">
+  <value column="Name" original="My Sales Pipeline">Phễu bán hàng của tôi</value>
+  <value column="Description" original=""/>
+  <value column="DomainLabel" original="Sales Stage">Giai đoạn bán hàng</value>
+  <value column="RangeLabel" original="Value">Giá trị</value>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="My Opportunities by Campaign">Cơ hội của tôi theo chiến dịch</value>
+  <value column="Description" original=""/>
+  <value column="DomainLabel" original="Opportunity">Cơ hội</value>
+  <value column="RangeLabel" original="Campaign">Chiến dịch</value>
+ </row>
+ <row id="50002" trl="Y">
+  <value column="Name" original="Sales YTD">Doanh số từ đầu năm (YTD)</value>
+  <value column="Description" original=""/>
+  <value column="DomainLabel" original="Month">Tháng</value>
+  <value column="RangeLabel" original="Value">Giá trị</value>
+ </row>
+ <row id="50003" trl="Y">
+  <value column="Name" original="My Open Requests">Yêu cầu đang mở của tôi</value>
+  <value column="Description" original=""/>
+  <value column="DomainLabel" original=""/>
+  <value column="RangeLabel" original=""/>
+ </row>
+</idempiereTrl>

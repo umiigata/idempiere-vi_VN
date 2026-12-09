@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_Task">
+ <row id="102" trl="Y">
+  <value column="Name" original="Java Version">Phiên bản Java</value>
+  <value column="Description" original="Displays the version of the default Java VM">Hiển thị phiên bản của máy ảo Java mặc định</value>
+  <value column="Help" original="The java version used by the application might be different.">Phiên bản Java mà ứng dụng sử dụng có thể khác.</value>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Name" original="Database export">Xuất cơ sở dữ liệu</value>
+  <value column="Description" original="Export (save) the database">Xuất (lưu) cơ sở dữ liệu</value>
+  <value column="Help" original="Run this command from the server">Chạy lệnh này từ máy chủ</value>
+ </row>
+ <row id="104" trl="Y">
+  <value column="Name" original="Database transfer">Chuyển cơ sở dữ liệu</value>
+  <value column="Description" original="Transfer the database">Chuyển cơ sở dữ liệu</value>
+  <value column="Help" original="Run this command from the server">Chạy lệnh này từ máy chủ</value>
+ </row>
+</idempiereTrl>

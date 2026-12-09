@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="TestUU">
+ <row uuid="4e148b89-bdd9-48a6-8a8a-7609092f965c" trl="Y">
+  <value column="Name" original="Test Record in System">Bản ghi kiểm thử trong System</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row uuid="8858ecc2-cf1d-405f-987f-793536037e76" trl="Y">
+  <value column="Name" original="Test Record in GardenWorld">Bản ghi kiểm thử trong GardenWorld</value>
+  <value column="Description" original="Lorem ipsum dolor sit amet">Lorem ipsum dolor sit amet</value>
+  <value column="Help" original="consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut">consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut</value>
+ </row>
+</idempiereTrl>

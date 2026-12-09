@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="C_PaymentTerm">
+ <row id="105" trl="Y">
+  <value column="Name" original="Immediate">Ngay lập tức</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="106" trl="Y">
+  <value column="Name" original="2%10 Net 30">2% trong 10 ngày, hạn 30 ngày</value>
+  <value column="Description" original="2% discount if paid in 10 days, net due in 30 days">Chiết khấu 2% nếu thanh toán trong 10 ngày, hạn thanh toán 30 ngày</value>
+  <value column="DocumentNote" original="Payment Term Note: Long Term Contracts are eligible for payment discounts.">Ghi chú điều khoản thanh toán: Hợp đồng dài hạn đủ điều kiện được hưởng chiết khấu thanh toán.</value>
+ </row>
+ <row id="107" trl="Y">
+  <value column="Name" original="30 Days Net">Hạn 30 ngày</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="50% Immediate - 50% in 30 days">50% ngay - 50% trong 30 ngày</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+</idempiereTrl>

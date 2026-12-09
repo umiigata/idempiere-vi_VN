@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="PA_ReportLine">
+ <row id="100" trl="Y">
+  <value column="Name" original="1">1</value>
+  <value column="Description" original="Assets">Tài sản</value>
+ </row>
+ <row id="101" trl="Y">
+  <value column="Name" original="11">11</value>
+  <value column="Description" original="Cash">Tiền mặt</value>
+ </row>
+ <row id="102" trl="Y">
+  <value column="Name" original="12">12</value>
+  <value column="Description" original="Accounts Receivable">Phải thu</value>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Name" original="13">13</value>
+  <value column="Description" original="Investments">Đầu tư tài chính</value>
+ </row>
+ <row id="104" trl="Y">
+  <value column="Name" original="14">14</value>
+  <value column="Description" original="Inventory">Tồn kho</value>
+ </row>
+ <row id="105" trl="Y">
+  <value column="Name" original="15">15</value>
+  <value column="Description" original="Prepaid Expenses, Deposits &amp; Other Current Assets">Chi phí trả trước, ký quỹ &amp; tài sản ngắn hạn khác</value>
+ </row>
+ <row id="106" trl="Y">
+  <value column="Name" original="15_">15_</value>
+  <value column="Description" original="Total Current Assets">Tổng tài sản ngắn hạn</value>
+ </row>
+ <row id="107" trl="Y">
+  <value column="Name" original="16">16</value>
+  <value column="Description" original="Land and Building">Đất đai và nhà cửa</value>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="17">17</value>
+  <value column="Description" original="Furniture, Fixtures &amp; Equipment">Nội thất, thiết bị cố định &amp; máy móc</value>
+ </row>
+ <row id="109" trl="Y">
+  <value column="Name" original="18">18</value>
+  <value column="Description" original="Accumulated Depreciation">Khấu hao lũy kế</value>
+ </row>
+ <row id="110" trl="Y">
+  <value column="Name" original="19">19</value>
+  <value column="Description" original="Other Assets">Tài sản khác</value>
+ </row>
+ <row id="111" trl="Y">
+  <value column="Name" original="19_">19_</value>
+  <value column="Description" original="Fixed and other Assets">Tài sản cố định và tài sản khác</value>
+ </row>
+ <row id="112" trl="Y">
+  <value column="Name" original="2">2</value>
+  <value column="Description" original="Liabilities">Nợ phải trả</value>
+ </row>
+ <row id="113" trl="Y">
+  <value column="Name" original="21">21</value>
+  <value column="Description" original="Accounts Payable">Các khoản phải trả</value>
+ </row>
+ <row id="114" trl="Y">
+  <value column="Name" original="22">22</value>
+  <value column="Description" original="Accrued Expenses">Chi phí phải trả</value>
+ </row>
+ <row id="115" trl="Y">
+  <value column="Name" original="23">23</value>
+  <value column="Description" original="Current Note Payables">Thương phiếu phải trả ngắn hạn</value>
+ </row>
+ <row id="116" trl="Y">
+  <value column="Name" original="24">24</value>
+  <value column="Description" original="Long Term Liabilities">Nợ dài hạn</value>
+ </row>
+ <row id="117" trl="Y">
+  <value column="Name" original="3">3</value>
+  <value column="Description" original="Owner's Equity/Net Worth">Vốn chủ sở hữu/giá trị ròng</value>
+ </row>
+ <row id="118" trl="Y">
+  <value column="Name" original="31">31</value>
+  <value column="Description" original="Capital">Vốn hóa</value>
+ </row>
+ <row id="119" trl="Y">
+  <value column="Name" original="32">32</value>
+  <value column="Description" original="Current Profit &amp; Loss">Lãi lỗ kỳ hiện tại</value>
+ </row>
+ <row id="120" trl="Y">
+  <value column="Name" original="33">33</value>
+  <value column="Description" original="Total Liabilities and Equity">Tổng nợ phải trả và vốn chủ sở hữu</value>
+ </row>
+ <row id="121" trl="Y">
+  <value column="Name" original="1__">1__</value>
+  <value column="Description" original="Toral Assets">Tổng tài sản</value>
+ </row>
+ <row id="122" trl="Y">
+  <value column="Name" original="2__">2__</value>
+  <value column="Description" original="Total Liabilities">Tổng nợ phải trả</value>
+ </row>
+ <row id="123" trl="Y">
+  <value column="Name" original="4">4</value>
+  <value column="Description" original="Sales">Bán hàng</value>
+ </row>
+ <row id="124" trl="Y">
+  <value column="Name" original="49">49</value>
+  <value column="Description" original="Sales Discounts">Chiết khấu bán hàng</value>
+ </row>
+ <row id="125" trl="Y">
+  <value column="Name" original="5">5</value>
+  <value column="Description" original="Cost of Goods Sold">Giá vốn hàng bán</value>
+ </row>
+ <row id="126" trl="Y">
+  <value column="Name" original="55">55</value>
+  <value column="Description" original="Returns">Hàng trả lại</value>
+ </row>
+ <row id="127" trl="Y">
+  <value column="Name" original="56">56</value>
+  <value column="Description" original="Inventory CoGs">Giá vốn hàng tồn kho</value>
+ </row>
+ <row id="128" trl="Y">
+  <value column="Name" original="58">58</value>
+  <value column="Description" original="CoGs Variances">Chênh lệch giá vốn hàng bán</value>
+ </row>
+ <row id="129" trl="Y">
+  <value column="Name" original="59">59</value>
+  <value column="Description" original="CoGS Discounts">Chiết khấu giá vốn hàng bán</value>
+ </row>
+ <row id="130" trl="Y">
+  <value column="Name" original="5_">5_</value>
+  <value column="Description" original="Gross Margin">Biên lợi nhuận gộp</value>
+ </row>
+ <row id="131" trl="Y">
+  <value column="Name" original="60">60</value>
+  <value column="Description" original="Payroll Expense">Chi phí nhân công</value>
+ </row>
+ <row id="132" trl="Y">
+  <value column="Name" original="61">61</value>
+  <value column="Description" original="Occupancy Cost">Chi phí mặt bằng</value>
+ </row>
+ <row id="133" trl="Y">
+  <value column="Name" original="62">62</value>
+  <value column="Description" original="Advertising &amp; Promotion">Quảng cáo và khuyến mãi</value>
+ </row>
+ <row id="134" trl="Y">
+  <value column="Name" original="63">63</value>
+  <value column="Description" original="Telephone and Communication">Điện thoại và liên lạc</value>
+ </row>
+ <row id="135" trl="Y">
+  <value column="Name" original="64">64</value>
+  <value column="Description" original="Professional Services">Dịch vụ chuyên môn</value>
+ </row>
+ <row id="136" trl="Y">
+  <value column="Name" original="65">65</value>
+  <value column="Description" original="Stationary &amp; Supplies">Văn phòng phẩm &amp; vật tư</value>
+ </row>
+ <row id="137" trl="Y">
+  <value column="Name" original="66">66</value>
+  <value column="Description" original="Data Processing Expense">Chi phí xử lý dữ liệu</value>
+ </row>
+ <row id="138" trl="Y">
+  <value column="Name" original="67">67</value>
+  <value column="Description" original="Depreciation Expense">Chi phí khấu hao</value>
+ </row>
+ <row id="139" trl="Y">
+  <value column="Name" original="68">68</value>
+  <value column="Description" original="Travel &amp; Entertainment">Công tác phí và tiếp khách</value>
+ </row>
+ <row id="140" trl="Y">
+  <value column="Name" original="69">69</value>
+  <value column="Description" original="Insurance">Bảo hiểm</value>
+ </row>
+ <row id="141" trl="Y">
+  <value column="Name" original="70">70</value>
+  <value column="Description" original="Payment Processor Costs">Chi phí xử lý thanh toán</value>
+ </row>
+ <row id="142" trl="Y">
+  <value column="Name" original="71">71</value>
+  <value column="Description" original="Dues &amp; Subscriptions">Hội phí và phí thuê bao</value>
+ </row>
+ <row id="143" trl="Y">
+  <value column="Name" original="72">72</value>
+  <value column="Description" original="Office Expense">Chi phí văn phòng</value>
+ </row>
+ <row id="144" trl="Y">
+  <value column="Name" original="73">73</value>
+  <value column="Description" original="Postage &amp; Shipping">Bưu phí và vận chuyển</value>
+ </row>
+ <row id="145" trl="Y">
+  <value column="Name" original="74">74</value>
+  <value column="Description" original="Taxes and Licenses">Thuế và lệ phí giấy phép</value>
+ </row>
+ <row id="146" trl="Y">
+  <value column="Name" original="75">75</value>
+  <value column="Description" original="Education">Đào tạo</value>
+ </row>
+ <row id="147" trl="Y">
+  <value column="Name" original="76">76</value>
+  <value column="Description" original="Equipment Rent">Thuê thiết bị</value>
+ </row>
+ <row id="148" trl="Y">
+  <value column="Name" original="77">77</value>
+  <value column="Description" original="Repairs &amp; Maintenance">Sửa chữa &amp; bảo trì</value>
+ </row>
+ <row id="149" trl="Y">
+  <value column="Name" original="78">78</value>
+  <value column="Description" original="Other Operating Expenses">Chi phí hoạt động khác</value>
+ </row>
+ <row id="150" trl="Y">
+  <value column="Name" original="79">79</value>
+  <value column="Description" original="Default/Suspense Accounts">Tài khoản mặc định/tài khoản treo</value>
+ </row>
+ <row id="151" trl="Y">
+  <value column="Name" original="79_">79_</value>
+  <value column="Description" original="Total Operating Expenses">Tổng chi phí hoạt động</value>
+ </row>
+ <row id="152" trl="Y">
+  <value column="Name" original="79__">79__</value>
+  <value column="Description" original="Operating Income">Lợi nhuận hoạt động</value>
+ </row>
+ <row id="153" trl="Y">
+  <value column="Name" original="80">80</value>
+  <value column="Description" original="Other Income">Thu nhập khác</value>
+ </row>
+ <row id="154" trl="Y">
+  <value column="Name" original="805">805</value>
+  <value column="Description" original="Currency Gain">Lãi chênh lệch tỷ giá</value>
+ </row>
+ <row id="155" trl="Y">
+  <value column="Name" original="82">82</value>
+  <value column="Description" original="Other Expense">Chi phí khác</value>
+ </row>
+ <row id="156" trl="Y">
+  <value column="Name" original="825">825</value>
+  <value column="Description" original="Currency Loss">Lỗ chênh lệch tỷ giá</value>
+ </row>
+ <row id="157" trl="Y">
+  <value column="Name" original="82_">82_</value>
+  <value column="Description" original="Net Income before Tax">Lợi nhuận ròng trước thuế</value>
+ </row>
+ <row id="158" trl="Y">
+  <value column="Name" original="89">89</value>
+  <value column="Description" original="Income Tax &amp; Summary">Thuế thu nhập &amp; tổng hợp</value>
+ </row>
+ <row id="159" trl="Y">
+  <value column="Name" original="89_">89_</value>
+  <value column="Description" original="Net Income">Lợi nhuận ròng</value>
+ </row>
+ <row id="160" trl="Y">
+  <value column="Name" original="4">4</value>
+  <value column="Description" original="Sales">Bán hàng</value>
+ </row>
+ <row id="162" trl="Y">
+  <value column="Name" original="5">5</value>
+  <value column="Description" original="Cost of Goods Sold">Giá vốn hàng bán</value>
+ </row>
+ <row id="167" trl="Y">
+  <value column="Name" original="Gross Margin">Biên lợi nhuận gộp</value>
+  <value column="Description" original="Gross Margin">Biên lợi nhuận gộp</value>
+ </row>
+ <row id="177" trl="Y">
+  <value column="Name" original="6">6</value>
+  <value column="Description" original="6-Expenses">6-Chi phí</value>
+ </row>
+ <row id="188" trl="Y">
+  <value column="Name" original="Total Expenses">Tổng chi phí</value>
+  <value column="Description" original="Total  Expenses">Tổng chi phí</value>
+ </row>
+ <row id="189" trl="Y">
+  <value column="Name" original="Gross Margin less Expenses">Lợi nhuận gộp trừ chi phí</value>
+  <value column="Description" original="Gross Margin less Expenses">Lợi nhuận gộp trừ chi phí</value>
+ </row>
+ <row id="190" trl="Y">
+  <value column="Name" original="80">80</value>
+  <value column="Description" original="Other Income summarized ">Tổng hợp thu nhập khác </value>
+ </row>
+ <row id="192" trl="Y">
+  <value column="Name" original="82">82</value>
+  <value column="Description" original="Other Expense">Chi phí khác</value>
+ </row>
+ <row id="194" trl="Y">
+  <value column="Name" original="Net other income (loss)">Thu nhập (lỗ) khác ròng</value>
+  <value column="Description" original="Net Other Income (loss)">Thu nhập (lỗ) khác ròng</value>
+ </row>
+ <row id="195" trl="Y">
+  <value column="Name" original="89">89</value>
+  <value column="Description" original="Income Tax &amp; Summary">Thuế thu nhập &amp; tổng hợp</value>
+ </row>
+ <row id="196" trl="Y">
+  <value column="Name" original="Net Income">Lợi nhuận ròng</value>
+  <value column="Description" original="Net Income">Lợi nhuận ròng</value>
+ </row>
+ <row id="199" trl="Y">
+  <value column="Name" original="7-Expenses">7-Chi phí</value>
+  <value column="Description" original="Summary of all 7-Expenses">Tổng hợp tất cả chi phí nhóm 7</value>
+ </row>
+ <row id="200" trl="Y">
+  <value column="Name" original="Net Income Before Taxes">Lợi nhuận ròng trước thuế</value>
+  <value column="Description" original="Net Income Before Taxes">Lợi nhuận ròng trước thuế</value>
+ </row>
+ <row id="201" trl="Y">
+  <value column="Name" original="Depreciation Expense summarized">Tổng hợp chi phí khấu hao</value>
+  <value column="Description" original="Depreciation Expense summarized">Tổng hợp chi phí khấu hao</value>
+ </row>
+ <row id="202" trl="Y">
+  <value column="Name" original="Accrued A/P increase">Tăng phải trả tích lũy</value>
+  <value column="Description" original="Accrued A/P increase">Tăng phải trả tích lũy</value>
+ </row>
+ <row id="203" trl="Y">
+  <value column="Name" original="Additions to Cash Flow">Khoản tăng lưu chuyển tiền tệ</value>
+  <value column="Description" original="Additions to Cash Flow">Khoản tăng lưu chuyển tiền tệ</value>
+ </row>
+ <row id="204" trl="Y">
+  <value column="Name" original="Cash Flow sub total">Tổng phụ lưu chuyển tiền tệ</value>
+  <value column="Description" original="Cash Flow sub total">Tổng phụ lưu chuyển tiền tệ</value>
+ </row>
+ <row id="205" trl="Y">
+  <value column="Name" original="Loss on sale of fixed asset">Lỗ thanh lý tài sản cố định</value>
+  <value column="Description" original="Loss on sale of fixed asset">Lỗ thanh lý tài sản cố định</value>
+ </row>
+ <row id="206" trl="Y">
+  <value column="Name" original="Receivables(A/R, loans, taxes) summarized">Tổng hợp phải thu (công nợ, cho vay, thuế)</value>
+  <value column="Description" original="Receivables(A/R, loans, taxes) summarized">Tổng hợp phải thu (công nợ, cho vay, thuế)</value>
+ </row>
+ <row id="207" trl="Y">
+  <value column="Name" original="Inventory summarized">Tổng hợp hàng tồn kho</value>
+  <value column="Description" original="Inventory summarized">Tổng hợp hàng tồn kho</value>
+ </row>
+ <row id="208" trl="Y">
+  <value column="Name" original="Prepayments summarized">Tổng hợp chi phí trả trước</value>
+  <value column="Description" original="Prepayments summarized">Tổng hợp chi phí trả trước</value>
+ </row>
+ <row id="209" trl="Y">
+  <value column="Name" original="Accounts Payable summarized">Tổng hợp các khoản phải trả</value>
+  <value column="Description" original="Accounts Payable summarized">Tổng hợp các khoản phải trả</value>
+ </row>
+ <row id="210" trl="Y">
+  <value column="Name" original="Subtractions to Cash Flow">Khoản giảm lưu chuyển tiền tệ</value>
+  <value column="Description" original="Subtractions to Cash Flow">Khoản giảm lưu chuyển tiền tệ</value>
+ </row>
+ <row id="211" trl="Y">
+  <value column="Name" original="Cash Flow from Operations">Lưu chuyển tiền từ hoạt động kinh doanh</value>
+  <value column="Description" original="Cash Flow from Operations">Lưu chuyển tiền từ hoạt động kinh doanh</value>
+ </row>
+ <row id="212" trl="Y">
+  <value column="Name" original="Investments activities summarized">Tổng hợp hoạt động đầu tư</value>
+  <value column="Description" original="Investments activities summarized">Tổng hợp hoạt động đầu tư</value>
+ </row>
+ <row id="214" trl="Y">
+  <value column="Name" original="Fixed Asset activity summarized">Tổng hợp biến động tài sản cố định</value>
+  <value column="Description" original="Fixed Asset activity summarized">Tổng hợp biến động tài sản cố định</value>
+ </row>
+ <row id="215" trl="Y">
+  <value column="Name" original="Equipment activity summarized">Tổng hợp biến động thiết bị</value>
+  <value column="Description" original="Equipment activity summarized">Tổng hợp biến động thiết bị</value>
+ </row>
+ <row id="216" trl="Y">
+  <value column="Name" original="Net cash from Investment activity">Lưu chuyển tiền thuần từ hoạt động đầu tư</value>
+  <value column="Description" original="Net cash from Investment activity">Lưu chuyển tiền thuần từ hoạt động đầu tư</value>
+ </row>
+ <row id="218" trl="Y">
+  <value column="Name" original="Loss on sale of fixed asset">Lỗ thanh lý tài sản cố định</value>
+  <value column="Description" original="Loss on sale of fixed asset">Lỗ thanh lý tài sản cố định</value>
+ </row>
+ <row id="219" trl="Y">
+  <value column="Name" original="Gain in sale of fixed asset">Lãi thanh lý tài sản cố định</value>
+  <value column="Description" original="Gain in sale of fixed asset">Lãi thanh lý tài sản cố định</value>
+ </row>
+ <row id="220" trl="Y">
+  <value column="Name" original="Net gain on sale of fixed assets">Lãi ròng thanh lý tài sản cố định</value>
+  <value column="Description" original="Net gain  on sale of fixed assets">Lãi ròng thanh lý tài sản cố định</value>
+ </row>
+ <row id="221" trl="Y">
+  <value column="Name" original="Accum. Depreciation summarized">Tổng hợp khấu hao lũy kế</value>
+  <value column="Description" original="Accum. Depreciation summarized">Tổng hợp khấu hao lũy kế</value>
+ </row>
+ <row id="222" trl="Y">
+  <value column="Name" original="Accum. Depreciation summarized for Investments">Tổng hợp khấu hao lũy kế cho đầu tư</value>
+  <value column="Description" original="Accum. Depreciation summarized for Investments">Tổng hợp khấu hao lũy kế cho đầu tư</value>
+ </row>
+ <row id="223" trl="Y">
+  <value column="Name" original="Common Stock summarized">Tổng hợp cổ phiếu phổ thông</value>
+  <value column="Description" original="Common Stock summarized">Tổng hợp cổ phiếu phổ thông</value>
+ </row>
+ <row id="224" trl="Y">
+  <value column="Name" original="Cash Dividends summarized">Tổng hợp cổ tức bằng tiền mặt</value>
+  <value column="Description" original="Cash Dividends summarized">Tổng hợp cổ tức bằng tiền mặt</value>
+ </row>
+ <row id="225" trl="Y">
+  <value column="Name" original="Net cash from financing activity">Lưu chuyển tiền thuần từ hoạt động tài chính</value>
+  <value column="Description" original="Net cash from financing activity">Lưu chuyển tiền thuần từ hoạt động tài chính</value>
+ </row>
+ <row id="226" trl="Y">
+  <value column="Name" original="Cash flow from investing and financing activity">Lưu chuyển tiền từ hoạt động đầu tư và tài chính</value>
+  <value column="Description" original="Cash flow from investing and financing activity">Lưu chuyển tiền từ hoạt động đầu tư và tài chính</value>
+ </row>
+ <row id="227" trl="Y">
+  <value column="Name" original="Net  calculated change in cash">Thay đổi tiền mặt thuần tính toán</value>
+  <value column="Description" original="Net calculated change in cash">Thay đổi tiền mặt thuần tính toán</value>
+ </row>
+ <row id="230" trl="Y">
+  <value column="Name" original="Cash summarized">Tổng hợp tiền mặt</value>
+  <value column="Description" original="Cash summarized">Tổng hợp tiền mặt</value>
+ </row>
+ <row id="231" trl="Y">
+  <value column="Name" original="Amoritization summarized">Tổng hợp khấu hao và phân bổ</value>
+  <value column="Description" original="Amoritization summarized">Tổng hợp khấu hao và phân bổ</value>
+ </row>
+ <row id="232" trl="Y">
+  <value column="Name" original="Uninsured Casualty Loss ">Thiệt hại bất thường không được bảo hiểm </value>
+  <value column="Description" original="Uninsured Casualty Loss">Tổn thất rủi ro không được bảo hiểm</value>
+ </row>
+ <row id="233" trl="Y">
+  <value column="Name" original="Unrealized Loss">Lỗ chưa thực hiện</value>
+  <value column="Description" original="Unrealized Loss">Lỗ chưa thực hiện</value>
+ </row>
+ <row id="234" trl="Y">
+  <value column="Name" original="Capital Loss">Lỗ vốn</value>
+  <value column="Description" original="Capital Loss">Lỗ vốn</value>
+ </row>
+ <row id="235" trl="Y">
+  <value column="Name" original="Unrealized Gain">Lãi chưa thực hiện</value>
+  <value column="Description" original="Unrealized Gain">Lãi chưa thực hiện</value>
+ </row>
+ <row id="236" trl="Y">
+  <value column="Name" original="Fixed Asset Sale Gain">Lãi thanh lý tài sản cố định</value>
+  <value column="Description" original="Fixed Asset Sale Gain">Lãi thanh lý tài sản cố định</value>
+ </row>
+ <row id="237" trl="Y">
+  <value column="Name" original="Currency Balancing summarized">Tổng hợp cân bằng tiền tệ</value>
+  <value column="Description" original="Currency Balancing summarized">Tổng hợp cân bằng tiền tệ</value>
+ </row>
+ <row id="238" trl="Y">
+  <value column="Name" original="Sub total asset changes">Tổng phụ biến động tài sản</value>
+  <value column="Description" original="Sub total asset changes">Tổng phụ biến động tài sản</value>
+ </row>
+ <row id="239" trl="Y">
+  <value column="Name" original="Change in Deposits">Biến động tiền gửi/ký quỹ</value>
+  <value column="Description" original="Change in Deposits">Biến động tiền gửi/ký quỹ</value>
+ </row>
+ <row id="240" trl="Y">
+  <value column="Name" original="Unrealized Gain summarized for total cash flow">Tổng hợp lãi chưa thực hiện cho tổng dòng tiền</value>
+  <value column="Description" original="Unrealized Gain summarized for total cash flow">Tổng hợp lãi chưa thực hiện cho tổng dòng tiền</value>
+ </row>
+ <row id="241" trl="Y">
+  <value column="Name" original="Unrealized Losses summarized for total Cash flow">Tổng hợp lỗ chưa thực hiện cho tổng dòng tiền</value>
+  <value column="Description" original="Unrealized Losses summarized for total Cash flow">Tổng hợp lỗ chưa thực hiện cho tổng dòng tiền</value>
+ </row>
+ <row id="242" trl="Y">
+  <value column="Name" original="Currency Balancing summarized for total Cash flow">Tổng hợp cân bằng tiền tệ cho tổng dòng tiền</value>
+  <value column="Description" original="Unrealized Balancing summarized for total Cash flow">Tổng hợp chênh lệch chưa thực hiện cho tổng dòng tiền</value>
+ </row>
+ <row id="243" trl="Y">
+  <value column="Name" original="Net total effect of change in Direct Exchange rate">Tổng ảnh hưởng ròng do thay đổi tỷ giá trực tiếp</value>
+  <value column="Description" original="Net total effect of change in Direct Exchange rate">Tổng ảnh hưởng ròng do thay đổi tỷ giá trực tiếp</value>
+ </row>
+ <row id="244" trl="Y">
+  <value column="Name" original="Total Net  Cash Flow">Tổng lưu chuyển tiền thuần</value>
+  <value column="Description" original="Total Net  Cash Flow">Tổng lưu chuyển tiền thuần</value>
+ </row>
+</idempiereTrl>

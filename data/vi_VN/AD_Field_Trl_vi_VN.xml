@@ -1,0 +1,1063 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_Field">
+ <row id="1546" trl="Y">
+  <value column="Name" original="Link Column">Cột liên kết</value>
+  <value column="Description" original="Link Column for Multi-Parent tables">Cột liên kết cho bảng nhiều cha</value>
+  <value column="Help" original="The Link Column indicates which column is the primary key for those situations where there is more than one parent.  Only define it, if the table has more than one parent column (e.g. AD_User_Roles).">Cột liên kết chỉ ra cột nào là khóa chính trong trường hợp bảng có nhiều hơn một bảng cha. Chỉ định nghĩa cột này nếu bảng có nhiều hơn một cột cha (ví dụ: AD_User_Roles).</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="2124" trl="Y">
+  <value column="Name" original="Language">Ngôn ngữ</value>
+  <value column="Description" original="Language for this Business Partner if Multi-Language enabled">Ngôn ngữ cho đối tác này nếu bật đa ngôn ngữ</value>
+  <value column="Help" original="The Language identifies the language to use for display and formatting documents. It requires, that on Tenant level, Multi-Lingual documents are selected and that you have created/loaded the language.">Ngôn ngữ xác định ngôn ngữ dùng để hiển thị và định dạng chứng từ. Điều này yêu cầu ở cấp Doanh nghiệp phải bật tùy chọn Chứng từ đa ngôn ngữ và bạn đã tạo/tải ngôn ngữ đó.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="3665" trl="Y">
+  <value column="Name" original="Start Node">Nút bắt đầu</value>
+  <value column="Description" original="Workflow Node, step or process">Nút quy trình, bước hoặc tiến trình</value>
+  <value column="Help" original="The Workflow Node indicates a unique step or process in a Workflow.">Nút quy trình biểu thị một bước hoặc tiến trình duy nhất trong một Quy trình.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="3819" trl="Y">
+  <value column="Name" original="List of Files">Danh sách tệp</value>
+  <value column="Description" original="Where to find the list of files on this attachment">Nơi tìm danh sách tệp trong tệp đính kèm này</value>
+  <value column="Help" original="Where to find the list of files on this attachment, it can be ZIP, XML or in Attachment File">Nơi tìm danh sách tệp trong tệp đính kèm này, có thể ở dạng ZIP, XML hoặc trong Tệp đính kèm</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="4055" trl="Y">
+  <value column="Name" original="Tax Amount">Tiền thuế</value>
+  <value column="Description" original="Tax Amount for Credit Card transaction">Tiền thuế cho giao dịch thẻ tín dụng</value>
+  <value column="Help" original="The Tax Amount displays the total tax amount. The tax amount is only used for credit card processing.">Tiền thuế hiển thị tổng số tiền thuế. Tiền thuế chỉ được dùng cho việc xử lý thẻ tín dụng.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="4121" trl="Y">
+  <value column="Name" original="Account Conversion Date">Ngày quy đổi hạch toán</value>
+  <value column="Description" original="Accounting Conversion Date">Ngày quy đổi kế toán</value>
+  <value column="Help" original="The Accounting Date indicates the date to be used on the General Ledger account entries generated from this document. It is also used for any currency conversion.&#10;The Accounting Date on Bank/Cash Statement Line is used for currency conversion and reporting purposes, the accounting is posted using the header date account.">Ngày hạch toán cho biết ngày được sử dụng cho các bút toán sổ cái tạo ra từ chứng từ này. Ngày này cũng được dùng cho mọi quy đổi tiền tệ.
+Ngày hạch toán trên dòng sao kê ngân hàng/sổ quỹ dùng cho mục đích quy đổi tiền tệ và báo cáo, việc ghi sổ kế toán sử dụng ngày ở phần đầu chứng từ.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="4462" trl="Y">
+  <value column="Name" original="Business Partner / Sales Rep">Đối tác / Nhân viên kinh doanh</value>
+  <value column="Description" original="Identifies a Business Partner (Sales Rep) receiving the Commission">Xác định Đối tác (Nhân viên kinh doanh) nhận hoa hồng</value>
+  <value column="Help" original="The Business Partner should be a vendor and may be a Sales Representative">Đối tác nên là nhà cung cấp và có thể là Nhân viên kinh doanh</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="4725" trl="Y">
+  <value column="Name" original="Acknowledge">Xác nhận đã đọc</value>
+  <value column="Description" original="System Notice acknowledged">Thông báo hệ thống đã được xác nhận</value>
+  <value column="Help" original="The Acknowledged checkbox indicates if this notice does not need to be retained.">Hộp kiểm Xác nhận cho biết thông báo này không cần phải giữ lại nữa.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="4939" trl="Y">
+  <value column="Name" original="Over/Under Payment">Thanh toán thừa/thiếu</value>
+  <value column="Description" original="Over-Payment (unallocated) or Under-Payment (partial payment) Amount">Số tiền thanh toán thừa (chưa phân bổ) hoặc thiếu (thanh toán một phần)</value>
+  <value column="Help" original="Overpayments (negative) are unallocated amounts and allow you to receive money for more than the particular invoice. &#10;Underpayments (positive) is a partial payment for the invoice. You do not write off the unpaid amount.">Thanh toán thừa (số âm) là khoản tiền chưa phân bổ, cho phép bạn thu nhiều hơn giá trị của hóa đơn đó.
+Thanh toán thiếu (số dương) là thanh toán một phần cho hóa đơn. Bạn không xóa nợ phần tiền chưa thanh toán.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="5092" trl="Y">
+  <value column="Name" original="Driving Column">Cột điều khiển</value>
+  <value column="Description" original="Column which controls all tabs in the workbench">Cột điều khiển tất cả các thẻ trong bàn làm việc</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="5899" trl="Y">
+  <value column="Name" original="System Name">Tên hệ thống</value>
+  <value column="Description" original="Name your iDempiere System installation, e.g. Joe Block, Inc.">Đặt tên cho hệ thống iDempiere của bạn, ví dụ: Joe Block, Inc.</value>
+  <value column="Help" original="The name if the system to differentiate support contracts">Tên của hệ thống để phân biệt các hợp đồng hỗ trợ</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="6344" trl="Y">
+  <value column="Name" original="Attribute Set Instance">Bộ thuộc tính cụ thể</value>
+  <value column="Description" original="Product Attribute Values">Giá trị thuộc tính sản phẩm</value>
+  <value column="Help" original="The values of the actual Product Attributes. Product Instance attributes are defined in the actual transactions.">Các giá trị của Thuộc tính sản phẩm thực tế. Thuộc tính phiên bản sản phẩm được xác định trong các giao dịch thực tế.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="8985" trl="Y">
+  <value column="Name" original="Document No">Số chứng từ</value>
+  <value column="Description" original="Document sequence number of the document">Số thứ tự của chứng từ</value>
+  <value column="Help" original='The document number is usually automatically generated by the system and determined by the document type of the document. If the document is not saved, the preliminary number is displayed in "&lt;&gt;".&#10;&#10;If the document type of your document has no automatic document sequence defined, the field is empty if you create a new document. This is for documents which usually have an external number (like vendor invoice).  If you leave the field empty, the system will generate a document number for you. The document sequence used for this fallback number is defined in the "Maintain Sequence" window with the name "DocumentNo_&lt;TableName&gt;", where TableName is the actual name of the table (e.g. C_Order).'>Số chứng từ thường được hệ thống tự động sinh ra và được xác định theo loại chứng từ. Nếu chứng từ chưa được lưu, số tạm sẽ được hiển thị trong dấu "&lt;&gt;".
+
+Nếu loại chứng từ của bạn không thiết lập dãy số chứng từ tự động, trường này sẽ để trống khi bạn tạo chứng từ mới. Điều này áp dụng cho các chứng từ thường dùng số bên ngoài (như hóa đơn mua hàng từ nhà cung cấp). Nếu bạn để trống trường này, hệ thống sẽ tự sinh số chứng từ cho bạn. Dãy số chứng từ dùng cho số dự phòng này được định nghĩa trong cửa sổ "Maintain Sequence" (Quản lý dãy số) với tên "DocumentNo_&lt;TableName&gt;", trong đó TableName là tên thực tế của bảng (VD: C_Order).</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="9615" trl="Y">
+  <value column="Name" original="Representative/Agent">Người đại diện/Đại lý</value>
+  <value column="Description" original="Sales Representative or Company Agent">Nhân viên kinh doanh hoặc đại diện công ty</value>
+  <value column="Help" original="The Sales Representative indicates the Sales Rep for this Region.  Any Sales Rep must be a valid internal user.">Nhân viên kinh doanh cho biết người phụ trách bán hàng cho khu vực này. Mọi nhân viên kinh doanh phải là người dùng nội bộ hợp lệ.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="10089" trl="Y">
+  <value column="Name" original="Wait Time">Thời gian chờ</value>
+  <value column="Description" original="Time in minutes to wait (sleep)">Thời gian chờ tính bằng phút (tạm dừng)</value>
+  <value column="Help" original="Time in minutes to be suspended (sleep).  A value of -1 means to wait and execute after the commit of the workflow transaction.">Thời gian tạm dừng tính bằng phút (ngủ). Giá trị -1 nghĩa là chờ và thực thi sau khi giao dịch của quy trình được xác nhận (commit).</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="10097" trl="Y">
+  <value column="Name" original="Value">Giá trị</value>
+  <value column="Description" original="Condition Value">Giá trị điều kiện</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="10769" trl="Y">
+  <value column="Name" original="Schema Type">Loại lược đồ</value>
+  <value column="Description" original="Type of trade schema calculation">Loại tính toán lược đồ thương mại</value>
+  <value column="Help" original="Type of procedure used to calculate the trade schema percentage">Loại thủ tục dùng để tính tỷ lệ phần trăm của lược đồ thương mại</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="10886" trl="Y">
+  <value column="Name" original="Overwrite Project">Ghi đè dự án</value>
+  <value column="Description" original="Overwrite the account segment Project with the value specified">Ghi đè thành phần tài khoản Dự án bằng giá trị được chỉ định</value>
+  <value column="Help" original="If not overwritten, the value of the original account combination is used. If selected, but not specified, the segment is set to null.">Nếu không ghi đè, giá trị của tổ hợp tài khoản gốc sẽ được sử dụng. Nếu được chọn nhưng không chỉ định giá trị, thành phần này sẽ được đặt thành rỗng.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="11264" trl="Y">
+  <value column="Name" original="Column SQL">SQL của cột</value>
+  <value column="Description" original="Virtual Column (r/o)">Cột ảo (chỉ đọc)</value>
+  <value column="Help" original="You can define virtual columns (not stored in the database). If defined, the Column name is the synonym of the SQL expression defined here. The SQL expression must be valid.&lt;br&gt;&#10;Example: &quot;Updated-Created&quot; would list the age of the entry in days.&lt;br&gt;&#10;It is not recommended to add complex queries in virtual columns as the impact on the database performance can be too expensive.&lt;br&gt;&#10;However, you can use the prefix @SQLFIND= for virtual columns that can be used for queries and reports, they have less impact on the database, but as a field they don't show values.&lt;br&gt;&#10;Additionally, the prefix @SQL= allows to define a virtual UI column, this is calculated on the fly and can use context variables in the query, virtual UI columns are shown in grid just on the current row, they are not searchable, and not shown in reports.">Bạn có thể định nghĩa các cột ảo (không lưu trong cơ sở dữ liệu). Nếu được định nghĩa, tên Cột sẽ là bí danh của biểu thức SQL được khai báo tại đây. Biểu thức SQL phải hợp lệ.&lt;br&gt;
+Ví dụ: "Updated-Created" sẽ liệt kê số ngày tồn tại của bản ghi.&lt;br&gt;
+Không nên thêm các truy vấn phức tạp vào cột ảo vì có thể ảnh hưởng lớn đến hiệu năng cơ sở dữ liệu.&lt;br&gt;
+Tuy nhiên, bạn có thể dùng tiền tố @SQLFIND= cho các cột ảo dùng trong truy vấn và báo cáo; chúng ít ảnh hưởng đến cơ sở dữ liệu hơn, nhưng khi hiển thị dưới dạng trường sẽ không hiện giá trị.&lt;br&gt;
+Ngoài ra, tiền tố @SQL= cho phép định nghĩa cột ảo trên giao diện (UI), được tính toán trực tiếp và có thể dùng biến ngữ cảnh trong truy vấn; cột ảo UI chỉ hiển thị trên lưới ở dòng hiện tại, không thể tìm kiếm và không hiển thị trong báo cáo.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="11799" trl="Y">
+  <value column="Name" original="Attribute Set Instance">Bộ thuộc tính cụ thể</value>
+  <value column="Description" original="Product Attribute Values">Giá trị thuộc tính sản phẩm</value>
+  <value column="Help" original="The values of the actual Product Attributes. Product Instance attributes are defined in the actual transactions.">Các giá trị của Thuộc tính sản phẩm thực tế. Thuộc tính phiên bản sản phẩm được xác định trong các giao dịch thực tế.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="12249" trl="Y">
+  <value column="Name" original="Validation code">Mã kiểm tra hợp lệ</value>
+  <value column="Description" original="Validation Code">Mã kiểm tra hợp lệ</value>
+  <value column="Help" original="The Validation Code displays the date, time and message of the error.&#10;&#10;You can add advanced SQL queries to your searches by filling this field with @SQL=[WHERE CLAUSE].&#10;Do not include the WHERE statement and use Fully qualified SQL statements. F.e:&#10;&#10;@SQL=C_Order.isActive='Y' AND SalesRep_ID=@AD_User_ID@ &#10;&#10;will filter orders by active and where the sales representative is the current user.">Mã kiểm tra hiển thị ngày, giờ và thông báo lỗi.
+
+Bạn có thể thêm truy vấn SQL nâng cao vào tìm kiếm bằng cách nhập vào trường này theo mẫu @SQL=[WHERE CLAUSE].
+Không bao gồm từ khóa WHERE và hãy dùng câu lệnh SQL đầy đủ tên bảng. Ví dụ:
+
+@SQL=C_Order.isActive='Y' AND SalesRep_ID=@AD_User_ID@ 
+
+sẽ lọc các đơn hàng đang hoạt động và có nhân viên kinh doanh là người dùng hiện tại.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="12732" trl="Y">
+  <value column="Name" original="Language">Ngôn ngữ</value>
+  <value column="Description" original="Language for this Business Partner if Multi-Language enabled">Ngôn ngữ cho đối tác này nếu bật đa ngôn ngữ</value>
+  <value column="Help" original="The Language identifies the language to use for display and formatting documents. It requires, that on Tenant level, Multi-Lingual documents are selected and that you have created/loaded the language.">Ngôn ngữ xác định ngôn ngữ dùng để hiển thị và định dạng chứng từ. Điều này yêu cầu ở cấp Doanh nghiệp phải bật tùy chọn Chứng từ đa ngôn ngữ và bạn đã tạo/tải ngôn ngữ đó.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="13179" trl="Y">
+  <value column="Name" original="UserName">Tên đăng nhập</value>
+  <value column="Description" original="UserName / Login to use for login">Tên người dùng / Tên đăng nhập dùng để đăng nhập</value>
+  <value column="Help" original="UserName / Login to use for the login&#10;Email of the responsible person for the system (registered in WebStore)">Tên người dùng / Tên đăng nhập dùng để đăng nhập
+Email của người chịu trách nhiệm về hệ thống (được đăng ký trên WebStore)</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="13424" trl="Y">
+  <value column="Name" original="Mandatory Overwrite">Ghi đè bắt buộc</value>
+  <value column="Description" original="Overwrite Field Mandatory status">Ghi đè trạng thái bắt buộc của trường</value>
+  <value column="Help" original="The field must have a value for the record to be saved to the database.">Trường này phải có giá trị để bản ghi có thể được lưu vào cơ sở dữ liệu.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="13425" trl="Y">
+  <value column="Name" original="Reference Overwrite">Ghi đè tham chiếu</value>
+  <value column="Description" original="System Reference - optional Overwrite">Tham chiếu hệ thống - tùy chọn ghi đè</value>
+  <value column="Help" original="You can overwrite the Display Type, but only use this if you aware of the consequences.">Bạn có thể ghi đè Kiểu hiển thị, nhưng chỉ nên sử dụng nếu bạn nắm rõ các hệ quả.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="13755" trl="Y">
+  <value column="Name" original="Search Key">Mã</value>
+  <value column="Description" original="Search key for the record in the format required">Mã tìm kiếm cho bản ghi theo định dạng yêu cầu</value>
+  <value column="Help" original="7 bit lower case alpha numeric - max length 8 - can be used for operating system names.">Chữ cái thường và số 7-bit - độ dài tối đa 8 - có thể dùng cho tên hệ điều hành.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50066" trl="Y">
+  <value column="Name" original="AD_Package_Exp_ID">AD_Package_Exp_ID</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50067" trl="Y">
+  <value column="Name" original="Processed">Đã xử lý</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50068" trl="Y">
+  <value column="Name" original="IsActive">Hoạt động</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50069" trl="Y">
+  <value column="Name" original="Tenant">Doanh nghiệp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50070" trl="Y">
+  <value column="Name" original="Organization">Đơn vị</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50071" trl="Y">
+  <value column="Name" original="Name of Package">Tên gói</value>
+  <value column="Description" original="Name of Package">Tên gói</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50075" trl="Y">
+  <value column="Name" original="Creation Directory">Thư mục tạo</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50076" trl="Y">
+  <value column="Name" original="Created By">Người tạo</value>
+  <value column="Description" original="User who created the package">Người dùng đã tạo gói</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50077" trl="Y">
+  <value column="Name" original="Create Date">Ngày tạo</value>
+  <value column="Description" original="Date when Package was created">Ngày tạo gói</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50080" trl="Y">
+  <value column="Name" original="Processed By">Người xử lý</value>
+  <value column="Description" original="User who Processed the package">Người dùng đã xử lý gói</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50081" trl="Y">
+  <value column="Name" original="Processed Date">Ngày xử lý</value>
+  <value column="Description" original="Date when the package was processed">Ngày gói được xử lý</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50082" trl="Y">
+  <value column="Name" original="Description of Package">Mô tả gói</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50085" trl="Y">
+  <value column="Name" original="Export Package">Xuất gói</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50086" trl="Y">
+  <value column="Name" original="AD_Package_Exp_Detail_ID">AD_Package_Exp_Detail_ID</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50087" trl="Y">
+  <value column="Name" original="Item Name">Tên mục</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50088" trl="Y">
+  <value column="Name" original="Processing">Đang xử lý</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50089" trl="Y">
+  <value column="Name" original="IsActive">Hoạt động</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50090" trl="Y">
+  <value column="Name" original="Processed">Đã xử lý</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50091" trl="Y">
+  <value column="Name" original="Package Build ID">ID bản dựng gói</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50092" trl="Y">
+  <value column="Name" original="Tenant">Doanh nghiệp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50093" trl="Y">
+  <value column="Name" original="Organization">Đơn vị</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50096" trl="Y">
+  <value column="Name" original="Type">Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50097" trl="Y">
+  <value column="Name" original="Menu">Menu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50099" trl="Y">
+  <value column="Name" original="Source File Directory">Thư mục tệp nguồn</value>
+  <value column="Description" original="Current location of source file">Vị trí hiện tại của tệp nguồn</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50103" trl="Y">
+  <value column="Name" original="Table">Bảng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50108" trl="Y">
+  <value column="Name" original="Form">Biểu mẫu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50109" trl="Y">
+  <value column="Name" original="Process">Tiến trình</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50110" trl="Y">
+  <value column="Name" original="Workflow">Quy trình</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50117" trl="Y">
+  <value column="Name" original="Notes">Ghi chú</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="50166" trl="Y">
+  <value column="Name" original="Configured Value">Giá trị cấu hình</value>
+  <value column="Description" original="Value for the configuration key">Giá trị cho khóa cấu hình</value>
+  <value column="Help" original="You can check the valid variables and values at http://wiki.idempiere.org/en/System_Configurator_(Window_ID-50006)">Bạn có thể kiểm tra các biến và giá trị hợp lệ tại http://wiki.idempiere.org/en/System_Configurator_(Window_ID-50006)</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53360" trl="Y">
+  <value column="Name" original="Value">Giá trị</value>
+  <value column="Description" original="Condition Value">Giá trị điều kiện</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53375" trl="Y">
+  <value column="Name" original="Resource">Nguồn lực</value>
+  <value column="Description" original="Resource">Nguồn lực</value>
+  <value column="Help" original="Select the manufacturing resource (previously defined) where you want to execute the operation. For the product costing, the Resource rate is taken from the cost element introduced in the window Product Costing.">Chọn nguồn lực sản xuất (đã định nghĩa trước đó) nơi bạn muốn thực hiện công đoạn. Để tính giá thành sản phẩm, đơn giá nguồn lực được lấy từ thành phần chi phí đã nhập trong cửa sổ Tính giá thành sản phẩm.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53378" trl="Y">
+  <value column="Name" original="Business Partner ">Đối tác </value>
+  <value column="Description" original="Identifies a Business Partner to Subcontrating">Xác định Đối tác gia công ngoài</value>
+  <value column="Help" original="A Business Partner is anyone with whom you transact.  This can include Vendor, Customer, Employee or Salesperson">Đối tác là bất kỳ bên nào mà bạn thực hiện giao dịch cùng. Đối tượng này có thể bao gồm Nhà cung cấp, Khách hàng, Nhân viên hoặc Nhân viên kinh doanh</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53380" trl="Y">
+  <value column="Name" original="Valid from">Hiệu lực từ</value>
+  <value column="Description" original="Valid from including this date (first day)">Có hiệu lực từ ngày này (bao gồm ngày đầu tiên)</value>
+  <value column="Help" original="The Valid From date indicates the first day of a date range.&#10;When you enter dates in the fields Valid From - To we give the the period of time where this operation will have to be considered for the elaboration of the product.">Ngày Hiệu lực từ cho biết ngày đầu tiên của khoảng thời gian.
+Khi bạn nhập ngày vào các trường Hiệu lực từ - đến, bạn xác định khoảng thời gian mà công đoạn này cần được xem xét để chế tạo sản phẩm.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53381" trl="Y">
+  <value column="Name" original="Valid to">Hiệu lực đến</value>
+  <value column="Description" original="Valid to including this date (last day)">Có hiệu lực đến ngày này (bao gồm ngày cuối cùng)</value>
+  <value column="Help" original="The Valid To date indicates the last day of a date range&#10;When you enter dates in the fields Valid From - To we give the the period of time where this operation will have to be considered for the elaboration of the product.">Ngày Hiệu lực đến cho biết ngày cuối cùng của khoảng thời gian.
+Khi bạn nhập ngày vào các trường Hiệu lực từ - đến, bạn xác định khoảng thời gian mà công đoạn này cần được xem xét để chế tạo sản phẩm.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53449" trl="Y">
+  <value column="Name" original="Start Node">Nút bắt đầu</value>
+  <value column="Description" original="Workflow Node step or process">Bước hoặc tiến trình của nút quy trình</value>
+  <value column="Help" original="The Workflow Node indicates a unique step or process in a Workflow.">Nút quy trình biểu thị một bước hoặc tiến trình duy nhất trong một Quy trình.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53480" trl="Y">
+  <value column="Name" original="Copy BOM Lines From">Sao chép dòng BOM từ</value>
+  <value column="Description" original="Copy BOM Lines from an existing BOM">Sao chép các dòng BOM từ một BOM hiện có</value>
+  <value column="Help" original="Copy BOM Lines from an existing BOM. The BOM being copied to, must not have any existing BOM Lines.">Sao chép các dòng BOM từ một BOM hiện có. BOM đích được sao chép tới không được có sẵn bất kỳ dòng BOM nào.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53490" trl="Y">
+  <value column="Name" original="Valid from">Hiệu lực từ</value>
+  <value column="Description" original="Valid from including this date (first day)">Có hiệu lực từ ngày này (bao gồm ngày đầu tiên)</value>
+  <value column="Help" original="The Valid From date indicates the first day of a date range&#10;&#10;The Valid From and Valid To dates indicate the valid time period to use the BOM in a Manufacturing Order.">Ngày Hiệu lực từ cho biết ngày đầu tiên của khoảng thời gian.
+
+Các ngày Hiệu lực từ và Hiệu lực đến cho biết khoảng thời gian hợp lệ để sử dụng BOM trong Lệnh sản xuất.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53512" trl="Y">
+  <value column="Name" original="Warehouse">Kho</value>
+  <value column="Description" original="Storage Warehouse and Service Point">Kho lưu trữ và điểm dịch vụ</value>
+  <value column="Help" original="The Warehouse identifies a unique Warehouse where products are stored or Services are provided.&#10;&#10;Warehouse place where you locate and control the products">Kho xác định một kho duy nhất nơi lưu trữ sản phẩm hoặc cung cấp dịch vụ.
+
+Kho là nơi bạn sắp xếp vị trí và kiểm soát sản phẩm.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53513" trl="Y">
+  <value column="Name" original="Resource">Nguồn lực</value>
+  <value column="Description" original="Resource">Nguồn lực</value>
+  <value column="Help" original="A manufacturing resource is a place where a product will be made.">Nguồn lực sản xuất là nơi sản phẩm sẽ được chế tạo.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53517" trl="Y">
+  <value column="Name" original="BOM &amp; Formula">BOM &amp; Công thức</value>
+  <value column="Description" original=""/>
+  <value column="Help" original="The name BOM/Formula that you introduce in this window will be considered the default BOM to produce the product in this Organization-Plant-Warehouse. If you do not fill this field the default BOM &amp; Formula for the entity will be the BOM/Formula which has the same name as the product.">Tên BOM/Công thức mà bạn nhập trong cửa sổ này sẽ được coi là BOM mặc định để sản xuất sản phẩm tại Đơn vị-Nhà máy-Kho này. Nếu bạn không điền trường này, BOM &amp; Công thức mặc định cho thực thể sẽ là BOM/Công thức có cùng tên với sản phẩm.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53518" trl="Y">
+  <value column="Name" original="Workflow">Quy trình</value>
+  <value column="Description" original="Workflow or combination of tasks">Quy trình hoặc tổ hợp các tác vụ</value>
+  <value column="Help" original="The Workflow field identifies a unique Workflow in the system.&#10;&#10;The Workflow you introduce in this window will be considered the default Workflow to produce the product in this Organization-Plant-Warehouse. If you do not fill this field the default Workflow for the entity will be the Workflow with the same name as the product.">Trường Quy trình xác định một Quy trình duy nhất trong hệ thống.
+
+Quy trình bạn nhập trong cửa sổ này sẽ được coi là Quy trình mặc định để sản xuất sản phẩm tại Đơn vị-Nhà máy-Kho này. Nếu bạn không điền trường này, Quy trình mặc định cho thực thể sẽ là Quy trình có cùng tên với sản phẩm.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53523" trl="Y">
+  <value column="Name" original="Promised Delivery Time">Thời gian giao hàng cam kết</value>
+  <value column="Description" original="Promised days between order and delivery">Số ngày cam kết từ lúc đặt hàng đến khi giao hàng</value>
+  <value column="Help" original="The Promised Delivery Time indicates the number of days between the order date and the date that delivery was promised.&#10;&#10;You must enter the average number of days to receive the product in the warehouse since you approve the requisition or manufacturing order until you receive the material in the warehouse . If the product is bought you must register the calendar days required since you make the PO until you receive the material in the warehouse. If the product is manufactured in your plant you must register the number of working days since you release the MO until you receive the material in the warehouse.">Thời gian giao hàng cam kết cho biết số ngày giữa ngày đặt hàng và ngày cam kết giao hàng.
+
+Bạn phải nhập số ngày trung bình để nhận sản phẩm vào kho kể từ khi phê duyệt yêu cầu mua hàng hoặc lệnh sản xuất cho đến khi nhập nguyên vật liệu vào kho. Nếu sản phẩm được mua ngoài, bạn phải ghi nhận số ngày theo lịch cần thiết từ khi lập đơn mua hàng (PO) đến khi nhập hàng vào kho. Nếu sản phẩm được sản xuất tại nhà máy của bạn, bạn phải ghi nhận số ngày làm việc kể từ khi phát hành lệnh sản xuất (MO) đến khi nhập thành phẩm vào kho.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53533" trl="Y">
+  <value column="Name" original="Working Time">Thời gian làm việc</value>
+  <value column="Description" original="Workflow Simulation Execution Time">Thời gian thực thi mô phỏng quy trình</value>
+  <value column="Help" original="Amount of time the performer of the activity needs to perform the task in Duration Unit&#10;&#10;In the field Working Time you enter the accumulated time (using the Promising Delivery Time) in the critical path of the BOM for this product. It is the required time to produce the product as if you would not have any component on hand.">Khoảng thời gian người thực hiện hoạt động cần để hoàn thành công việc tính theo Đơn vị thời lượng
+
+Tại trường Thời gian làm việc, bạn nhập tổng thời gian tích lũy (theo Thời gian giao hàng cam kết) trên đường găng của định mức nguyên vật liệu (BOM) cho sản phẩm này. Đây là thời gian cần thiết để sản xuất sản phẩm trong trường hợp không có sẵn thành phần nào trong kho.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53653" trl="Y">
+  <value column="Name" original="Acknowledge">Xác nhận đã đọc</value>
+  <value column="Description" original="System Notice acknowledged">Thông báo hệ thống đã được xác nhận</value>
+  <value column="Help" original="The Acknowledged checkbox indicates if this notice does not need to be retained.">Hộp kiểm Xác nhận cho biết thông báo này không cần phải giữ lại nữa.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53742" trl="Y">
+  <value column="Name" original="Accumulated Qty">Số lượng lũy kế</value>
+  <value column="Description" original="Total Quantity">Tổng số lượng</value>
+  <value column="Help" original="Sum of the quantities&#10;&#10;This field shows the sum of the quantities of the product that have had movements.">Tổng số lượng
+
+Trường này hiển thị tổng số lượng của sản phẩm đã phát sinh giao dịch nhập xuất.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53744" trl="Y">
+  <value column="Name" original="Accumulated Amt">Số tiền lũy kế</value>
+  <value column="Description" original="Total Amount">Tổng số tiền</value>
+  <value column="Help" original="Sum of all amounts&#10;&#10;This field shows the sum of the amounts of the product that have had movements.">Tổng tất cả số tiền
+
+Trường này hiển thị tổng số tiền của sản phẩm đã phát sinh giao dịch nhập xuất.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="53904" trl="Y">
+  <value column="Name" original="Version No">Số phiên bản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="54035" trl="Y">
+  <value column="Name" original="Ordered Quantity">Số lượng đã đặt</value>
+  <value column="Description" original="Ordered Quantity">Số lượng đã đặt</value>
+  <value column="Help" original="The Ordered Quantity indicates the quantity of a product that was ordered.">Số lượng đã đặt cho biết số lượng của một sản phẩm đã được đặt hàng.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="54038" trl="Y">
+  <value column="Name" original="Instance">Bản thể</value>
+  <value column="Description" original="Product Attribute Set Instance">Bộ thuộc tính cụ thể của sản phẩm</value>
+  <value column="Help" original="The values of the actual Product Attribute Instances.  The product level attributes are defined on Product level.">Các giá trị của bộ thuộc tính cụ thể thực tế của sản phẩm. Các thuộc tính dùng chung được thiết lập ở cấp sản phẩm.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="54039" trl="Y">
+  <value column="Name" original="Instance To">Đến bản thể</value>
+  <value column="Description" original="Target Product Attribute Set Instance">Bộ thuộc tính cụ thể của sản phẩm đích</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="54133" trl="Y">
+  <value column="Name" original="Resource/Plant">Nguồn lực/Nhà máy</value>
+  <value column="Description" original="Resource/Plant">Nguồn lực/Nhà máy</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="54139" trl="Y">
+  <value column="Name" original="Date Ordered">Ngày đặt hàng</value>
+  <value column="Description" original="Date of Order">Ngày của đơn hàng</value>
+  <value column="Help" original="Indicates the Date an item was ordered.&#10;Date Ordered is the date when the order was generated. If the MO is created manually the default date ordered is the system date. If the MO was generated by MRP the default date ordered is the day of the MRP process.">Cho biết ngày một mặt hàng được đặt.
+Ngày đặt hàng là ngày lệnh được tạo. Nếu lệnh sản xuất (MO) được tạo thủ công, ngày đặt hàng mặc định là ngày hệ thống. Nếu MO được tạo bởi MRP, ngày đặt hàng mặc định là ngày chạy tiến trình MRP.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="54140" trl="Y">
+  <value column="Name" original="Date Promised">Ngày hẹn giao</value>
+  <value column="Description" original="Date Order was promised">Ngày cam kết giao đơn hàng</value>
+  <value column="Help" original="The Date Promised indicates the date, if any, that an Order was promised for.&#10;Date Promised Is the date we commit to give the order to the warehouse. If the MO is created manually the default date promised is the system date. If the MO was generated by MRP this date is filled automatically using its algorithm calculation.">Ngày cam kết cho biết ngày cam kết giao hàng cho đơn hoặc lệnh (nếu có).
+Ngày cam kết là ngày cam kết giao thành phẩm của lệnh cho kho. Nếu lệnh sản xuất (MO) được tạo thủ công, ngày cam kết mặc định là ngày hệ thống. Nếu MO được tạo bởi MRP, ngày này được điền tự động theo thuật toán tính toán của MRP.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="54145" trl="Y">
+  <value column="Name" original="Date Start">Ngày bắt đầu</value>
+  <value column="Description" original="Indicate the real date to start">Cho biết ngày bắt đầu thực tế</value>
+  <value column="Help" original="It is the date when the first manufacturing order movement is reported, this movement can be an inventory or labor movement.">Đây là ngày ghi nhận giao dịch đầu tiên của lệnh sản xuất, giao dịch này có thể là giao dịch tồn kho hoặc nhân công.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="54146" trl="Y">
+  <value column="Name" original="Finish Date">Ngày kết thúc</value>
+  <value column="Description" original="Finish or (planned) completion date">Ngày kết thúc hoặc ngày hoàn thành (dự kiến)</value>
+  <value column="Help" original="The finish date is used to indicate when the project is expected to be completed or has been completed.&#10;&#10;To Manufacturing Order is the date when the last manufacturing order movement is reported, It is the closing order date.">Ngày kết thúc được dùng để cho biết thời điểm dự án dự kiến hoàn thành hoặc đã hoàn thành.
+
+Đối với Lệnh sản xuất, đây là ngày ghi nhận giao dịch cuối cùng của lệnh sản xuất, tức là ngày đóng lệnh.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="54196" trl="Y">
+  <value column="Name" original="Company Agent">Đại diện công ty</value>
+  <value column="Description" original="Company Agent">Đại diện công ty</value>
+  <value column="Help" original="Company Agent to Distribution Order">Nhân viên phụ trách của công ty cho Lệnh điều chuyển</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="54205" trl="Y">
+  <value column="Name" original="Transit Warehouse">Kho trung chuyển</value>
+  <value column="Description" original="Storage Warehouse and Service Point">Kho lưu trữ và điểm dịch vụ</value>
+  <value column="Help" original="The Warehouse identifies a unique Warehouse where products are stored or Services are provided.">Kho xác định một kho duy nhất nơi lưu trữ sản phẩm hoặc cung cấp dịch vụ.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="54381" trl="Y">
+  <value column="Name" original="Target Warehouse">Kho đích</value>
+  <value column="Description" original="Target Warehouse and Service Point">Kho đích và điểm dịch vụ</value>
+  <value column="Help" original="The Warehouse identifies a unique Warehouse where products are stored or Services are provided.">Kho xác định một kho duy nhất nơi lưu trữ sản phẩm hoặc cung cấp dịch vụ.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="55187" trl="Y">
+  <value column="Name" original="Create from a Window">Tạo từ cửa sổ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56011" trl="Y">
+  <value column="Name" original="Current Period">Kỳ hiện tại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56190" trl="Y">
+  <value column="Name" original="Period 1 %">Kỳ 1 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56191" trl="Y">
+  <value column="Name" original="Period 2 %">Kỳ 2 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56192" trl="Y">
+  <value column="Name" original="Period 3 %">Kỳ 3 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56193" trl="Y">
+  <value column="Name" original="Period 4 %">Kỳ 4 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56194" trl="Y">
+  <value column="Name" original="Period 5 %">Kỳ 5 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56195" trl="Y">
+  <value column="Name" original="Period 6 %">Kỳ 6 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56196" trl="Y">
+  <value column="Name" original="Period 7 %">Kỳ 7 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56197" trl="Y">
+  <value column="Name" original="Period 8 %">Kỳ 8 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56198" trl="Y">
+  <value column="Name" original="Period 9 %">Kỳ 9 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56199" trl="Y">
+  <value column="Name" original="Period 10 %">Kỳ 10 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56200" trl="Y">
+  <value column="Name" original="Period 11 %">Kỳ 11 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56201" trl="Y">
+  <value column="Name" original="Period 12 %">Kỳ 12 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56202" trl="Y">
+  <value column="Name" original="Period 13 %">Kỳ 13 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56203" trl="Y">
+  <value column="Name" original="Period 14 %">Kỳ 14 %</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56207" trl="Y">
+  <value column="Name" original="Script">Tập lệnh (Script)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56210" trl="Y">
+  <value column="Name" original="Name">Tên</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="56710" trl="Y">
+  <value column="Name" original="Query">Truy vấn</value>
+  <value column="Description" original="SQL query or where clause">Truy vấn SQL hoặc mệnh đề WHERE</value>
+  <value column="Help" original="SELECT SQL query for Query search type, where clause (without the WHERE keyword) for other search type">Câu truy vấn SQL SELECT cho loại tìm kiếm Truy vấn, hoặc mệnh đề điều kiện (không có từ khóa WHERE) cho các loại tìm kiếm khác</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="57331" trl="Y">
+  <value column="Name" original="Acknowledge">Xác nhận đã đọc</value>
+  <value column="Description" original="System Notice acknowledged">Thông báo hệ thống đã được xác nhận</value>
+  <value column="Help" original="The Acknowledged checkbox indicates if this notice does not need to be retained.">Hộp kiểm Xác nhận cho biết thông báo này không cần phải giữ lại nữa.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="57761" trl="Y">
+  <value column="Name" original="Customer Return">Khách hàng trả hàng</value>
+  <value column="Description" original="Customer Return Document">Chứng từ khách hàng trả hàng</value>
+  <value column="Help" original="The Customer Return">Chứng từ khách hàng trả hàng</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="57900" trl="Y">
+  <value column="Name" original="Return to Vendor">Trả hàng cho nhà cung cấp</value>
+  <value column="Description" original="Return to Vendor Document">Chứng từ trả hàng cho nhà cung cấp</value>
+  <value column="Help" original="The Return to Vendor">Chứng từ trả hàng cho nhà cung cấp</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="57987" trl="Y">
+  <value column="Name" original="Search Key">Mã</value>
+  <value column="Description" original="Search key for the record in the format required">Mã tìm kiếm cho bản ghi theo định dạng yêu cầu</value>
+  <value column="Help" original="7 bit lower case alpha numeric - max length 8 - can be used for operating system names.">Chữ cái thường và số 7-bit - độ dài tối đa 8 - có thể dùng cho tên hệ điều hành.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="58101" trl="Y">
+  <value column="Name" original="Copy BOM Lines From">Sao chép dòng BOM từ</value>
+  <value column="Description" original="Copy BOM Lines from an existing BOM">Sao chép các dòng BOM từ một BOM hiện có</value>
+  <value column="Help" original="Copy BOM Lines from an existing BOM. The BOM being copied to, must not have any existing BOM Lines.">Sao chép các dòng BOM từ một BOM hiện có. BOM đích được sao chép tới không được có sẵn bất kỳ dòng BOM nào.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="58114" trl="Y">
+  <value column="Name" original="Valid from">Hiệu lực từ</value>
+  <value column="Description" original="Valid from including this date (first day)">Có hiệu lực từ ngày này (bao gồm ngày đầu tiên)</value>
+  <value column="Help" original="The Valid From date indicates the first day of a date range&#10;&#10;The Valid From and Valid To dates indicate the valid time period to use the BOM in a Manufacturing Order.">Ngày Hiệu lực từ cho biết ngày đầu tiên của khoảng thời gian.
+
+Các ngày Hiệu lực từ và Hiệu lực đến cho biết khoảng thời gian hợp lệ để sử dụng BOM trong Lệnh sản xuất.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="58771" trl="Y">
+  <value column="Name" original="Import Product Planning Data">Nhập dữ liệu kế hoạch sản phẩm</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="59028" trl="Y">
+  <value column="Name" original="Account Date">Ngày hạch toán</value>
+  <value column="Description" original="Accounting Date">Ngày hạch toán</value>
+  <value column="Help" original="The Accounting Date indicates the date to be used on the General Ledger account entries generated from this document. It is also used for any currency conversion.">Ngày hạch toán xác định ngày được dùng cho các bút toán sổ cái (GL) sinh ra từ chứng từ này. Ngày này cũng được dùng cho mọi quy đổi tiền tệ.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="59306" trl="Y">
+  <value column="Name" original="ID">ID</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="59449" trl="Y">
+  <value column="Name" original="Import Inventory Move">Nhập phiếu chuyển kho</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="59499" trl="Y">
+  <value column="Name" original="Import Fixed Asset">Nhập tài sản cố định</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="59500" trl="Y">
+  <value column="Name" original="Processed">Đã xử lý</value>
+  <value column="Description" original="The document has been processed">Chứng từ đã được xử lý</value>
+  <value column="Help" original="The Processed checkbox indicates that a document has been processed.">Hộp kiểm Đã xử lý cho biết chứng từ đã được xử lý.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="59822" trl="Y">
+  <value column="Name" original="Attribute Set Instance">Bộ thuộc tính cụ thể</value>
+  <value column="Description" original="Product Attribute Values">Giá trị thuộc tính sản phẩm</value>
+  <value column="Help" original="The values of the actual Product Attributes. Product Instance attributes are defined in the actual transactions.">Các giá trị của Thuộc tính sản phẩm thực tế. Thuộc tính phiên bản sản phẩm được xác định trong các giao dịch thực tế.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="60944" trl="Y">
+  <value column="Name" original="Copy From Cash Plan">Sao chép từ kế hoạch tiền mặt</value>
+  <value column="Description" original="Copy From Another Cash Plan">Sao chép từ kế hoạch tiền mặt khác</value>
+  <value column="Help" original="Copy From Another Cash Plan">Sao chép từ kế hoạch tiền mặt khác</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="62015" trl="Y">
+  <value column="Name" original="Create/Update Production lines">Tạo/Cập nhật dòng sản xuất</value>
+  <value column="Description" original="Process which will create production lines based on BOM, or recreate with an optional adjusted quantity">Tiến trình tạo các dòng sản xuất dựa trên định mức nguyên vật liệu (BOM), hoặc tạo lại với số lượng tùy chọn đã điều chỉnh</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="62016" trl="Y">
+  <value column="Name" original="Complete Production">Hoàn tất sản xuất</value>
+  <value column="Description" original="Complete Production">Hoàn tất sản xuất</value>
+  <value column="Help" original="Indication that this is complete">Cho biết mục này đã hoàn tất</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="62236" trl="Y">
+  <value column="Name" original="Sales Rep Name">Tên nhân viên kinh doanh</value>
+  <value column="Description" original="Sales Representative Name">Tên nhân viên kinh doanh</value>
+  <value column="Help" original="The name of the sales rep that this dashboard relates to.">Tên nhân viên kinh doanh liên quan đến bảng điều khiển này.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="62779" trl="Y">
+  <value column="Name" original="Language">Ngôn ngữ</value>
+  <value column="Description" original="Language for this Business Partner if Multi-Language enabled">Ngôn ngữ cho đối tác này nếu bật đa ngôn ngữ</value>
+  <value column="Help" original="The Language identifies the language to use for display and formatting documents. It requires, that on Tenant level, Multi-Lingual documents are selected and that you have created/loaded the language.">Ngôn ngữ xác định ngôn ngữ dùng để hiển thị và định dạng chứng từ. Điều này yêu cầu ở cấp Doanh nghiệp phải bật tùy chọn Chứng từ đa ngôn ngữ và bạn đã tạo/tải ngôn ngữ đó.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="62991" trl="Y">
+  <value column="Name" original="Expected Close">Ngày đóng dự kiến</value>
+  <value column="Description" original="Expected Close">Ngày đóng dự kiến</value>
+  <value column="Help" original="The Expected Close Date indicates the expected last or final date">Ngày đóng dự kiến cho biết ngày kết thúc hoặc ngày cuối cùng dự kiến</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="200585" trl="Y">
+  <value column="Name" original="Only Currency">Chỉ tiền tệ này</value>
+  <value column="Description" original="Restrict accepting only this currency">Giới hạn chỉ chấp nhận loại tiền tệ này</value>
+  <value column="Help" original="The Only Currency field indicates that this bank account accepts only the currency identified here.">Trường Chỉ tiền tệ này cho biết tài khoản ngân hàng này chỉ chấp nhận loại tiền tệ được xác định tại đây.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="200723" trl="Y">
+  <value column="Name" original="Void It">Hủy chứng từ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="200816" trl="Y">
+  <value column="Name" original="Only Currency">Chỉ tiền tệ này</value>
+  <value column="Description" original="Restrict accepting only this currency">Giới hạn chỉ chấp nhận loại tiền tệ này</value>
+  <value column="Help" original="The Only Currency field indicates that this bank account accepts only the currency identified here.">Trường Chỉ tiền tệ này cho biết tài khoản ngân hàng này chỉ chấp nhận loại tiền tệ được xác định tại đây.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="200858" trl="Y">
+  <value column="Name" original="Reference Overwrite">Ghi đè tham chiếu</value>
+  <value column="Description" original="System Reference - optional Overwrite">Tham chiếu hệ thống - tùy chọn ghi đè</value>
+  <value column="Help" original="You can overwrite the Display Type, but only use this if you aware of the consequences.">Bạn có thể ghi đè Kiểu hiển thị, nhưng chỉ nên sử dụng nếu bạn nắm rõ các hệ quả.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="200948" trl="Y">
+  <value column="Name" original="Attachment Store">Kho lưu trữ tệp đính kèm</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201245" trl="Y">
+  <value column="Name" original="Ship Date (For FedEx only)">Ngày giao hàng (chỉ dành cho FedEx)</value>
+  <value column="Description" original="Shipment Date/Time">Ngày/giờ giao hàng</value>
+  <value column="Help" original="Actual Date/Time of Shipment (pick up)">Ngày/giờ thực tế của việc giao hàng (lấy hàng)</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201255" trl="Y">
+  <value column="Name" original="Duties Shipper Account (For FedEx only)">Tài khoản nộp thuế người gửi (chỉ FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201256" trl="Y">
+  <value column="Name" original="Partner Location (For UPS only)">Địa điểm đối tác (chỉ dành cho UPS)</value>
+  <value column="Description" original="Identifies the (ship to) address for this Business Partner">Xác định địa chỉ (giao hàng tới) cho đối tác này</value>
+  <value column="Help" original="The Partner address indicates the location of a Business Partner">Địa chỉ đối tác cho biết địa điểm của một đối tác</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201262" trl="Y">
+  <value column="Name" original="Future Day Shipment (For FedEx only)">Giao hàng ngày tương lai (chỉ dành cho FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201264" trl="Y">
+  <value column="Name" original="Home Delivery Premium Type (For FedEx only)">Loại giao tận nhà cao cấp (chỉ FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201265" trl="Y">
+  <value column="Name" original="Phone Number (For FedEx only)">Số điện thoại (chỉ dành cho FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201266" trl="Y">
+  <value column="Name" original="Date (For FedEx only)">Ngày (chỉ dành cho FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201267" trl="Y">
+  <value column="Name" original="Hazardous Materials (For FedEx only)">Hàng nguy hiểm (chỉ dành cho FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201268" trl="Y">
+  <value column="Name" original="Dot Hazard Class or Division (For FedEx only)">Phân loại nguy hiểm DOT (chỉ FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201269" trl="Y">
+  <value column="Name" original="Cargo Aircraft Only (For FedEx only)">Chỉ máy bay chở hàng (chỉ dành cho FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201270" trl="Y">
+  <value column="Name" original="Accessible (For FedEx only)">Có thể tiếp cận (chỉ dành cho FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201271" trl="Y">
+  <value column="Name" original="Dry Ice (For FedEx only)">Đá khô (chỉ dành cho FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201272" trl="Y">
+  <value column="Name" original="Dry Ice Weight (For FedEx only)">Trọng lượng đá khô (chỉ dành cho FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201273" trl="Y">
+  <value column="Name" original="Hold At Location (For FedEx only)">Giữ hàng tại điểm giao (chỉ FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201274" trl="Y">
+  <value column="Name" original="Hold Address (For FedEx only)">Địa chỉ giữ hàng (chỉ dành cho FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201354" trl="Y">
+  <value column="Name" original="Added Handling (For UPS only)">Xử lý bổ sung (chỉ dành cho UPS)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201355" trl="Y">
+  <value column="Name" original="Delivery Confirmation Type (For FedEx only)">Loại xác nhận giao hàng (chỉ FedEx)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="201358" trl="Y">
+  <value column="Name" original="Verbal Confirmation (For UPS only)">Xác nhận bằng lời (chỉ dành cho UPS)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="202210" trl="Y">
+  <value column="Name" original="Index Validate">Kiểm tra chỉ mục</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="202234" trl="Y">
+  <value column="Name" original="Sql WHERE">Mệnh đề SQL WHERE</value>
+  <value column="Description" original="Fully qualified SQL WHERE clause">Mệnh đề SQL WHERE đầy đủ tên bảng</value>
+  <value column="Help" original='The Where Clause indicates the SQL WHERE clause to use for record selection. It must include the WHERE itself. Fully qualified means "tablename.columnname".'>Mệnh đề Where cho biết mệnh đề SQL WHERE dùng để chọn bản ghi. Mệnh đề phải bao gồm từ khóa WHERE. Tên đầy đủ có nghĩa là "tablename.columnname".</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="202235" trl="Y">
+  <value column="Name" original="Sql FROM">Mệnh đề SQL FROM</value>
+  <value column="Description" original="SQL FROM clause">Mệnh đề SQL FROM</value>
+  <value column="Help" original="The Select Clause indicates the SQL FROM clause to use for selecting the record for a measure calculation. It can have JOIN clauses. It must include the FROM itself.">Mệnh đề Select cho biết mệnh đề SQL FROM dùng để chọn bản ghi cho phép tính chỉ số. Mệnh đề có thể chứa các mệnh đề JOIN và phải bao gồm từ khóa FROM.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="202252" trl="Y">
+  <value column="Name" original="View Validate">Kiểm tra khung nhìn (View)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="202325" trl="Y">
+  <value column="Name" original="Cost Adjustment">Điều chỉnh giá vốn</value>
+  <value column="Description" original="Inventory Cost Adjustment">Điều chỉnh giá vốn tồn kho</value>
+  <value column="Help" original="The Inventory Cost Adjustment document allows user to enter cost adjustment for products">Chứng từ Điều chỉnh giá vốn tồn kho cho phép người dùng nhập điều chỉnh giá vốn cho sản phẩm</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="202443" trl="Y">
+  <value column="Name" original="Purchase Order Line">Dòng đơn mua hàng</value>
+  <value column="Description" original="Purchase Order Line">Dòng đơn mua hàng</value>
+  <value column="Help" original="The Purchase Order Line is a unique identifier for a line in an order.">Dòng đơn mua hàng là mã định danh duy nhất cho một dòng trong đơn hàng.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="203108" trl="Y">
+  <value column="Name" original="ViewID Column">Cột ViewID</value>
+  <value column="Description" original="Name of unique column in a view. value of this column will save to t_selection table">Tên cột duy nhất trong một view. Giá trị của cột này sẽ được lưu vào bảng t_selection</value>
+  <value column="Help" original="Column to resolve issue in https://idempiere.atlassian.net/browse/IDEMPIERE-1970">Cột nhằm khắc phục vấn đề tại https://idempiere.atlassian.net/browse/IDEMPIERE-1970</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="203325" trl="Y">
+  <value column="Name" original="Country Group">Nhóm quốc gia</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="203326" trl="Y">
+  <value column="Name" original="To">Đến</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="205154" trl="Y">
+  <value column="Name" original="Tenant">Doanh nghiệp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="205174" trl="Y">
+  <value column="Name" original="Tenant">Doanh nghiệp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="205705" trl="Y">
+  <value column="Name" original="To Business Partner ">Đến đối tác </value>
+  <value column="Description" original="Identifies a Business Partner">Xác định một đối tác</value>
+  <value column="Help" original="A Business Partner is anyone with whom you transact.  This can include Vendor, Customer, Employee or Salesperson">Đối tác là bất kỳ bên nào mà bạn thực hiện giao dịch cùng. Đối tượng này có thể bao gồm Nhà cung cấp, Khách hàng, Nhân viên hoặc Nhân viên kinh doanh</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="205898" trl="Y">
+  <value column="Name" original="Display Search Key">Hiển thị mã</value>
+  <value column="Description" original="Displays Search Key in the tree">Hiển thị mã trong cây</value>
+  <value column="Help" original="The Display Search Key checkbox indicates if the Search Key will display in the tree before the Name">Hộp kiểm Hiển thị mã cho biết mã có được hiển thị trong cây trước tên hay không</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="206305" trl="Y">
+  <value column="Name" original="Validation code">Mã kiểm tra hợp lệ</value>
+  <value column="Description" original="Validation Code">Mã kiểm tra hợp lệ</value>
+  <value column="Help" original="The Validation Code displays the date, time and message of the error.&#10;&#10;You can add advanced SQL queries to your searches by filling this field with @SQL=[WHERE CLAUSE].&#10;Do not include the WHERE statement and use Fully qualified SQL statements. F.e:&#10;&#10;@SQL=C_Order.isActive='Y' AND SalesRep_ID=@AD_User_ID@ &#10;&#10;will filter orders by active and where the sales representative is the current user.">Mã kiểm tra hiển thị ngày, giờ và thông báo lỗi.
+
+Bạn có thể thêm truy vấn SQL nâng cao vào tìm kiếm bằng cách nhập vào trường này theo mẫu @SQL=[WHERE CLAUSE].
+Không bao gồm từ khóa WHERE và hãy dùng câu lệnh SQL đầy đủ tên bảng. Ví dụ:
+
+@SQL=C_Order.isActive='Y' AND SalesRep_ID=@AD_User_ID@ 
+
+sẽ lọc các đơn hàng đang hoạt động và có nhân viên kinh doanh là người dùng hiện tại.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="206515" trl="Y">
+  <value column="Name" original="Invoice Contact">Người liên hệ hóa đơn</value>
+  <value column="Description" original="Business Partner Invoice/Bill Contact">Người liên hệ hóa đơn của đối tác</value>
+  <value column="Help" original="If the Invoice Contact is selected, the contact is used to send notifications about invoices to a customer or a vendor.">Nếu Người liên hệ hóa đơn được chọn, người liên hệ này sẽ được dùng để gửi thông báo về hóa đơn cho khách hàng hoặc nhà cung cấp.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="206516" trl="Y">
+  <value column="Name" original="Ship Contact">Người liên hệ giao hàng</value>
+  <value column="Description" original="Business Partner Shipment Contact">Người liên hệ giao hàng của đối tác</value>
+  <value column="Help" original="If the Ship Contact is selected, the contact is used for notification.">Nếu Người liên hệ giao hàng được chọn, người liên hệ này sẽ được dùng để gửi thông báo.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="206517" trl="Y">
+  <value column="Name" original="Ship Contact">Người liên hệ giao hàng</value>
+  <value column="Description" original="Business Partner Shipment Contact">Người liên hệ giao hàng của đối tác</value>
+  <value column="Help" original="If the Ship Contact is selected, the contact is used for notification.">Nếu Người liên hệ giao hàng được chọn, người liên hệ này sẽ được dùng để gửi thông báo.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="206518" trl="Y">
+  <value column="Name" original="Invoice Contact">Người liên hệ hóa đơn</value>
+  <value column="Description" original="Business Partner Invoice/Bill Contact">Người liên hệ hóa đơn của đối tác</value>
+  <value column="Help" original="If the Invoice Contact is selected, the contact is used to send notifications about invoices to a customer or a vendor.">Nếu Người liên hệ hóa đơn được chọn, người liên hệ này sẽ được dùng để gửi thông báo về hóa đơn cho khách hàng hoặc nhà cung cấp.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="207695" trl="Y">
+  <value column="Name" original="DB Table Name">Tên bảng CSDL</value>
+  <value column="Description" original=""/>
+  <value column="Help" original="You can use % or a comma separated list of table names (case sensitive)&#10;Using '@TableName@' will change to current table when executing the process">Bạn có thể dùng % hoặc danh sách tên bảng phân cách bằng dấu phẩy (phân biệt chữ hoa/thường)
+Sử dụng '@TableName@' sẽ tự động đổi thành bảng hiện tại khi chạy tiến trình</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="207825" trl="Y">
+  <value column="Name" original="Country Group">Nhóm quốc gia</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="207826" trl="Y">
+  <value column="Name" original="To">Đến</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="208363" trl="Y">
+  <value column="Name" original="SQL Filter">Bộ lọc SQL</value>
+  <value column="Description" original="SQL Filter">Bộ lọc SQL</value>
+  <value column="Help" original="Enter a valid WHERE SQL fully qualified clause.  The WHERE is not needed, the code will be surrounded within parenthesis before applied">Nhập một mệnh đề điều kiện SQL hợp lệ với tên cột đầy đủ. Không cần từ khóa WHERE; hệ thống sẽ tự đặt mệnh đề trong dấu ngoặc đơn trước khi áp dụng</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="208482" trl="Y">
+  <value column="Name" original="Attribute Set Instance">Bộ thuộc tính cụ thể</value>
+  <value column="Description" original="Attribute Set Instance">Bộ thuộc tính cụ thể</value>
+  <value column="Help" original="The values of the actual Attribute Instances.">Giá trị của các bản thể thuộc tính thực tế.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+</idempiereTrl>

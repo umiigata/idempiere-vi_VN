@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="W_Store">
+ <row id="11" trl="Y">
+  <value column="EMailFooter" original=""/>
+  <value column="EMailHeader" original=""/>
+  <value column="WebInfo" original=""/>
+  <value column="WebParam1" original="iDempiere120x60.png">iDempiere120x60.png</value>
+  <value column="WebParam2" original="&lt;h1&gt;Web Store&lt;/h1&gt;">&lt;h1&gt;Cửa hàng trực tuyến&lt;/h1&gt;</value>
+  <value column="WebParam3" original="Parameter3">Tham số 3</value>
+  <value column="WebParam4" original="Parameter4">Tham số 4</value>
+  <value column="WebParam5" original="Parameter5">Tham số 5</value>
+  <value column="WebParam6" original="Parameter6">Tham số 6</value>
+ </row>
+</idempiereTrl>

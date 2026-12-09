@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_WF_Node">
+ <row id="116" trl="Y">
+  <value column="Name" original="Accounting Schema">Lược đồ kế toán</value>
+  <value column="Description" original="Project as Account Segment">Dự án làm phân đoạn tài khoản</value>
+  <value column="Help" original="To enable accounting reporting of projects, create and enable a project segment in the account elements.">Để bật báo cáo kế toán cho các dự án, hãy tạo và kích hoạt phân đoạn dự án trong thành phần tài khoản.</value>
+ </row>
+ <row id="118" trl="Y">
+  <value column="Name" original="System Elements">Phần tử hệ thống</value>
+  <value column="Description" original="Translate System Elements">Dịch các phần tử hệ thống</value>
+  <value column="Help" original="System Elements are used to centrally define field labels, description and help. When translating an Element, the appropriate information of Fields in Windows, Parameters and Reports are translated (overwritten)">Phần tử hệ thống dùng để định nghĩa tập trung nhãn trường, mô tả và trợ giúp. Khi dịch một phần tử, thông tin tương ứng của các trường trong cửa sổ, tham số và báo cáo sẽ được dịch (ghi đè)</value>
+ </row>
+ <row id="119" trl="Y">
+  <value column="Name" original="Messages">Thông báo</value>
+  <value column="Description" original="Translate Messages">Dịch các thông báo</value>
+  <value column="Help" original="Translate the messages used in Windows, Forms and Processes">Dịch các thông báo được sử dụng trong cửa sổ, biểu mẫu và tiến trình</value>
+ </row>
+ <row id="120" trl="Y">
+  <value column="Name" original="Reference">Tham chiếu</value>
+  <value column="Description" original="Translate References">Dịch các tham chiếu</value>
+  <value column="Help" original="References are used as prefedined selection lists.  You only need to translate the List Elements !!">Tham chiếu được dùng làm danh sách chọn định sẵn. Bạn chỉ cần dịch các phần tử danh sách!!</value>
+ </row>
+ <row id="121" trl="Y">
+  <value column="Name" original="Window &amp; Tab">Cửa sổ &amp; Thẻ</value>
+  <value column="Description" original="Translate Windows and Tabs">Dịch cửa sổ và thẻ</value>
+  <value column="Help" original="Translate the Name, Description and Help for Windows and Tabs.  Most of the Fields are already translated, if they are centrally maintained.">Dịch Tên, Mô tả và Trợ giúp cho cửa sổ và thẻ. Hầu hết các trường đã được dịch sẵn nếu chúng được quản lý tập trung.</value>
+ </row>
+ <row id="122" trl="Y">
+  <value column="Name" original="Form">Biểu mẫu</value>
+  <value column="Description" original="Translate Forms">Dịch các biểu mẫu</value>
+  <value column="Help" original="Forms are special Windows and you need to translate its name, description and Help.">Biểu mẫu là các cửa sổ đặc biệt và bạn cần dịch tên, mô tả và trợ giúp của chúng.</value>
+ </row>
+ <row id="123" trl="Y">
+  <value column="Name" original="Report &amp; Process">Báo cáo &amp; Tiến trình</value>
+  <value column="Description" original="Translate Reports and Processes">Dịch báo cáo và tiến trình</value>
+  <value column="Help" original="Translate the Name, Description and Help for Processes and Reports. You don't need to translate the Parameters, if they are centrally maintained.">Dịch Tên, Mô tả và Trợ giúp cho tiến trình và báo cáo. Bạn không cần dịch các tham số nếu chúng được quản lý tập trung.</value>
+ </row>
+ <row id="140" trl="Y">
+  <value column="Name" original="User">Người dùng</value>
+  <value column="Description" original="Define Sales Representative as User">Định nghĩa nhân viên kinh doanh là người dùng</value>
+  <value column="Help" original="Users can log into the system and have access to functionality via one or more roles. Select the Business Partner you just set up. This enables the user to be treated as sales rep in the system.">Người dùng có thể đăng nhập vào hệ thống và truy cập các chức năng thông qua một hoặc nhiều vai trò. Chọn đối tác bạn vừa thiết lập. Việc này cho phép người dùng được xem là nhân viên kinh doanh trong hệ thống.</value>
+ </row>
+ <row id="141" trl="Y">
+  <value column="Name" original="Business Partner">Đối tác</value>
+  <value column="Description" original="Set up Sales Representative as Business Partner">Thiết lập nhân viên kinh doanh là đối tác</value>
+  <value column="Help" original="Set up the sales representative as Employee and Sales Representative in the Employee tab.  Also set up the Vendor part, if you want to create payments.">Thiết lập nhân viên kinh doanh là Nhân viên và Nhân viên kinh doanh trong thẻ Nhân viên. Đồng thời thiết lập phần Nhà cung cấp nếu bạn muốn tạo thanh toán.</value>
+ </row>
+ <row id="146" trl="Y">
+  <value column="Name" original="Workflow">Quy trình</value>
+  <value column="Description" original="Translate Workflows">Dịch các quy trình</value>
+  <value column="Help" original="Translate Name, Description and Help of Workflows and their Nodes.  You only need to translate the List Elements !!">Dịch Tên, Mô tả và Trợ giúp của các quy trình và các nút của chúng. Bạn chỉ cần dịch các phần tử danh sách!!</value>
+ </row>
+ <row id="152" trl="Y">
+  <value column="Name" original="Check Tenant Setup">Kiểm tra thiết lập doanh nghiệp</value>
+  <value column="Description" original="Check Tenant setup for Requests">Kiểm tra thiết lập doanh nghiệp cho các yêu cầu</value>
+  <value column="Help" original="You need to have a mail server and an email address from which the requets an notifications are sent.  Optionally, if you define a mail user and password, requests are read from the mail users's folder and imported into the system.">Bạn cần có máy chủ thư và địa chỉ email dùng để gửi các yêu cầu và thông báo. Tùy chọn, nếu bạn khai báo người dùng thư và mật khẩu, các yêu cầu sẽ được đọc từ thư mục của người dùng thư và nhập vào hệ thống.</value>
+ </row>
+ <row id="153" trl="Y">
+  <value column="Name" original="Check Users">Kiểm tra người dùng</value>
+  <value column="Description" original="Check users for Request processing">Kiểm tra người dùng để xử lý yêu cầu</value>
+  <value column="Help" original="Please ensure that users have a email address and supervisor assigned.">Vui lòng đảm bảo người dùng đã được gán địa chỉ email và người giám sát.</value>
+ </row>
+ <row id="155" trl="Y">
+  <value column="Name" original="Check Business Partners">Kiểm tra đối tác</value>
+  <value column="Description" original="Check Business Partners for Request processing">Kiểm tra đối tác để xử lý yêu cầu</value>
+  <value column="Help" original="You can send EMails to businbess partners.  Make sure, that the business partners and/or the Contacts have email addresses.">Bạn có thể gửi email cho đối tác. Hãy đảm bảo rằng đối tác và/hoặc người liên hệ có địa chỉ email.</value>
+ </row>
+ <row id="166" trl="Y">
+  <value column="Name" original="Tax Category">Nhóm thuế</value>
+  <value column="Description" original="Maintain Tax Categories">Quản lý nhóm thuế</value>
+  <value column="Help" original="The Tax Category Window is used to enter and maintain Tax Categories.  Each product is associated with a tax category which facilitates reacting changing tax rates.">Cửa sổ Nhóm thuế dùng để nhập và quản lý các nhóm thuế. Mỗi sản phẩm được gắn với một nhóm thuế nhằm thuận tiện cho việc cập nhật khi thuế suất thay đổi.</value>
+ </row>
+ <row id="167" trl="Y">
+  <value column="Name" original="Product">Sản phẩm</value>
+  <value column="Description" original="Maintain Products">Quản lý sản phẩm</value>
+  <value column="Help" original="The Product Window defines all products used by an organization.  These products include those sold to customers, used in the manufacture of products sold to customers and products purchased by an organization.">Cửa sổ Sản phẩm khai báo tất cả sản phẩm được đơn vị sử dụng, bao gồm sản phẩm bán cho khách hàng, nguyên vật liệu dùng để sản xuất sản phẩm bán cho khách hàng và sản phẩm do đơn vị mua vào.</value>
+ </row>
+ <row id="168" trl="Y">
+  <value column="Name" original="Charge">Chi phí</value>
+  <value column="Description" original="Maintain Charges">Quản lý chi phí</value>
+  <value column="Help" original="The Charges Window defines the different charges that may be incurred.  These can include Bank Charges, Vendor Charges and Handling Charges.">Cửa sổ Chi phí khai báo các loại chi phí khác có thể phát sinh, bao gồm phí ngân hàng, chi phí từ nhà cung cấp và phí bốc xếp.</value>
+ </row>
+ <row id="169" trl="Y">
+  <value column="Name" original="Tax Rate">Thuế suất</value>
+  <value column="Description" original="Maintain Taxes and their Rates">Quản lý thuế và thuế suất</value>
+  <value column="Help" original="The Tax Rate Window defines the different taxes used for each tax category.  For example Sales Tax must be defined for each State in which it applies.">Cửa sổ Thuế suất khai báo các loại thuế khác nhau áp dụng cho từng nhóm thuế. Ví dụ, thuế bán hàng cần được khai báo cho từng bang/tỉnh nơi áp dụng.</value>
+ </row>
+ <row id="170" trl="Y">
+  <value column="Name" original="Accounting Schema">Lược đồ kế toán</value>
+  <value column="Description" original="Maintain Accounting Schema - For changes to become effective you must re-login">Quản lý lược đồ kế toán - Bạn phải đăng nhập lại để các thay đổi có hiệu lực</value>
+  <value column="Help" original="The Accounting Schema Window defines an accounting method and the elements that will comprise an account structure. Create and activate elements for detailed accounting for Business Partners, Products, Locations, etc.&#10;Review and change the GL and Default accounts. The actual accounts used in transactions depend on the executing organization; Most of the information is derived from the context.">Cửa sổ Lược đồ kế toán khai báo phương pháp kế toán và các thành phần cấu thành hệ thống tài khoản. Tạo và kích hoạt các thành phần để hạch toán chi tiết theo Đối tác, Sản phẩm, Địa điểm, v.v.
+Kiểm tra và thay đổi các tài khoản sổ cái và tài khoản mặc định. Tài khoản thực tế được sử dụng trong giao dịch phụ thuộc vào đơn vị thực hiện; phần lớn thông tin được lấy từ ngữ cảnh.</value>
+ </row>
+ <row id="180" trl="Y">
+  <value column="Name" original="Verify completed Requisition">Xác minh yêu cầu mua hàng đã hoàn tất</value>
+  <value column="Description" original="Just a test case for a manual interaction.">Chỉ là trường hợp kiểm thử cho tương tác thủ công.</value>
+  <value column="Help" original="Enter and maintain Material Requisitions">Nhập và quản lý các yêu cầu mua hàng vật tư</value>
+ </row>
+ <row id="50000" trl="Y">
+  <value column="Name" original="Manufacturing Workflow Setup">Thiết lập quy trình sản xuất</value>
+  <value column="Description" original="Setup Manufacturing Workflow">Thiết lập quy trình sản xuất</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="Discrete Manufacturing Setup">Thiết lập sản xuất rời rạc</value>
+  <value column="Description" original="Setup Manufacturing Management">Thiết lập quản lý sản xuất</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50002" trl="Y">
+  <value column="Name" original="Bill of Material &amp; Formula Setup">Thiết lập định mức nguyên vật liệu &amp; công thức</value>
+  <value column="Description" original="Setup Manufacturing Management">Thiết lập quản lý sản xuất</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50003" trl="Y">
+  <value column="Name" original="Warehouse &amp; Locators">Kho &amp; Vị trí kho</value>
+  <value column="Description" original="Warehouse &amp; Locators">Kho &amp; Vị trí kho</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50004" trl="Y">
+  <value column="Name" original="Resource Type">Loại nguồn lực</value>
+  <value column="Description" original="Resource Type">Loại nguồn lực</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50005" trl="Y">
+  <value column="Name" original="Manufacturing Workflows">Quy trình sản xuất</value>
+  <value column="Description" original="Manufacturing Workflows">Quy trình sản xuất</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50006" trl="Y">
+  <value column="Name" original="Manufacturing Resource">Nguồn lực sản xuất</value>
+  <value column="Description" original="Manufacturing Resource">Nguồn lực sản xuất</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50007" trl="Y">
+  <value column="Name" original="Unit of Measure">Đơn vị tính</value>
+  <value column="Description" original="Maintain Unit of Measure ">Quản lý đơn vị tính </value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50008" trl="Y">
+  <value column="Name" original="Product">Sản phẩm</value>
+  <value column="Description" original="Maintain Products">Quản lý sản phẩm</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50009" trl="Y">
+  <value column="Name" original="Material Requirement Planning Setup">Thiết lập hoạch định nhu cầu vật tư (MRP)</value>
+  <value column="Description" original="Setup Material Requirement Planning">Thiết lập hoạch định nhu cầu vật tư (MRP)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50010" trl="Y">
+  <value column="Name" original="Capacity Requirement Planning Setup">Thiết lập hoạch định năng lực sản xuất (CRP)</value>
+  <value column="Description" original="Setup Capacity Requirement Planning">Thiết lập hoạch định năng lực sản xuất (CRP)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50011" trl="Y">
+  <value column="Name" original="Forecast">Dự báo</value>
+  <value column="Description" original="Forecast">Dự báo</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50012" trl="Y">
+  <value column="Name" original="Manufacturing Management Setup">Thiết lập quản lý sản xuất</value>
+  <value column="Description" original="MRP is a set of techniques which uses Bills of Material, Inventory Data, and the Master Production Schedule to calculate requirements for materials.">MRP là tập hợp các kỹ thuật sử dụng định mức nguyên vật liệu (BOM), dữ liệu tồn kho và kế hoạch sản xuất tổng thể để tính toán nhu cầu vật tư.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50013" trl="Y">
+  <value column="Name" original="Notice">Thông báo</value>
+  <value column="Description" original="MRP is a set of techniques which uses Bills of Material, Inventory Data, and the Master Production Schedule to calculate requirements for materials.">MRP là tập hợp các kỹ thuật sử dụng định mức nguyên vật liệu (BOM), dữ liệu tồn kho và kế hoạch sản xuất tổng thể để tính toán nhu cầu vật tư.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50014" trl="Y">
+  <value column="Name" original="Discrete Manufacturing Setup">Thiết lập sản xuất rời rạc</value>
+  <value column="Description" original="MRP is a set of techniques which uses Bills of Material, Inventory Data, and the Master Production Schedule to calculate requirements for materials.">MRP là tập hợp các kỹ thuật sử dụng định mức nguyên vật liệu (BOM), dữ liệu tồn kho và kế hoạch sản xuất tổng thể để tính toán nhu cầu vật tư.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50015" trl="Y">
+  <value column="Name" original="Material Requirement Planning Setup">Thiết lập hoạch định nhu cầu vật tư (MRP)</value>
+  <value column="Description" original="Setup Material Requirement Planning">Thiết lập hoạch định nhu cầu vật tư (MRP)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50016" trl="Y">
+  <value column="Name" original="Manufacturing Workflow Setup">Thiết lập quy trình sản xuất</value>
+  <value column="Description" original="Setup Manufacturing Workflow">Thiết lập quy trình sản xuất</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50017" trl="Y">
+  <value column="Name" original="Calculate Capacity Plan">Tính kế hoạch năng lực</value>
+  <value column="Description" original="Calculate Capacity Plan">Tính kế hoạch năng lực</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50018" trl="Y">
+  <value column="Name" original="Resource Load View">Xem tải nguồn lực</value>
+  <value column="Description" original="It shows graphically of the required and available time for each manufacturing resource.">Hiển thị bằng đồ thị thời gian yêu cầu và thời gian khả dụng cho từng nguồn lực sản xuất.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50019" trl="Y">
+  <value column="Name" original="Material Requirement Planning Setup">Thiết lập hoạch định nhu cầu vật tư (MRP)</value>
+  <value column="Description" original="Setup Material Requirement Planning">Thiết lập hoạch định nhu cầu vật tư (MRP)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50020" trl="Y">
+  <value column="Name" original="Manufacturing Management Setup">Thiết lập quản lý sản xuất</value>
+  <value column="Description" original="Setup Manufacturing Management">Thiết lập quản lý sản xuất</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50021" trl="Y">
+  <value column="Name" original="Distribution Management Setup">Thiết lập quản lý phân phối</value>
+  <value column="Description" original="Setup Distribution Management">Thiết lập quản lý phân phối</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50022" trl="Y">
+  <value column="Name" original="Planned Order Approval">Phê duyệt lệnh dự kiến</value>
+  <value column="Description" original="Planned Order Approval">Phê duyệt lệnh dự kiến</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50023" trl="Y">
+  <value column="Name" original="MRP Notice">Thông báo MRP</value>
+  <value column="Description" original="MRP Notice">Thông báo MRP</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50024" trl="Y">
+  <value column="Name" original="MRP Info">Thông tin MRP</value>
+  <value column="Description" original="MRP Info">Thông tin MRP</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50025" trl="Y">
+  <value column="Name" original="Calculate Distribution Plan">Tính kế hoạch phân phối</value>
+  <value column="Description" original="Calculate Distribution Plan">Tính kế hoạch phân phối</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50027" trl="Y">
+  <value column="Name" original="(DocComplete)">(Hoàn tất chứng từ)</value>
+  <value column="Description" original="(Standard Node)">(Nút chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50028" trl="Y">
+  <value column="Name" original="(DocPrepare)">(Chuẩn bị chứng từ)</value>
+  <value column="Description" original="(Standard Node)">(Nút chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50029" trl="Y">
+  <value column="Name" original="(Start)">(Bắt đầu)</value>
+  <value column="Description" original="(Standard Node)">(Nút chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50034" trl="Y">
+  <value column="Name" original="Freight Category">Nhóm phí vận chuyển</value>
+  <value column="Description" original="Maintain Freight Categories">Quản lý nhóm phí vận chuyển</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50035" trl="Y">
+  <value column="Name" original="Inventory Move">Chuyển kho</value>
+  <value column="Description" original="Inventory Move">Chuyển kho</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50036" trl="Y">
+  <value column="Name" original="Shipper">Đơn vị vận chuyển</value>
+  <value column="Description" original="Maintain Shippers">Quản lý đơn vị vận chuyển</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50049" trl="Y">
+  <value column="Name" original="Multi Level BOM &amp; Formula Detail">Chi tiết BOM &amp; Công thức đa cấp</value>
+  <value column="Description" original="Shows in two different panels the parent-component relationship for the product entered in the Product field.">Hiển thị trên hai khung riêng biệt mối quan hệ sản phẩm cha - thành phần cho sản phẩm được nhập trong trường Sản phẩm.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50050" trl="Y">
+  <value column="Name" original="BOM &amp; Formula Info">Thông tin BOM &amp; công thức</value>
+  <value column="Description" original="Shows in two different panels the parent-component relationship for the product entered in the Product field.">Hiển thị trên hai khung riêng biệt mối quan hệ sản phẩm cha - thành phần cho sản phẩm được nhập trong trường Sản phẩm.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50051" trl="Y">
+  <value column="Name" original="Bill of Materials &amp; Formula">Định mức nguyên vật liệu &amp; công thức</value>
+  <value column="Description" original="Maintain Product Bill of Materials &amp; Formula ">Quản lý định mức nguyên vật liệu &amp; công thức sản phẩm </value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50052" trl="Y">
+  <value column="Name" original="Product Planning">Hoạch định sản phẩm</value>
+  <value column="Description" original="Product Planning">Hoạch định sản phẩm</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50053" trl="Y">
+  <value column="Name" original="Calculate Low Level">Tính cấp thấp nhất</value>
+  <value column="Description" original="MRP is a set of techniques which uses Bills of Material, Inventory Data, and the Master Production Schedule to calculate requirements for materials.">MRP là tập hợp các kỹ thuật sử dụng định mức nguyên vật liệu (BOM), dữ liệu tồn kho và kế hoạch sản xuất tổng thể để tính toán nhu cầu vật tư.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50054" trl="Y">
+  <value column="Name" original="Calculate Material Plan">Tính kế hoạch nguyên vật liệu</value>
+  <value column="Description" original="MRP is a set of techniques which uses Bills of Material, Inventory Data, and the Master Production Schedule to calculate requirements for materials.">MRP là tập hợp các kỹ thuật sử dụng định mức nguyên vật liệu (BOM), dữ liệu tồn kho và kế hoạch sản xuất tổng thể để tính toán nhu cầu vật tư.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50055" trl="Y">
+  <value column="Name" original="Planned Order Approval">Phê duyệt lệnh dự kiến</value>
+  <value column="Description" original="MRP is a set of techniques which uses Bills of Material, Inventory Data, and the Master Production Schedule to calculate requirements for materials.">MRP là tập hợp các kỹ thuật sử dụng định mức nguyên vật liệu (BOM), dữ liệu tồn kho và kế hoạch sản xuất tổng thể để tính toán nhu cầu vật tư.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50056" trl="Y">
+  <value column="Name" original="MRP Info">Thông tin MRP</value>
+  <value column="Description" original="MRP is a set of techniques which uses Bills of Material, Inventory Data, and the Master Production Schedule to calculate requirements for materials.">MRP là tập hợp các kỹ thuật sử dụng định mức nguyên vật liệu (BOM), dữ liệu tồn kho và kế hoạch sản xuất tổng thể để tính toán nhu cầu vật tư.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50057" trl="Y">
+  <value column="Name" original="Print &amp; Release Order">In &amp; phát hành lệnh</value>
+  <value column="Description" original="Print &amp; Release Order">In &amp; phát hành lệnh</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50058" trl="Y">
+  <value column="Name" original="Order Receipt &amp; Issue">Nhập kho &amp; xuất kho theo lệnh</value>
+  <value column="Description" original="Order Receipt &amp; Issue">Nhập kho &amp; xuất kho theo lệnh</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50059" trl="Y">
+  <value column="Name" original="Manufacturing Order">Lệnh sản xuất</value>
+  <value column="Description" original="Manufacturing Order">Lệnh sản xuất</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50060" trl="Y">
+  <value column="Name" original="Component Check">Kiểm tra thành phần</value>
+  <value column="Description" original="Component Check">Kiểm tra thành phần</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50061" trl="Y">
+  <value column="Name" original="Generate Movement">Tạo chuyển kho</value>
+  <value column="Description" original="Generate and print Movement from open Distribution Orders">Tạo và in Chuyển kho từ các Lệnh điều chuyển đang mở</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50062" trl="Y">
+  <value column="Name" original="Generate Movement Manual">Tạo phiếu chuyển kho thủ công</value>
+  <value column="Description" original="Generate Movement to a Order Distribution">Tạo phiếu chuyển kho cho lệnh điều chuyển</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50063" trl="Y">
+  <value column="Name" original="Distribution Order">Lệnh điều chuyển</value>
+  <value column="Description" original="Distribution Order allow create Order inter warehouse to supply a demand ">Lệnh điều chuyển cho phép tạo lệnh giữa các kho để đáp ứng nhu cầu </value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50064" trl="Y">
+  <value column="Name" original="Import Processor">Trình xử lý nhập dữ liệu</value>
+  <value column="Description" original="Import Processor">Trình xử lý nhập dữ liệu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50065" trl="Y">
+  <value column="Name" original="Import Processor Type">Loại trình xử lý nhập dữ liệu</value>
+  <value column="Description" original="Import Processor Type">Loại trình xử lý nhập dữ liệu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50066" trl="Y">
+  <value column="Name" original="Export Format">Định dạng xuất dữ liệu</value>
+  <value column="Description" original="Export Format">Định dạng xuất dữ liệu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50067" trl="Y">
+  <value column="Name" original="Export Processor">Trình xử lý xuất dữ liệu</value>
+  <value column="Description" original="Export Processor">Trình xử lý xuất dữ liệu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50068" trl="Y">
+  <value column="Name" original="Export Processor Type">Loại trình xử lý xuất dữ liệu</value>
+  <value column="Description" original="Export Processor Type">Loại trình xử lý xuất dữ liệu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50069" trl="Y">
+  <value column="Name" original="Replication Strategy">Chiến lược nhân bản</value>
+  <value column="Description" original="Replication Strategy">Chiến lược nhân bản</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50081" trl="Y">
+  <value column="Name" original="Payroll Action Notice">Thông báo nghiệp vụ tiền lương</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50099" trl="Y">
+  <value column="Name" original="(DocAuto)">(Chứng từ tự động)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50100" trl="Y">
+  <value column="Name" original="(DocComplete)">(Hoàn tất chứng từ)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50101" trl="Y">
+  <value column="Name" original="(DocPrepare)">(Chuẩn bị chứng từ)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50102" trl="Y">
+  <value column="Name" original="(Start)">(Bắt đầu)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50104" trl="Y">
+  <value column="Name" original="(DocAuto)">(Chứng từ tự động)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50105" trl="Y">
+  <value column="Name" original="(DocComplete)">(Hoàn tất chứng từ)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50106" trl="Y">
+  <value column="Name" original="(DocPrepare)">(Chuẩn bị chứng từ)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50107" trl="Y">
+  <value column="Name" original="(Start)">(Bắt đầu)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50108" trl="Y">
+  <value column="Name" original="(DocAuto)">(Chứng từ tự động)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50109" trl="Y">
+  <value column="Name" original="(DocComplete)">(Hoàn tất chứng từ)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50110" trl="Y">
+  <value column="Name" original="(DocPrepare)">(Chuẩn bị chứng từ)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50111" trl="Y">
+  <value column="Name" original="(Start)">(Bắt đầu)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50112" trl="Y">
+  <value column="Name" original="(DocAuto)">(Chứng từ tự động)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50113" trl="Y">
+  <value column="Name" original="(DocComplete)">(Hoàn tất chứng từ)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50114" trl="Y">
+  <value column="Name" original="(DocPrepare)">(Chuẩn bị chứng từ)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50115" trl="Y">
+  <value column="Name" original="(Start)">(Bắt đầu)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50116" trl="Y">
+  <value column="Name" original="(Start)">(Bắt đầu)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50117" trl="Y">
+  <value column="Name" original="(DocAuto)">(Chứng từ tự động)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50118" trl="Y">
+  <value column="Name" original="(DocComplete)">(Hoàn tất chứng từ)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50119" trl="Y">
+  <value column="Name" original="(DocPrepare)">(Chuẩn bị chứng từ)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+</idempiereTrl>

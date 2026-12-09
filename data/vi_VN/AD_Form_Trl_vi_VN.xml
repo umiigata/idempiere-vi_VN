@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_Form">
+ <row id="100" trl="Y">
+  <value column="Name" original="Generate Invoices (manual)">Tạo hóa đơn (thủ công)</value>
+  <value column="Description" original="Select and generate invoices">Chọn và tạo hóa đơn</value>
+  <value column="Help" original="Generate Invoices from Orders.  &#10;Select the orders to generate the invoice for.">Tạo hóa đơn từ đơn hàng.
+Chọn các đơn hàng cần lập hóa đơn.</value>
+ </row>
+ <row id="101" trl="Y">
+  <value column="Name" original="Import File Loader">Trình nạp tệp nhập dữ liệu</value>
+  <value column="Description" original="Load flat Files into import tables">Nạp tệp phẳng vào các bảng nhập dữ liệu</value>
+  <value column="Help" original="The Import File Loader parses the content of a flat file and loads it into import tables. Comments start with a '[' and end with a ']' and are ignored; example: [Some Heading].">Trình nạp tệp nhập dữ liệu phân tích nội dung của tệp phẳng và nạp vào các bảng nhập dữ liệu. Ghi chú bắt đầu bằng '[' và kết thúc bằng ']' sẽ bị bỏ qua; ví dụ: [Tiêu đề nào đó].</value>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Name" original="Material Transactions">Giao dịch vật tư</value>
+  <value column="Description" original="Material Transactions">Giao dịch vật tư</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="104" trl="Y">
+  <value column="Name" original="Payment Allocation">Phân bổ thanh toán</value>
+  <value column="Description" original="Allocate invoices and payments">Phân bổ hóa đơn và thanh toán</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="105" trl="Y">
+  <value column="Name" original="Generate Charges">Tạo chi phí</value>
+  <value column="Description" original="Generate Charges from natural accounts">Tạo chi phí từ các tài khoản kế toán</value>
+  <value column="Help" original="Use the upper portion to create new charges using the general charge accounts.  Use the lower portion to create charges based on the natural account.">Sử dụng phần trên để tạo chi phí mới bằng các tài khoản chi phí chung. Sử dụng phần dưới để tạo chi phí dựa trên tài khoản kế toán chi tiết.</value>
+ </row>
+ <row id="106" trl="Y">
+  <value column="Name" original="Payment Print/Export">In/Xuất thanh toán</value>
+  <value column="Description" original="Print or export your payments">In hoặc xuất các khoản thanh toán của bạn</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="107" trl="Y">
+  <value column="Name" original="Payment Selection (manual)">Chọn thanh toán (thủ công)</value>
+  <value column="Description" original="Manual Payment Selection">Chọn thanh toán thủ công</value>
+  <value column="Help" original="Select vendor invoices for payment. If you don't see an invoice, make sure that it is not included in a different (nprocessed) Payment Selection.">Chọn hóa đơn mua hàng để thanh toán. Nếu không thấy một hóa đơn nào đó, hãy đảm bảo hóa đơn đó chưa nằm trong một Đợt chọn thanh toán khác (chưa xử lý).</value>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="Matching PO-Receipt-Invoice">Đối chiếu PO - Nhập kho - Hóa đơn</value>
+  <value column="Description" original="Match Purchase Orders, Receipts, Vendor Invoices">Đối chiếu Đơn mua hàng, Phiếu nhập kho, Hóa đơn mua hàng</value>
+  <value column="Help" original='Make sure that the Receipts and Invoices are processed. If you want to match partial shipment, make sure that "Same Quantity" is not selected.'>Đảm bảo rằng các Phiếu nhập kho và Hóa đơn đã được xử lý. Nếu bạn muốn đối chiếu giao hàng từng phần, hãy đảm bảo không chọn "Cùng số lượng".</value>
+ </row>
+ <row id="111" trl="Y">
+  <value column="Name" original="SQL Process">Thực thi SQL</value>
+  <value column="Description" original="Process SQL Statements">Thực thi các câu lệnh SQL</value>
+  <value column="Help" original="Process SQL DDL Statements">Thực thi các câu lệnh SQL DDL</value>
+ </row>
+ <row id="112" trl="Y">
+  <value column="Name" original="Merge Entities">Gộp thực thể</value>
+  <value column="Description" original="Merge From Entity to To Entity - Delete From">Gộp từ Thực thể nguồn sang Thực thể đích - Xóa thực thể nguồn</value>
+  <value column="Help" original="&lt;i&gt;Dangerous - Please are aware of what you are doing!&lt;/i&gt;&#10;All instances of the From entity (e.g. Customer A) are changed to the To entity (e.g. Customer B). &#10;The From entity (e.g. Customer A) is deleted. &#10;&lt;p&gt;&lt;b&gt;There is NO undo nor trace !  Please do a backup first&lt;/b&gt; Please be aware that you may be changing history records (e.g. invoices, etc.) ! &lt;/p&gt;&#10;&lt;p&gt;&lt;b&gt;Side effects:&lt;/b&gt; Merging Products are likely to distort product costs; Merging Business Partners may result in incorrect open item balance. Check with support on remedies.&lt;/p&gt;&#10;&lt;p&gt;&lt;b&gt;Restrictions:&lt;/b&gt; Accounting and Inventory conflicts are not resolved in this version.&lt;/p&gt;">&lt;i&gt;Nguy hiểm - Hãy thận trọng với thao tác bạn đang thực hiện!&lt;/i&gt;
+Mọi tham chiếu của thực thể nguồn (VD: Khách hàng A) sẽ được chuyển sang thực thể đích (VD: Khách hàng B).
+Thực thể nguồn (VD: Khách hàng A) sẽ bị xóa.
+&lt;p&gt;&lt;b&gt;KHÔNG thể hoàn tác và KHÔNG có dấu vết! Vui lòng sao lưu trước&lt;/b&gt; Lưu ý rằng bạn có thể đang thay đổi các bản ghi lịch sử (VD: hóa đơn, v.v.)!&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Tác dụng phụ:&lt;/b&gt; Việc gộp Sản phẩm có khả năng làm sai lệch giá vốn sản phẩm; việc gộp Đối tác có thể dẫn đến sai lệch số dư công nợ mở. Hãy liên hệ bộ phận hỗ trợ để biết cách xử lý.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Hạn chế:&lt;/b&gt; Các xung đột về Kế toán và Tồn kho chưa được giải quyết trong phiên bản này.&lt;/p&gt;</value>
+ </row>
+ <row id="113" trl="Y">
+  <value column="Name" original="POS">POS</value>
+  <value column="Description" original="Point Of Sales Terminal">Thiết bị bán hàng tại quầy (POS)</value>
+  <value column="Help" original="Enter Transactions via a POS Terminal.  Automatically, scans or credit card swipes are recognized.">Nhập giao dịch qua thiết bị bán hàng tại quầy (POS). Tự động nhận diện quét mã vạch hoặc quẹt thẻ tín dụng.</value>
+ </row>
+ <row id="114" trl="Y">
+  <value column="Name" original="BOM Drop">Trải định mức nguyên vật liệu (BOM)</value>
+  <value column="Description" original="Drop (expand) Bill of Materials">Trải (mở rộng) định mức nguyên vật liệu (BOM)</value>
+  <value column="Help" original="Drop the extended Bill of Materials into an Order, Invoice, etc.  The documents need to be in a Drafted stage.  Make sure that the items included in the BOM are on the price list of the Order, Invoice, etc. as otherwise the price will be zero!">Trải định mức nguyên vật liệu (BOM) mở rộng vào Đơn hàng, Hóa đơn, v.v. Chứng từ phải đang ở trạng thái Nháp. Hãy đảm bảo các mặt hàng trong BOM có trên bảng giá của Đơn hàng, Hóa đơn, v.v., nếu không đơn giá sẽ bằng 0!</value>
+ </row>
+ <row id="115" trl="Y">
+  <value column="Name" original="Tree Maintenance">Quản lý cây phân cấp</value>
+  <value column="Description" original="Maintain Trees">Quản lý các cây phân cấp</value>
+  <value column="Help" original="View and change trees. Maintain the entries in their specific Windows.">Xem và chỉnh sửa cây phân cấp. Quản lý các mục chi tiết trong các cửa sổ tương ứng.</value>
+ </row>
+ <row id="116" trl="Y">
+  <value column="Name" original="Workflow Editor">Trình chỉnh sửa quy trình</value>
+  <value column="Description" original="Edit Workflows">Chỉnh sửa quy trình</value>
+  <value column="Help" original="Edit the graphical layout of workflows">Chỉnh sửa sơ đồ đồ họa của quy trình</value>
+ </row>
+ <row id="117" trl="Y">
+  <value column="Name" original="Workflow Activities">Hoạt động quy trình</value>
+  <value column="Description" original="My active workflow activities">Các hoạt động quy trình đang mở của tôi</value>
+  <value column="Help" original="View active workflow activities">Xem các hoạt động quy trình đang hoạt động</value>
+ </row>
+ <row id="118" trl="Y">
+  <value column="Name" original="Archive Viewer">Trình xem lưu trữ</value>
+  <value column="Description" original="View automatically archived Documents">Xem các chứng từ được lưu trữ tự động</value>
+  <value column="Help" original="Depending on the Tenant Automatic Archive Level documents and reports are saved and available for view. In the Report Viewer you can manually archive Documents or Reports.  You can only view archives, if you have access to the original document.">Tùy thuộc vào mức Lưu trữ tự động của Doanh nghiệp, các chứng từ và báo cáo sẽ được lưu lại để xem. Trong Trình xem báo cáo, bạn có thể lưu trữ thủ công Chứng từ hoặc Báo cáo. Bạn chỉ có thể xem bản lưu trữ nếu có quyền truy cập vào chứng từ gốc.</value>
+ </row>
+ <row id="119" trl="Y">
+  <value column="Name" original="Performance Indicators">Chỉ số hiệu suất</value>
+  <value column="Description" original="View Performance Indicators">Xem các chỉ số hiệu suất</value>
+  <value column="Help" original="View all Performance Indicators and Goals">Xem tất cả các chỉ số hiệu suất và mục tiêu</value>
+ </row>
+ <row id="120" trl="Y">
+  <value column="Name" original="Product Attribute Grid">Bảng thuộc tính sản phẩm</value>
+  <value column="Description" original="Maintain Products with Attributes in a Table Grid">Quản lý sản phẩm theo thuộc tính trên lưới bảng</value>
+  <value column="Help" original="Select one or two attributes if a Product Attribute and display/maintain products in a row or table grid.">Chọn một hoặc hai thuộc tính của Thuộc tính sản phẩm để hiển thị/quản lý sản phẩm theo hàng hoặc lưới bảng.</value>
+ </row>
+ <row id="53001" trl="Y">
+  <value column="Name" original="BOM and Formula Info">Thông tin BOM và công thức</value>
+  <value column="Description" original="Shows in two different panels the parent-component relationship for the product entered in the Product field.">Hiển thị trên hai khung riêng biệt mối quan hệ sản phẩm cha - thành phần cho sản phẩm được nhập trong trường Sản phẩm.</value>
+  <value column="Help" original="The BOM &amp; Formula Review option menu shows in two different panels the parent-component relationship for the product entered in the Product field.&#10;&#10;You need to introduce the parent product you want to see its components then click the OK button, next drag the left margin of the panel to the right and you will have the two panels.&#10;&#10;When you need to consult an implosion, click the implosion check box and enter the component you wish to consult and tick the Implosion check box.&#10;&#10;You need to introduce the parent product you want to see its components then click the OK button, next drag the left margin of the panel to the right and you will have the two panels.&#10;&#10;The left panel shows the BOM hierarchies in a tree form. The right panel shows the information connected with the BOM for every product in it">Mục Tra cứu BOM &amp; Công thức hiển thị trên hai khung riêng biệt mối quan hệ cha - thành phần cho sản phẩm được nhập trong trường Sản phẩm.
+
+Bạn cần nhập sản phẩm cha muốn xem các thành phần rồi nhấn nút OK, sau đó kéo mép trái của khung sang phải để hiện ra hai khung.
+
+Khi cần tra cứu ngược (Implosion), hãy đánh dấu vào hộp kiểm Tra cứu ngược và nhập thành phần bạn muốn tra cứu.
+
+Bạn cần nhập sản phẩm cha muốn xem các thành phần rồi nhấn nút OK, sau đó kéo mép trái của khung sang phải để hiện ra hai khung.
+
+Khung bên trái hiển thị cấu trúc phân cấp BOM dạng cây. Khung bên phải hiển thị thông tin liên quan đến BOM cho từng sản phẩm trong đó</value>
+ </row>
+ <row id="53002" trl="Y">
+  <value column="Name" original="Product Configuration BOM">Cấu hình BOM sản phẩm</value>
+  <value column="Description" original="This form let create a product configure with multy level using options and variants">Biểu mẫu này cho phép tạo cấu hình sản phẩm đa cấp bằng các tùy chọn và biến thể</value>
+  <value column="Help" original='A configurable Bill of Material (CBOM) is used by industries that have multiple options and highly configurable products.&#10;&#10;The CBOM is used to dynamically create "end-items" that a company sells. The benefit of using CBOM structure is it reduces the work-effort needed to maintain product structures. The configurable BOM is most frequently driven by "configurator" software, however it can be enabled manually (manual maintenance is infrequent because its unwieldy to manage the number of permutations and combinations of possible configurations) The development of the CBOM is dependent on having a Modular BOM structure in place (see Modular BOM). The Modular BOM structure provides the assemblies/sub-systems that can be selected to "configure" an end-item.'>Định mức nguyên vật liệu có thể cấu hình (CBOM) được sử dụng trong các ngành công nghiệp có sản phẩm nhiều tùy chọn và khả năng cấu hình cao.
+
+CBOM dùng để tạo động các "thành phẩm cuối" mà công ty bán ra. Lợi ích của cấu trúc CBOM là giảm công sức bảo trì cấu trúc sản phẩm. BOM có thể cấu hình thường được điều khiển bởi phần mềm "cấu hình sản phẩm", tuy nhiên cũng có thể thực hiện thủ công (việc bảo trì thủ công ít phổ biến do khó quản lý số lượng lớn các hoán vị và tổ hợp cấu hình có thể có). Việc xây dựng CBOM phụ thuộc vào cấu trúc BOM mô-đun sẵn có (xem Modular BOM). Cấu trúc BOM mô-đun cung cấp các cụm/phân hệ có thể được chọn để "cấu hình" thành phẩm cuối.</value>
+ </row>
+ <row id="53003" trl="Y">
+  <value column="Name" original="MRP Info">Thông tin MRP</value>
+  <value column="Description" original="Show the detail of MRP calculation">Hiển thị chi tiết tính toán MRP</value>
+  <value column="Help" original="Show the detail of MRP calculation">Hiển thị chi tiết tính toán MRP</value>
+ </row>
+ <row id="53004" trl="Y">
+  <value column="Name" original="Planned Order Approval ">Phê duyệt lệnh dự kiến </value>
+  <value column="Description" original="A planned manufacturing order is a manufacturing order suggested by the MRP process and contains its quantity and its release and promise dates.">Lệnh sản xuất dự kiến là lệnh sản xuất do tiến trình MRP đề xuất, bao gồm số lượng cùng ngày phát hành và ngày cam kết.</value>
+  <value column="Help" original="A planned manufacturing order is a manufacturing order suggested by the MRP process and contains its quantity and its release and promise dates. when you approve a manufacturing planned order you convert it in a manufacturing order with the status of In Process.&#10;&#10;When you approve a planned order you are telling the system that the manufacturing order is ready to start its process with the approval you change the order status from Draft to In Process.">Lệnh sản xuất dự kiến là lệnh sản xuất do tiến trình MRP đề xuất, bao gồm số lượng cùng ngày phát hành và ngày cam kết. Khi bạn phê duyệt một lệnh sản xuất dự kiến, bạn chuyển đổi nó thành lệnh sản xuất ở trạng thái Đang xử lý.
+
+Khi phê duyệt lệnh dự kiến, bạn báo cho hệ thống biết lệnh sản xuất đã sẵn sàng bắt đầu; việc phê duyệt sẽ chuyển trạng thái lệnh từ Nháp sang Đang xử lý.</value>
+ </row>
+ <row id="53005" trl="Y">
+  <value column="Name" original="CRP Info">Thông tin CRP</value>
+  <value column="Description" original="It shows graphically of the required and available time for each manufacturing resource.">Hiển thị bằng đồ thị thời gian yêu cầu và thời gian khả dụng cho từng nguồn lực sản xuất.</value>
+  <value column="Help" original="It shows graphically of the required and available time for each manufacturing resource.">Hiển thị bằng đồ thị thời gian yêu cầu và thời gian khả dụng cho từng nguồn lực sản xuất.</value>
+ </row>
+ <row id="53006" trl="Y">
+  <value column="Name" original="Resource Load View">Xem tải nguồn lực</value>
+  <value column="Description" original="It shows graphically of the required and available time for each manufacturing resource.">Hiển thị bằng đồ thị thời gian yêu cầu và thời gian khả dụng cho từng nguồn lực sản xuất.</value>
+  <value column="Help" original="It shows graphically of the required and available time for each manufacturing resource.">Hiển thị bằng đồ thị thời gian yêu cầu và thời gian khả dụng cho từng nguồn lực sản xuất.</value>
+ </row>
+ <row id="53007" trl="Y">
+  <value column="Name" original="Order Receipt and Issue">Nhập thành phẩm và xuất vật tư lệnh SX</value>
+  <value column="Description" original="Order Receipt and Issue">Nhập thành phẩm và xuất vật tư lệnh SX</value>
+  <value column="Help" original="The form shows at the upper side static information around the product and the manufacturing resource where it has to be made, it also shows a summary of the quantities to be controlled in the MO such as the Original and delivered quantities and the Quantity to deliver for the MO up to date.&#10;&#10;If the production process requires production in batch, then the Qty Batchs shows the Number of batches the shop floor needs to do and the Qty Batch Size contains the size of every batch to be produced.&#10;&#10;&#10;If you want to issue the MO components before you receive the finished product you should tick the checkbox Is Delivery, this case is recommended when you have a long to medium lead time and you want to have the inventory quantities as reliable as possible at every moment.&#10;&#10;If you have small lead time and you wish to save clerk time then you must tick Is Backflush checkbox and you will receive the finished product at the same time you issue automatically the components&#10;&#10;The Backflush Group field is used when you want to issue just components belonging to this group. (This characteristic could not be included in the current version).&#10;&#10;At the lower part of the window you can find the list of every MO component, this can be modified according with the real products and quantities given to the shop floor.&#10;&#10;The quantities to be issued are selected with the checkbox at the first column of the list of components. If the actual quantity is different from the standard quantity showed in the column Qty to deliver you should edit this field to enter the right quantity to be issued.&#10;&#10;Finally a message box asks if you want to close the OM document, you should click the ok button if this MO does not have any more transactions and has to be closed.&#10;&#10;">Biểu mẫu này hiển thị ở phần trên các thông tin tĩnh về sản phẩm và nguồn lực sản xuất nơi thực hiện, đồng thời tóm tắt các số lượng cần kiểm soát trong lệnh sản xuất (MO) như Số lượng ban đầu, Số lượng đã giao và Số lượng cần giao tính đến hiện tại.
+
+Nếu quy trình sản xuất yêu cầu sản xuất theo mẻ, trường Số mẻ sẽ hiển thị số mẻ mà xưởng cần thực hiện và trường Kích thước mẻ chứa quy mô của mỗi mẻ cần sản xuất.
+
+
+Nếu bạn muốn xuất linh kiện cho MO trước khi nhập thành phẩm, hãy đánh dấu hộp kiểm Đã giao (Is Delivery); trường hợp này được khuyến nghị khi thời gian sản xuất từ trung bình đến dài và bạn muốn số liệu tồn kho luôn chính xác nhất tại mọi thời điểm.
+
+Nếu thời gian sản xuất ngắn và bạn muốn tiết kiệm thời gian nhập liệu, hãy đánh dấu hộp kiểm Xuất lùi tự động (Is Backflush) để nhập thành phẩm đồng thời tự động xuất các linh kiện
+
+Trường Nhóm xuất lùi (Backflush Group) được dùng khi bạn chỉ muốn xuất các linh kiện thuộc nhóm này (tính năng này có thể chưa khả dụng trong phiên bản hiện tại).
+
+Ở phần dưới của cửa sổ là danh sách từng thành phần của MO; danh sách này có thể chỉnh sửa theo sản phẩm và số lượng thực tế đã cấp cho phân xưởng.
+
+Các số lượng cần xuất được chọn bằng hộp kiểm ở cột đầu tiên của danh sách thành phần. Nếu số lượng thực tế khác với số lượng chuẩn hiển thị ở cột SL cần giao, bạn nên sửa trường này để nhập đúng số lượng cần xuất.
+
+Cuối cùng, hộp thoại thông báo sẽ hỏi bạn có muốn đóng chứng từ lệnh sản xuất hay không; hãy nhấn nút OK nếu MO này không còn giao dịch nào nữa và cần đóng lại.
+
+</value>
+ </row>
+ <row id="53008" trl="Y">
+  <value column="Name" original="Generate Movement Manual">Tạo phiếu chuyển kho thủ công</value>
+  <value column="Description" original="Generate Movement to a Order Distribution">Tạo phiếu chuyển kho cho lệnh điều chuyển</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53009" trl="Y">
+  <value column="Name" original="Payroll Action Notice">Thông báo nghiệp vụ tiền lương</value>
+  <value column="Description" original="Payroll Action Notice allows to entry the events that happened with any Employee">Thông báo nghiệp vụ tiền lương cho phép nhập các sự kiện phát sinh đối với nhân viên</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53012" trl="Y">
+  <value column="Name" original="Material Receipt Distribution Order">Phiếu nhập kho lệnh điều chuyển</value>
+  <value column="Description" original="Material Receipt Distribution Order">Phiếu nhập kho lệnh điều chuyển</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53013" trl="Y">
+  <value column="Name" original="Manufacturing Workflow Editor">Trình chỉnh sửa quy trình sản xuất</value>
+  <value column="Description" original="Edit Manufacturing Workflows">Chỉnh sửa quy trình sản xuất</value>
+  <value column="Help" original="Edit the graphical layout of manufacturing workflows">Chỉnh sửa sơ đồ đồ họa của quy trình sản xuất</value>
+ </row>
+ <row id="53016" trl="Y">
+  <value column="Name" original="Accounting Fact Reconciliation (manual)">Đối chiếu bút toán kế toán (thủ công)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53017" trl="Y">
+  <value column="Name" original="BOM Viewer">Trình xem BOM</value>
+  <value column="Description" original="Shows the parent-component relationship for the product entered in the Product field.">Hiển thị mối quan hệ cha - thành phần cho sản phẩm được nhập trong trường Sản phẩm.</value>
+  <value column="Help" original='Selecting a product will display a hierarchy of components and sub-BOMs for that product.&#13;&#10;&#13;&#10;Selecting the "Where Used" check box will display the BOMs that this product is used in.'>Khi chọn một sản phẩm, hệ thống sẽ hiển thị cây phân cấp các thành phần và định mức nguyên vật liệu (BOM) con của sản phẩm đó.
+
+Khi chọn hộp kiểm "Nơi sử dụng", hệ thống sẽ hiển thị các BOM có sử dụng sản phẩm này.</value>
+ </row>
+ <row id="200000" trl="Y">
+  <value column="Name" original="Setup Wizard">Trình hướng dẫn thiết lập</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200001" trl="Y">
+  <value column="Name" original="Reset Password">Đặt lại mật khẩu</value>
+  <value column="Description" original="Reset Password">Đặt lại mật khẩu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200002" trl="Y">
+  <value column="Name" original="Report Wizard">Trình hướng dẫn báo cáo</value>
+  <value column="Description" original="Report Wizard">Trình hướng dẫn báo cáo</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200005" trl="Y">
+  <value column="Name" original="Tab Editor">Trình chỉnh sửa thẻ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200006" trl="Y">
+  <value column="Name" original="Bank Statement Create From Batch">Tạo sổ phụ ngân hàng từ lô</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200008" trl="Y">
+  <value column="Name" original="Captured Process Parameter">Tham số tiến trình đã ghi nhận</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200009" trl="Y">
+  <value column="Name" original="Compare Field Suggestion">So sánh đề xuất trường</value>
+  <value column="Description" original="Review field changes for label, descriptipn and help">Xem xét các thay đổi của trường về nhãn, mô tả và trợ giúp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200010" trl="Y">
+  <value column="Name" original="Compare Context Help Suggestion">So sánh đề xuất trợ giúp ngữ cảnh</value>
+  <value column="Description" original="Review changes for context help">Xem xét các thay đổi về trợ giúp ngữ cảnh</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200011" trl="Y">
+  <value column="Name" original="idempiereMonitor">idempiereMonitor</value>
+  <value column="Description" original="Form to configure access to /idempiereMonitor - do not add to menu">Biểu mẫu cấu hình quyền truy cập /idempiereMonitor - không thêm vào menu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200012" trl="Y">
+  <value column="Name" original="Apache Felix Web Console">Bảng điều khiển web Apache Felix</value>
+  <value column="Description" original="Form to configure access to /osgi/system/console - do not add to menu">Biểu mẫu cấu hình quyền truy cập /osgi/system/console - không thêm vào menu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200015" trl="Y">
+  <value column="Name" original="Plugin Manager">Trình quản lý plugin</value>
+  <value column="Description" original="Plugin Manager">Trình quản lý plugin</value>
+  <value column="Help" original="Plugin Manager">Trình quản lý plugin</value>
+ </row>
+ <row id="200016" trl="Y">
+  <value column="Name" original="Add Authorization Mail Account">Thêm tài khoản email ủy quyền</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200017" trl="Y">
+  <value column="Name" original="Register MFA">Đăng ký MFA</value>
+  <value column="Description" original="Register a multi-factor authentication mechanism">Đăng ký cơ chế xác thực đa yếu tố</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200018" trl="Y">
+  <value column="Name" original="SQL Query">Truy vấn SQL</value>
+  <value column="Description" original="Process SQL Queries">Xử lý các truy vấn SQL</value>
+  <value column="Help" original="Process SQL Queries">Xử lý các truy vấn SQL</value>
+ </row>
+ <row id="200019" trl="Y">
+  <value column="Name" original="Customize Grid View">Tùy chỉnh chế độ xem lưới</value>
+  <value column="Description" original="Form to customize the grid view of tabs in window customization">Biểu mẫu tùy chỉnh chế độ xem lưới của các thẻ trong tùy chỉnh cửa sổ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200020" trl="Y">
+  <value column="Name" original="Account Info">Thông tin tài khoản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200021" trl="Y">
+  <value column="Name" original="Extension Management">Quản lý phần mở rộng</value>
+  <value column="Description" original="Interface to manage the installation and status of iDempiere extensions">Giao diện quản lý cài đặt và trạng thái các phần mở rộng iDempiere</value>
+  <value column="Help" original="Use this form to manage bundled and external extensions. You can install new extensions, update installed extensions and disable or uninstall extensions that are no longer required">Sử dụng biểu mẫu này để quản lý các phần mở rộng đi kèm và bên ngoài. Bạn có thể cài đặt phần mở rộng mới, cập nhật phần mở rộng đã cài đặt và tắt hoặc gỡ cài đặt các phần mở rộng không còn cần thiết</value>
+ </row>
+</idempiereTrl>

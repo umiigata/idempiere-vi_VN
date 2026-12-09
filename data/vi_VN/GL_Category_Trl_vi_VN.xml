@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="GL_Category">
+ <row id="0" trl="Y">
+  <value column="Name" original="None">Không có</value>
+  <value column="PrintName" original=""/>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="Manual">Thủ công</value>
+  <value column="PrintName" original=""/>
+ </row>
+ <row id="109" trl="Y">
+  <value column="Name" original="AR Invoice">Hóa đơn bán hàng</value>
+  <value column="PrintName" original=""/>
+ </row>
+ <row id="110" trl="Y">
+  <value column="Name" original="AR Receipt">Phiếu thu</value>
+  <value column="PrintName" original=""/>
+ </row>
+ <row id="111" trl="Y">
+  <value column="Name" original="Material Management">Quản lý vật tư</value>
+  <value column="PrintName" original=""/>
+ </row>
+ <row id="112" trl="Y">
+  <value column="Name" original="AP Invoice">Hóa đơn mua hàng</value>
+  <value column="PrintName" original=""/>
+ </row>
+ <row id="113" trl="Y">
+  <value column="Name" original="AP Payment">Phiếu chi</value>
+  <value column="PrintName" original=""/>
+ </row>
+ <row id="50000" trl="Y">
+  <value column="Name" original="Payroll">Bảng lương</value>
+  <value column="PrintName" original=""/>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="Manufacturing">Sản xuất</value>
+  <value column="PrintName" original=""/>
+ </row>
+ <row id="50002" trl="Y">
+  <value column="Name" original="Distribution">Phân bổ</value>
+  <value column="PrintName" original=""/>
+ </row>
+</idempiereTrl>

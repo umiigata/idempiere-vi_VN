@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_PrintFormatItem">
+ <row id="2147" trl="Y">
+  <value column="Name" original="Rectangle">Hình chữ nhật</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2148" trl="Y">
+  <value column="Name" original="Product Image">Hình ảnh sản phẩm</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2325" trl="Y">
+  <value column="Name" original="DocumentNo Barcode">Mã vạch số chứng từ</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2326" trl="Y">
+  <value column="Name" original="UPC">UPC</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="2327" trl="Y">
+  <value column="Name" original="Postal">Mã bưu chính</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="50477" trl="Y">
+  <value column="Name" original="VendorProductNo">Mã sản phẩm NCC</value>
+  <value column="PrintName" original="VendorProductNo">Mã sản phẩm NCC</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="50992" trl="Y">
+  <value column="Name" original="Setup T">TG thiết lập</value>
+  <value column="PrintName" original="Setup">Thiết lập</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51001" trl="Y">
+  <value column="Name" original="Cost T">Giá vốn T</value>
+  <value column="PrintName" original="Cost T">Giá vốn T</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51005" trl="Y">
+  <value column="Name" original="Cost TL">Giá vốn TL</value>
+  <value column="PrintName" original="Cost TL">Giá vốn TL</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51006" trl="Y">
+  <value column="Name" original="Cost LL">Giá vốn LL</value>
+  <value column="PrintName" original="Cost LL">Giá vốn LL</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51013" trl="Y">
+  <value column="Name" original="Levels">Các cấp</value>
+  <value column="PrintName" original="Levels">Các cấp</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51018" trl="Y">
+  <value column="Name" original="Parent">Cấp cha</value>
+  <value column="PrintName" original="Parent">Cấp cha</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51026" trl="Y">
+  <value column="Name" original="Acct Schema">Lược đồ kế toán</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51066" trl="Y">
+  <value column="Name" original="F Cost">Giá vốn F</value>
+  <value column="PrintName" original="F  Cost">Giá vốn F</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51067" trl="Y">
+  <value column="Name" original="F Cost LL">Giá vốn F LL</value>
+  <value column="PrintName" original="F  Cost LL">Giá vốn F LL</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51068" trl="Y">
+  <value column="Name" original="S Cost">Giá vốn S</value>
+  <value column="PrintName" original="S Cost">Giá vốn S</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51069" trl="Y">
+  <value column="Name" original="Frozen">Đã cố định</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51074" trl="Y">
+  <value column="Name" original="Description">Mô tả</value>
+  <value column="PrintName" original="Description">Mô tả</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51075" trl="Y">
+  <value column="Name" original="Help">Trợ giúp</value>
+  <value column="PrintName" original="Help">Trợ giúp</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51076" trl="Y">
+  <value column="Name" original="Help">Trợ giúp</value>
+  <value column="PrintName" original="Help">Trợ giúp</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="51337" trl="Y">
+  <value column="Name" original="PP_Order_Node_ID">PP_Order_Node_ID</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200010" trl="Y">
+  <value column="Name" original="Standard Cost">Giá thành định mức</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200011" trl="Y">
+  <value column="Name" original="Std Cost Amount Sum">Tổng tiền giá thành định mức</value>
+  <value column="PrintName" original="Std Cost Amount Sum">Tổng tiền giá thành định mức</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200067" trl="Y">
+  <value column="Name" original="Report Title">Tiêu đề báo cáo</value>
+  <value column="PrintName" original="Single Level BOM">BOM một cấp</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200068" trl="Y">
+  <value column="Name" original="Label Part Number">Nhãn mã linh kiện</value>
+  <value column="PrintName" original="Part Number">Mã linh kiện</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200069" trl="Y">
+  <value column="Name" original="Label Product Name">Nhãn tên sản phẩm</value>
+  <value column="PrintName" original="Product Name">Tên sản phẩm</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200070" trl="Y">
+  <value column="Name" original="Label Product Category">Nhãn nhóm sản phẩm</value>
+  <value column="PrintName" original="Product Category">Nhóm sản phẩm</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200071" trl="Y">
+  <value column="Name" original="Label Part Type">Nhãn loại linh kiện</value>
+  <value column="PrintName" original="Part Type">Loại bộ phận</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200072" trl="Y">
+  <value column="Name" original="Label Unit Of Measure">Nhãn đơn vị tính</value>
+  <value column="PrintName" original="Unit of Measure">Đơn vị tính</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200073" trl="Y">
+  <value column="Name" original="Label Locator">Nhãn vị trí kho</value>
+  <value column="PrintName" original="Locator">Vị trí kho</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200074" trl="Y">
+  <value column="Name" original="Label Standard Cost">Nhãn giá thành định mức</value>
+  <value column="PrintName" original="Standard Cost">Giá thành định mức</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200075" trl="Y">
+  <value column="Name" original="Part Type">Loại bộ phận</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200076" trl="Y">
+  <value column="Name" original="Standard Cost">Giá thành định mức</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200077" trl="Y">
+  <value column="Name" original="Label Bill of Materials">Nhãn định mức NVL (BOM)</value>
+  <value column="PrintName" original="Bill of Materials">Định mức nguyên vật liệu (BOM)</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200078" trl="Y">
+  <value column="Name" original="Label Manufactured">Nhãn tự sản xuất</value>
+  <value column="PrintName" original="Manufactured">Được sản xuất</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200079" trl="Y">
+  <value column="Name" original="Label Purchased">Nhãn mua ngoài</value>
+  <value column="PrintName" original="Purchased">Được mua</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200080" trl="Y">
+  <value column="Name" original="Label Sold">Nhãn bán ra</value>
+  <value column="PrintName" original="Sold">Được bán</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200081" trl="Y">
+  <value column="Name" original="Label Kanban">Nhãn Kanban</value>
+  <value column="PrintName" original="Kanban Controlled">Kiểm soát Kanban</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200085" trl="Y">
+  <value column="Name" original="Label BOM Verified">Nhãn BOM đã xác minh</value>
+  <value column="PrintName" original="BOM Verified">BOM đã xác minh</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200153" trl="Y">
+  <value column="Name" original="Master BOM">BOM chính</value>
+  <value column="PrintName" original="Master BOM">BOM chính</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200408" trl="Y">
+  <value column="Name" original="Test Print Format for UUID Based Table">Mẫu in thử cho bảng dùng UUID</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200413" trl="Y">
+  <value column="Name" original="Detail">Chi tiết</value>
+  <value column="PrintName" original=""/>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200534" trl="Y">
+  <value column="Name" original="Account">Tài khoản</value>
+  <value column="PrintName" original="Account">Tài khoản</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+ <row id="200535" trl="Y">
+  <value column="Name" original="BPartner">Đối tác</value>
+  <value column="PrintName" original="Business Partner">Đối tác</value>
+  <value column="PrintNameSuffix" original=""/>
+ </row>
+</idempiereTrl>

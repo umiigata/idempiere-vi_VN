@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="PA_DocumentStatus">
+ <row id="200000" trl="Y">
+  <value column="Name" original="Sales Orders received today">Đơn bán hàng nhận hôm nay</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200001" trl="Y">
+  <value column="Name" original="Pending Customer Shipments">Phiếu xuất kho giao hàng chờ xử lý</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200002" trl="Y">
+  <value column="Name" original="Notice">Thông báo</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200003" trl="Y">
+  <value column="Name" original="Request">Yêu cầu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200004" trl="Y">
+  <value column="Name" original="Workflow Activities">Hoạt động quy trình</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200005" trl="Y">
+  <value column="Name" original="Unprocessed Documents">Chứng từ chưa xử lý</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200006" trl="Y">
+  <value column="Name" original="Passwords are not hashed">Mật khẩu chưa được băm</value>
+  <value column="Description" original="Password hashing is not enabled">Tính năng băm mật khẩu chưa được bật</value>
+  <value column="Help" original="Storing passwords in plain text or using reversible encryption is insecure. We recommend running the 'Convert password to hashes' process to implement a one-way hashing algorithm instead.">Lưu trữ mật khẩu dưới dạng văn bản thuần hoặc sử dụng mã hóa hai chiều là không an toàn. Chúng tôi khuyến nghị chạy tiến trình 'Chuyển đổi mật khẩu sang mã băm' để áp dụng thuật toán băm một chiều thay thế.</value>
+ </row>
+ <row id="200007" trl="Y">
+  <value column="Name" original="Default Passwords">Mật khẩu mặc định</value>
+  <value column="Description" original="Users with default passwords have been found">Đã phát hiện người dùng sử dụng mật khẩu mặc định</value>
+  <value column="Help" original="To prevent unauthorized access, locate the affected users within the tenant and assign them strong, unique passwords.">Để ngăn chặn truy cập trái phép, hãy xác định các người dùng bị ảnh hưởng trong doanh nghiệp và gán cho họ mật khẩu mạnh, duy nhất.</value>
+ </row>
+ <row id="200008" trl="Y">
+  <value column="Name" original="System Status">Trạng thái hệ thống</value>
+  <value column="Description" original="System Status Evaluation">Trạng thái hệ thống: Đánh giá</value>
+  <value column="Help" original="When System Status remains in Evaluation some critical information may be disclosed on the login page.&#10;Consider changing the System Status to 'Implementation' or 'Production' and also setting the SysConfig values for:&#10;APPLICATION_MAIN_VERSION_SHOWN&#10;APPLICATION_DATABASE_VERSION_SHOWN&#10;APPLICATION_IMPLEMENTATION_VENDOR_SHOWN&#10;APPLICATION_JVM_VERSION_SHOWN&#10;APPLICATION_OS_INFO_SHOWN&#10;APPLICATION_HOST_SHOWN">Khi Trạng thái hệ thống vẫn ở chế độ Đánh giá ('Evaluation'), một số thông tin quan trọng có thể bị lộ trên trang đăng nhập.
+Hãy cân nhắc đổi Trạng thái hệ thống sang 'Implementation' hoặc 'Production', đồng thời thiết lập giá trị SysConfig cho:
+APPLICATION_MAIN_VERSION_SHOWN
+APPLICATION_DATABASE_VERSION_SHOWN
+APPLICATION_IMPLEMENTATION_VENDOR_SHOWN
+APPLICATION_JVM_VERSION_SHOWN
+APPLICATION_OS_INFO_SHOWN
+APPLICATION_HOST_SHOWN</value>
+ </row>
+ <row id="200009" trl="Y">
+  <value column="Name" original="No password policy">Chưa có chính sách mật khẩu</value>
+  <value column="Description" original="No password policy is configured">Chưa cấu hình chính sách mật khẩu</value>
+  <value column="Help" original="We recommend setting up password rules to ensure that users create strong and secure passwords. Once configured, make sure that the policy is assigned to the System tenant.">Chúng tôi khuyến nghị thiết lập các quy tắc mật khẩu để đảm bảo người dùng tạo mật khẩu mạnh và an toàn. Sau khi cấu hình, hãy đảm bảo chính sách này được gán cho doanh nghiệp System.</value>
+ </row>
+ <row id="200010" trl="Y">
+  <value column="Name" original="Users without MFA">Người dùng chưa bật MFA</value>
+  <value column="Description" original="Users without Multifactor Authentication">Người dùng chưa thiết lập xác thực đa yếu tố (MFA)</value>
+  <value column="Help" original="There are users without multi-factor authentication configured.  Consider advising these users to enable and configure MFA.">Có người dùng chưa được cấu hình xác thực đa yếu tố. Hãy cân nhắc hướng dẫn những người dùng này bật và cấu hình MFA.</value>
+ </row>
+ <row id="200011" trl="Y">
+  <value column="Name" original="Default Root Folder Browser">Thư mục gốc mặc định của trình duyệt tệp</value>
+  <value column="Description" original="The SysConfig ZK_ROOT_FOLDER_BROWSER has not been configured">Tham số cấu hình hệ thống ZK_ROOT_FOLDER_BROWSER chưa được cấu hình</value>
+  <value column="Help" original="The System Configurator specifies the base directory for 'Folder' fields and parameters. It currently defaults to IDEMPIERE_HOME. For enhanced security and to prevent unauthorized access to sensitive system files, such as logs or plugin binaries, we recommend setting a more restricted directory.">Trình cấu hình hệ thống quy định thư mục gốc cho các trường và tham số loại 'Folder'. Hiện tại giá trị mặc định là IDEMPIERE_HOME. Để tăng cường bảo mật và ngăn chặn truy cập trái phép vào các tệp hệ thống nhạy cảm như nhật ký (logs) hoặc tệp nhị phân plugin, chúng tôi khuyến nghị thiết lập một thư mục hạn chế hơn.</value>
+ </row>
+ <row id="200012" trl="Y">
+  <value column="Name" original="Advanced Roles">Vai trò nâng cao</value>
+  <value column="Description" original="Advanced Roles assigned to Users">Các vai trò nâng cao được gán cho người dùng</value>
+  <value column="Help" original="Be careful about which advanced roles you assign to which users.  Consider advanced roles as SuperUser; they have access to all security vulnerabilities.  You must also consider the SuperUser role as having access to the operating system user that was used to install iDempiere on the server.  In other words, advanced roles provide access to iDempiere features that can easily be exploited to gain access to SuperUser in the application, the database as a DBA and the operating system as the user running the iDempiere server.">Hãy cẩn trọng khi gán các vai trò nâng cao cho người dùng. Hãy coi các vai trò nâng cao tương đương SuperUser; chúng có quyền tiếp cận mọi lỗ hổng bảo mật. Bạn cũng cần coi vai trò SuperUser có quyền truy cập vào người dùng hệ điều hành đã dùng để cài đặt iDempiere trên máy chủ. Nói cách khác, vai trò nâng cao cấp quyền sử dụng các tính năng iDempiere có thể dễ dàng bị khai thác để chiếm quyền SuperUser trong ứng dụng, quyền DBA trong cơ sở dữ liệu và quyền người dùng chạy máy chủ iDempiere trên hệ điều hành.</value>
+ </row>
+ <row id="200013" trl="Y">
+  <value column="Name" original="No User Locking">Chưa bật khóa người dùng</value>
+  <value column="Description" original="User locking is not configured">Chưa cấu hình cơ chế khóa người dùng</value>
+  <value column="Help" original="Consider configuring a user locking mechanism.">Hãy cân nhắc cấu hình cơ chế khóa người dùng.</value>
+ </row>
+ <row id="200014" trl="Y">
+  <value column="Name" original="Unencrypted sensitive data">Dữ liệu nhạy cảm chưa mã hóa</value>
+  <value column="Description" original="Sensitive columns not encrypted">Các cột dữ liệu nhạy cảm chưa được mã hóa</value>
+  <value column="Help" original="We have detected columns containing sensitive data that lack encryption. Make sure that all fields storing passwords, credit card numbers or other sensitive business data are properly encrypted.">Hệ thống đã phát hiện các cột chứa dữ liệu nhạy cảm chưa được mã hóa. Hãy đảm bảo tất cả các trường lưu trữ mật khẩu, số thẻ tín dụng hoặc dữ liệu kinh doanh nhạy cảm khác đều được mã hóa đúng cách.</value>
+ </row>
+ <row id="200015" trl="Y">
+  <value column="Name" original="Legacy Encryption key">Khóa mã hóa cũ</value>
+  <value column="Description" original="Legacy Encryption key detected">Phát hiện khóa mã hóa cũ</value>
+  <value column="Help" original="Legacy key algorithm DES encryption detected – migration to a stronger algorithm is recommended.&#10;&#10;&lt;br&gt;&lt;br&gt;&#10;&lt;b&gt;WARNING!&lt;/b&gt; Before changing the algorithm, please note that if you already have encrypted data in your database, changing the key will render all the encrypted information unreadable. First, decrypt all encrypted columns, then apply the new encryption key and re-encrypt the columns.&#10;&#10;&lt;br&gt;&#10;This can be done simply by adding the file 'idempiere-ks.properties' to your 'IDEMPIERE_HOME' folder with the following content:&#10;&lt;pre&gt;&#10;algorithm=AES&#10;password=mySecurePassword&#10;&lt;/pre&gt;&#10;&#10;You can use AES or another supported algorithm and replace 'mySecurePassword' with a password of your choice.  Please save this password carefully, as if you lose it, you will also lose access to all your encrypted data.">Phát hiện thuật toán khóa mã hóa DES cũ – khuyến nghị chuyển đổi sang thuật toán mạnh hơn.
+
+&lt;br&gt;&lt;br&gt;
+&lt;b&gt;CẢNH BÁO!&lt;/b&gt; Trước khi đổi thuật toán, xin lưu ý rằng nếu cơ sở dữ liệu của bạn đã có dữ liệu được mã hóa, việc đổi khóa sẽ làm toàn bộ thông tin đã mã hóa không thể đọc được nữa. Trước tiên, hãy giải mã tất cả các cột đã mã hóa, sau đó áp dụng khóa mã hóa mới và mã hóa lại các cột đó.
+
+&lt;br&gt;
+Bạn có thể thực hiện việc này đơn giản bằng cách thêm tệp 'idempiere-ks.properties' vào thư mục 'IDEMPIERE_HOME' với nội dung sau:
+&lt;pre&gt;
+algorithm=AES
+password=mySecurePassword
+&lt;/pre&gt;
+
+Bạn có thể dùng AES hoặc một thuật toán khác được hỗ trợ và thay 'mySecurePassword' bằng mật khẩu bạn chọn. Vui lòng lưu giữ mật khẩu này cẩn thận, vì nếu làm mất, bạn cũng sẽ mất quyền truy cập vào toàn bộ dữ liệu đã mã hóa.</value>
+ </row>
+</idempiereTrl>

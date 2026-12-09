@@ -1,0 +1,5 @@
+vi_VN.zip
+*.csv
+.DS_Store
+__pycache__/
+*.pyc

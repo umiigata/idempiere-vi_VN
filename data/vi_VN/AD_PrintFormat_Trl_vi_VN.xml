@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_PrintFormat">
+ <row id="100" trl="Y">
+  <value column="Name" original="Order_Header  ** TEMPLATE **">Tiêu đề đơn hàng ** MẪU **</value>
+  <value column="Description" original="Standard Order Header">Tiêu đề đơn hàng chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="101" trl="Y">
+  <value column="Name" original="Order_LineTax  ** TEMPLATE **">Dòng &amp; Thuế đơn hàng ** MẪU **</value>
+  <value column="Description" original="Standard Order Line&amp;Tax">Dòng và thuế đơn hàng chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="102" trl="Y">
+  <value column="Name" original="Invoice_Header  ** TEMPLATE **">Tiêu đề hóa đơn ** MẪU **</value>
+  <value column="Description" original="Standard Invoice Header">Tiêu đề hóa đơn chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Name" original="Invoice_LineTax  ** TEMPLATE **">Dòng &amp; Thuế hóa đơn ** MẪU **</value>
+  <value column="Description" original="Standard Invoice Line&amp;Tax Lines">Các dòng hàng và thuế hóa đơn chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="104" trl="Y">
+  <value column="Name" original="InOut_Header ** TEMPLATE **">Tiêu đề xuất/nhập kho ** MẪU **</value>
+  <value column="Description" original="Standard Shipment Header">Tiêu đề phiếu xuất kho chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="105" trl="Y">
+  <value column="Name" original="InOut_Line  ** TEMPLATE **">Dòng xuất/nhập kho ** MẪU **</value>
+  <value column="Description" original="Standard Shipment Lines">Các dòng phiếu xuất kho chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="106" trl="Y">
+  <value column="Name" original="PaySelection_Check  ** TEMPLATE **">Séc chọn thanh toán ** MẪU **</value>
+  <value column="Description" original="Standard Check with Remittance Info">Séc chuẩn kèm thông tin chuyển tiền</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="107" trl="Y">
+  <value column="Name" original="PaySelection_Remittance_Lines  ** TEMPLATE **">Dòng bảng kê chuyển tiền ** MẪU **</value>
+  <value column="Description" original="Standard Check/Remittance Lines">Các dòng séc/chuyển tiền chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="PaySelection_Remittance  ** TEMPLATE **">Bảng kê chuyển tiền ** MẪU **</value>
+  <value column="Description" original="Standard Remittance Header">Tiêu đề bảng kê chuyển tiền chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="118" trl="Y">
+  <value column="Name" original="Order Header">Tiêu đề đơn hàng</value>
+  <value column="Description" original="Standard Order Header">Tiêu đề đơn hàng chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="119" trl="Y">
+  <value column="Name" original="Order LineTax">Dòng &amp; Thuế đơn hàng</value>
+  <value column="Description" original="Standard Order Line&amp;Tax">Dòng và thuế đơn hàng chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="120" trl="Y">
+  <value column="Name" original="Invoice Header">Tiêu đề hóa đơn</value>
+  <value column="Description" original="Standard Invoice Header">Tiêu đề hóa đơn chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="121" trl="Y">
+  <value column="Name" original="Invoice LineTax">Dòng &amp; Thuế hóa đơn</value>
+  <value column="Description" original="Standard Invoice Line&amp;Tax Lines">Các dòng hàng và thuế hóa đơn chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="122" trl="Y">
+  <value column="Name" original="Shipment Header">Tiêu đề phiếu xuất kho</value>
+  <value column="Description" original="Standard Shipment Header">Tiêu đề phiếu xuất kho chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="123" trl="Y">
+  <value column="Name" original="Shipment Line">Dòng phiếu xuất kho</value>
+  <value column="Description" original="Standard Shipment Lines">Các dòng phiếu xuất kho chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="124" trl="Y">
+  <value column="Name" original="Check">Séc</value>
+  <value column="Description" original="Standard Check with Remittance Info">Séc chuẩn kèm thông tin chuyển tiền</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="125" trl="Y">
+  <value column="Name" original="Remittance Lines">Dòng bảng kê chuyển tiền</value>
+  <value column="Description" original="Standard Check/Remittance Lines">Các dòng séc/chuyển tiền chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="126" trl="Y">
+  <value column="Name" original="Remittance">Bảng kê chuyển tiền</value>
+  <value column="Description" original="Standard Remittance Header">Tiêu đề bảng kê chuyển tiền chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="134" trl="Y">
+  <value column="Name" original="Statement of Accounts">Bảng đối chiếu công nợ</value>
+  <value column="Description" original="Statement of Accounts">Bảng đối chiếu công nợ</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="139" trl="Y">
+  <value column="Name" original="Project_Header ** TEMPLATE **">Tiêu đề dự án ** MẪU **</value>
+  <value column="Description" original="Standard Project">Dự án chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="140" trl="Y">
+  <value column="Name" original="Project_Details ** TEMPLATE **">Chi tiết dự án ** MẪU **</value>
+  <value column="Description" original="Standard Project Detail">Chi tiết dự án chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="142" trl="Y">
+  <value column="Name" original="Test Report">Báo cáo thử nghiệm</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="143" trl="Y">
+  <value column="Name" original="Test Form">Biểu mẫu thử nghiệm</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="148" trl="Y">
+  <value column="Name" original="RfQResponseLine ** TEMPLATE **">Dòng phản hồi RfQ ** MẪU **</value>
+  <value column="Description" original="Standard RfQ Response Line">Dòng phản hồi yêu cầu báo giá (RfQ) chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="149" trl="Y">
+  <value column="Name" original="RfQResponse ** TEMPLATE **">Phản hồi RfQ ** MẪU **</value>
+  <value column="Description" original="Standard RfQ Response">Phản hồi yêu cầu báo giá (RfQ) chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="151" trl="Y">
+  <value column="Name" original="Dunning_Header ** TEMPLATE **">Tiêu đề thư nhắc nợ ** MẪU **</value>
+  <value column="Description" original="Standard Dunning Letter">Thư nhắc nợ chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="152" trl="Y">
+  <value column="Name" original="Dunning_Line ** TEMPLATE **">Dòng thư nhắc nợ ** MẪU **</value>
+  <value column="Description" original="Standard Dunning Letter Lines">Các dòng thư nhắc nợ chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="153" trl="Y">
+  <value column="Name" original="Inventory Move Hdr (Example)">Tiêu đề chuyển kho (Ví dụ)</value>
+  <value column="Description" original="Example">Ví dụ</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="154" trl="Y">
+  <value column="Name" original="Inventory Move Line (Example)">Dòng chuyển kho (Ví dụ)</value>
+  <value column="Description" original="Example">Ví dụ</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="155" trl="Y">
+  <value column="Name" original="Inventory Physical Line (Example)">Dòng kiểm kê kho (Ví dụ)</value>
+  <value column="Description" original="Example">Ví dụ</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="156" trl="Y">
+  <value column="Name" original="Inventory Physical Hdr (Example)">Tiêu đề kiểm kê kho (Ví dụ)</value>
+  <value column="Description" original="Example">Ví dụ</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="161" trl="Y">
+  <value column="Name" original="Reference List">Danh sách tham chiếu</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="162" trl="Y">
+  <value column="Name" original="Message">Thông báo</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="163" trl="Y">
+  <value column="Name" original="Report Line">Dòng báo cáo</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="164" trl="Y">
+  <value column="Name" original="Report Source">Nguồn báo cáo</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="167" trl="Y">
+  <value column="Name" original="Process">Tiến trình</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50000" trl="Y">
+  <value column="Name" original="MRP Review">Xem xét MRP</value>
+  <value column="Description" original="MRP Detail">Chi tiết MRP</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="Manufacturing_Order_Header ** TEMPLATE **">Tiêu đề lệnh sản xuất ** MẪU **</value>
+  <value column="Description" original="Manufacturing Order">Lệnh sản xuất</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50002" trl="Y">
+  <value column="Name" original="Manufacturing_Order_BOMLine ** TEMPLATE **">Dòng BOM lệnh sản xuất ** MẪU **</value>
+  <value column="Description" original="Manufacturing Order BOM Line">Dòng BOM lệnh sản xuất</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50003" trl="Y">
+  <value column="Name" original="Manufacturing Orders Review  ">Xem xét lệnh sản xuất  </value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50004" trl="Y">
+  <value column="Name" original="Manufacturing Orders Review   Copiar registro 4082309">Xem xét lệnh sản xuất   Sao chép bản ghi 4082309</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50005" trl="Y">
+  <value column="Name" original="Component Check">Kiểm tra thành phần</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50006" trl="Y">
+  <value column="Name" original="Order Transactions">Giao dịch lệnh</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50007" trl="Y">
+  <value column="Name" original="Order Transactions Copiar registro 14306576">Giao dịch lệnh Sao chép bản ghi 14306576</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50008" trl="Y">
+  <value column="Name" original="RV_PP_Operation_Activity &amp;Copy Record 4622012">RV_PP_Operation_Activity &amp;Sao chép bản ghi 4622012</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50009" trl="Y">
+  <value column="Name" original="Operation Activity ** TEMPLATE **">Hoạt động công đoạn ** MẪU **</value>
+  <value column="Description" original="Operation Activity ** TEMPLATE **">Hoạt động công đoạn ** MẪU **</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50010" trl="Y">
+  <value column="Name" original="DistributionOrder_Line  ** TEMPLATE **">Dòng lệnh điều chuyển ** MẪU **</value>
+  <value column="Description" original="Standard Order Line">Dòng đơn hàng chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50011" trl="Y">
+  <value column="Name" original="DistributionOrder_Header  ** TEMPLATE **">Tiêu đề lệnh điều chuyển ** MẪU **</value>
+  <value column="Description" original="Standard Order Header">Tiêu đề đơn hàng chuẩn</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50012" trl="Y">
+  <value column="Name" original="Product Costing">Tính giá thành sản phẩm</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50013" trl="Y">
+  <value column="Name" original="Multi Level BOM &amp; Formula Detail">Chi tiết BOM &amp; Công thức đa cấp</value>
+  <value column="Description" original="Multi Level BOM &amp; Formula Detail">Chi tiết BOM &amp; Công thức đa cấp</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50014" trl="Y">
+  <value column="Name" original="Asset Disposal Expense Entry Rpt &amp;Copy Record 1500673861">BC chi phí thanh lý TS &amp;Sao chép bản ghi 1500673861</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50015" trl="Y">
+  <value column="Name" original="Asset Disposal Expense Entry Rpt">Báo cáo bút toán chi phí thanh lý TS</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50016" trl="Y">
+  <value column="Name" original="Asset Transfer Entry">Bút toán điều chuyển tài sản</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50017" trl="Y">
+  <value column="Name" original="Asset Transfer Entry &amp;Copy Record 733003674">Bút toán điều chuyển TS &amp;Sao chép bản ghi 733003674</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50018" trl="Y">
+  <value column="Name" original="Asset Split Entry &amp;Copy Record 895559168">Bút toán tách TS &amp;Sao chép bản ghi 895559168</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50019" trl="Y">
+  <value column="Name" original="Asset Split Entry">Bút toán tách tài sản</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50020" trl="Y">
+  <value column="Name" original="Depreciation Expense Entry &amp;Copy Record 1166440766">Bút toán CP khấu hao &amp;Sao chép bản ghi 1166440766</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50021" trl="Y">
+  <value column="Name" original="Depreciation Expense Entry">Bút toán chi phí khấu hao</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50022" trl="Y">
+  <value column="Name" original="Asset Depreciation Forecast &amp;Copy Record 1622765813">Dự báo khấu hao TS &amp;Sao chép bản ghi 1622765813</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50023" trl="Y">
+  <value column="Name" original="Asset Depreciation Forecast">Dự báo khấu hao tài sản</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50024" trl="Y">
+  <value column="Name" original="RV_Asset_Parent_Report">RV_Asset_Parent_Report</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50025" trl="Y">
+  <value column="Name" original="RV_Depreciation_Table">RV_Depreciation_Table</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50026" trl="Y">
+  <value column="Name" original="Spread Report">Báo cáo phân bổ</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50027" trl="Y">
+  <value column="Name" original="RV_Asset_Depreciation_Method">RV_Asset_Depreciation_Method</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50028" trl="Y">
+  <value column="Name" original="RV_Asset_Convention_Rpt">RV_Asset_Convention_Rpt</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50029" trl="Y">
+  <value column="Name" original="RV_Depreciation_Calculation_Methods">RV_Depreciation_Calculation_Methods</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50030" trl="Y">
+  <value column="Name" original="RV_Asset_Group_Defaults">RV_Asset_Group_Defaults</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50031" trl="Y">
+  <value column="Name" original="Inbound Charge Entry Report">Báo cáo bút toán nhập chi phí</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50032" trl="Y">
+  <value column="Name" original="Forecast Report">Báo cáo dự báo</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50033" trl="Y">
+  <value column="Name" original="Forecast Report by Period">Báo cáo dự báo theo kỳ</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50035" trl="Y">
+  <value column="Name" original="Multi Level BOM &amp; Formula Detail &amp;Copy Record 1746519845">BOM &amp; Công thức đa cấp &amp;Sao chép bản ghi 1746519845</value>
+  <value column="Description" original="Multi Level BOM &amp; Formula Detail">Chi tiết BOM &amp; Công thức đa cấp</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50036" trl="Y">
+  <value column="Name" original="Forecast Report &amp;Copy Record 1630346308">Báo cáo dự báo &amp;Sao chép bản ghi 1630346308</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50037" trl="Y">
+  <value column="Name" original="Manufacturing_Order_Node ** TEMPLATE **">Công đoạn lệnh sản xuất ** MẪU **</value>
+  <value column="Description" original="Manufacturing Order Node">Công đoạn lệnh sản xuất</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50038" trl="Y">
+  <value column="Name" original="Cost BOM Multi Level Review">Xem xét giá thành BOM đa cấp</value>
+  <value column="Description" original="Cost BOM Multi Level Review">Xem xét giá thành BOM đa cấp</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50040" trl="Y">
+  <value column="Name" original="Manufacturing_Order_BOMLine_Component ** TEMPLATE **">Thành phần dòng BOM lệnh SX ** MẪU **</value>
+  <value column="Description" original="Manufacturing Order BOM Line">Dòng BOM lệnh sản xuất</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50041" trl="Y">
+  <value column="Name" original="Manufacturing_Order_BOM_Header ** TEMPLATE **">Tiêu đề BOM lệnh SX ** MẪU **</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50042" trl="Y">
+  <value column="Name" original="Manufacturing_Order_Workflow_Header ** TEMPLATE **">Tiêu đề quy trình lệnh SX ** MẪU **</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50043" trl="Y">
+  <value column="Name" original="Manufacturing_Order_Node_Product ** TEMPLATE **">Sản phẩm công đoạn lệnh SX ** MẪU **</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50044" trl="Y">
+  <value column="Name" original="Manufacturing_Order_BOMLine_Packing** TEMPLATE **">Dòng BOM đóng gói lệnh SX ** MẪU **</value>
+  <value column="Description" original="Manufacturing Order BOM Line">Dòng BOM lệnh sản xuất</value>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50045" trl="Y">
+  <value column="Name" original="Manufacturing_Order_BOM_Header_Packing ** TEMPLATE **">Tiêu đề BOM đóng gói lệnh SX ** MẪU **</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50051" trl="Y">
+  <value column="Name" original="Accounting Fact Reconciliation">Đối chiếu bút toán kế toán</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="50057" trl="Y">
+  <value column="Name" original="Indented Bill of Material">Định mức NVL (BOM) phân cấp</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="200000" trl="Y">
+  <value column="Name" original="BOM Line">Dòng BOM</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="200001" trl="Y">
+  <value column="Name" original="Single Level BOM">BOM một cấp</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="200002" trl="Y">
+  <value column="Name" original="1099 Extract">Trích xuất 1099</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="200005" trl="Y">
+  <value column="Name" original="Bank Register Report">Báo cáo sổ đăng ký ngân hàng</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="200006" trl="Y">
+  <value column="Name" original="Product/Component Where Used">Nơi sử dụng sản phẩm/thành phần</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="200007" trl="Y">
+  <value column="Name" original="Simple Fact View">Xem bút toán kế toán đơn giản</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="200014" trl="Y">
+  <value column="Name" original="Trial Balance Report">Báo cáo bảng cân đối số phát sinh</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="200016" trl="Y">
+  <value column="Name" original="TestUUDet Print Format">Mẫu in TestUUDet</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="200017" trl="Y">
+  <value column="Name" original="TestUU Print Format">Mẫu in TestUU</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+ <row id="200018" trl="Y">
+  <value column="Name" original="Tab">Thẻ</value>
+  <value column="Description" original=""/>
+  <value column="FileNamePattern" original=""/>
+ </row>
+</idempiereTrl>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="M_PriceList">
+ <row id="101" trl="Y">
+  <value column="Name" original="Standard">Chuẩn</value>
+  <value column="Description" original="This is the sales price list and we create it based on the Purchase list">Đây là bảng giá bán và được tạo dựa trên bảng giá mua</value>
+ </row>
+ <row id="102" trl="Y">
+  <value column="Name" original="Purchase">Mua hàng</value>
+  <value column="Description" original='This list is created first - the "root" of the other price lists'>Bảng giá này được tạo đầu tiên - là bảng giá "gốc" của các bảng giá khác</value>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Name" original="Export">Xuất dữ liệu</value>
+  <value column="Description" original="Export Prices in EUR">Giá xuất khẩu bằng EUR</value>
+ </row>
+ <row id="200000" trl="Y">
+  <value column="Name" original="Import">Nhập dữ liệu</value>
+  <value column="Description" original="Import Prices in EUR">Giá nhập khẩu bằng EUR</value>
+ </row>
+</idempiereTrl>

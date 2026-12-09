@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_InfoColumn">
+ <row id="200005" trl="Y">
+  <value column="Name" original="Vendor">Nhà cung cấp</value>
+  <value column="Description" original="Current Vendor">Nhà cung cấp hiện tại</value>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+  <value column="Placeholder2" original=""/>
+ </row>
+ <row id="200006" trl="Y">
+  <value column="Name" original="D">D</value>
+  <value column="Description" original="This product is no longer available">Sản phẩm này không còn kinh doanh</value>
+  <value column="Help" original="The Discontinued check box indicates a product that has been discontinued.">Hộp kiểm Ngừng kinh doanh cho biết sản phẩm đã ngừng kinh doanh.</value>
+  <value column="Placeholder" original=""/>
+  <value column="Placeholder2" original=""/>
+ </row>
+ <row id="200155" trl="Y">
+  <value column="Name" original="Role Name">Tên vai trò</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+  <value column="Placeholder" original=""/>
+  <value column="Placeholder2" original=""/>
+ </row>
+</idempiereTrl>

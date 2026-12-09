@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="M_Product">
+ <row id="122" trl="Y">
+  <value column="Name" original="Standard">Chuẩn</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="123" trl="Y">
+  <value column="Name" original="Oak Tree">Cây sồi</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original="Oak Trees may grow quite a bit.">Cây sồi có thể phát triển khá lớn.</value>
+ </row>
+ <row id="124" trl="Y">
+  <value column="Name" original="Elm Tree">Cây du</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="125" trl="Y">
+  <value column="Name" original="Grass Seed Container">Thùng hạt giống cỏ</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="126" trl="Y">
+  <value column="Name" original="Planting Service">Dịch vụ trồng cây</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="127" trl="Y">
+  <value column="Name" original="Rose Bush">Bụi hoa hồng</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="128" trl="Y">
+  <value column="Name" original="Azalea Bush">Bụi hoa đỗ quyên</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="129" trl="Y">
+  <value column="Name" original="Holly Bush">Bụi cây nhựa ruồi</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="130" trl="Y">
+  <value column="Name" original="Plum Tree">Cây mận</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="131" trl="Y">
+  <value column="Name" original="Travel cost">Chi phí đi lại</value>
+  <value column="Description" original="Travel related costs">Các chi phí liên quan đến đi lại</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="132" trl="Y">
+  <value column="Name" original="Mary Consultant">Chuyên gia tư vấn Mary</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="133" trl="Y">
+  <value column="Name" original="Patio Chair">Ghế sân vườn</value>
+  <value column="Description" original="Nice Chair for outdoors">Ghế đẹp dùng ngoài trời</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="134" trl="Y">
+  <value column="Name" original="Patio Table">Bàn sân vườn</value>
+  <value column="Description" original="Nice Table for outdoors">Bàn đẹp dùng ngoài trời</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="135" trl="Y">
+  <value column="Name" original="Patio Sun Screen">Ô che nắng sân vườn</value>
+  <value column="Description" original="Protect from UV">Chống tia UV</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="136" trl="Y">
+  <value column="Name" original="Fertilizer #50">Phân bón #50</value>
+  <value column="Description" original="50 # Bag of Lawn Fertilizer">Bao phân bón cỏ 50 lb</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="137" trl="Y">
+  <value column="Name" original="Mulch 10#">Mùn phủ đất 10#</value>
+  <value column="Description" original="10# Bag of Mulch">Bao mùn phủ đất 10#</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="138" trl="Y">
+  <value column="Name" original="Hoe 4 ft">Cuốc 4 ft</value>
+  <value column="Description" original="4 Foot Metal Hoe">Cuốc kim loại dài 4 ft</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="139" trl="Y">
+  <value column="Name" original="Rake Bamboo">Cào tre</value>
+  <value column="Description" original="4 Foot Bamboo Rake">Cào tre dài 4 ft</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="140" trl="Y">
+  <value column="Name" original="Rake Metal">Cào kim loại</value>
+  <value column="Description" original="4 Foot Metal Rake">Cào kim loại dài 4 ft</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="141" trl="Y">
+  <value column="Name" original="Weeder">Dụng cụ nhổ cỏ</value>
+  <value column="Description" original="Hand Weeder">Dụng cụ nhổ cỏ cầm tay</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="142" trl="Y">
+  <value column="Name" original="Transplanter">Xẻng trồng cây</value>
+  <value column="Description" original="Hand Transplanter">Xẻng trồng cây cầm tay</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="143" trl="Y">
+  <value column="Name" original="Grass Seeder">Máy gieo hạt cỏ</value>
+  <value column="Description" original="Manual Grass Seeder">Dụng cụ gieo hạt cỏ thủ công</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="144" trl="Y">
+  <value column="Name" original="Lawn Tiller">Máy xới đất cỏ</value>
+  <value column="Description" original="Manual Lawn Tiller">Dụng cụ xới đất thủ công</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="145" trl="Y">
+  <value column="Name" original="Patio Furniture Set">Bộ bàn ghế sân vườn</value>
+  <value column="Description" original="1 table, 4 Chairs and 1 Sun Screen">1 bàn, 4 ghế và 1 ô che nắng</value>
+  <value column="DocumentNote" original="&#9;">	</value>
+ </row>
+ <row id="146" trl="Y">
+  <value column="Name" original="How To Plant">Hướng dẫn trồng cây</value>
+  <value column="Description" original="Information on how to best to plant your future.">Thông tin về cách trồng cây tốt nhất cho tương lai của bạn.</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="147" trl="Y">
+  <value column="Name" original="TShirt - Red Large">Áo thun - Đỏ cỡ L</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="148" trl="Y">
+  <value column="Name" original="TShirt - Green Large">Áo thun - Xanh lá cỡ L</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50000" trl="Y">
+  <value column="Name" original="Assembly Back Leg">Cụm chân sau</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="Assembly Front Leg">Cụm chân trước</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50002" trl="Y">
+  <value column="Name" original="#6-32 x 3/8 Socket Head Cap Screw">Vít lục giác chìm #6-32 x 3/8</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50003" trl="Y">
+  <value column="Name" original="Ultra Glue">Keo siêu dính</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50004" trl="Y">
+  <value column="Name" original="Seat">Mặt ghế</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50005" trl="Y">
+  <value column="Name" original="Back Support">Tựa lưng</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50007" trl="Y">
+  <value column="Name" original="Fertilizer #70">Phân bón #70</value>
+  <value column="Description" original="70 # Bag of Lawn Fertilizer">Bao phân bón cỏ 70 lb</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50008" trl="Y">
+  <value column="Name" original="Lawn Fertilizer">Phân bón cỏ</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50009" trl="Y">
+  <value column="Name" original="Nitrogen">Nitơ</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50010" trl="Y">
+  <value column="Name" original="Phosphorus">Phốt pho</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50012" trl="Y">
+  <value column="Name" original="Potassium">Kali</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50013" trl="Y">
+  <value column="Name" original="Bag 50 Kg">Bao 50 Kg</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50014" trl="Y">
+  <value column="Name" original="Bag 70 Kg">Bao 70 Kg</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50015" trl="Y">
+  <value column="Name" original="Front Leg">Chân trước</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50016" trl="Y">
+  <value column="Name" original="Back Leg">Chân sau</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50017" trl="Y">
+  <value column="Name" original="Water">Nước</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50018" trl="Y">
+  <value column="Name" original="Fertilizer Plant">Nhà máy phân bón</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50019" trl="Y">
+  <value column="Name" original="Assembly Area">Khu vực lắp ráp</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50020" trl="Y">
+  <value column="Name" original="Paint Area">Khu vực sơn</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50021" trl="Y">
+  <value column="Name" original="Chrome Subcontract Area">Khu vực gia công mạ crôm</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50022" trl="Y">
+  <value column="Name" original="Inspection Area">Khu vực kiểm tra</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50023" trl="Y">
+  <value column="Name" original="Furniture Plant">Nhà máy nội thất</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50024" trl="Y">
+  <value column="Name" original="Packing Production Line">Dây chuyền đóng gói</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50025" trl="Y">
+  <value column="Name" original="Mixed Area">Khu vực phối trộn</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50026" trl="Y">
+  <value column="Name" original="Dry Area">Khu vực sấy khô</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50027" trl="Y">
+  <value column="Name" original="Fertilizer Inspection Area">Khu vực kiểm tra phân bón</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="200001" trl="Y">
+  <value column="Name" original="Asset Vehicle">Tài sản phương tiện</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="200002" trl="Y">
+  <value column="Name" original="Computers">Máy tính</value>
+  <value column="Description" original=""/>
+  <value column="DocumentNote" original=""/>
+ </row>
+</idempiereTrl>

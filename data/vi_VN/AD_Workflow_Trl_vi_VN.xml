@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_Workflow">
+ <row id="101" trl="Y">
+  <value column="Name" original="Project Setup and Use">Thiết lập và sử dụng dự án</value>
+  <value column="Description" original="Setup of projects and project reporting">Thiết lập dự án và báo cáo dự án</value>
+  <value column="Help" original="Projects allow to monitor the status and progress of sales opportunities, service projects and investment projects. A Project is a process that is undertaken which can involve multiple steps or phases and require resources from more than one area.">Dự án cho phép theo dõi trạng thái và tiến độ của các cơ hội bán hàng, dự án dịch vụ và dự án đầu tư. Dự án là một quy trình thực hiện có thể bao gồm nhiều bước hoặc giai đoạn và cần nguồn lực từ nhiều bộ phận khác nhau.</value>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Name" original="Language Setup">Thiết lập ngôn ngữ</value>
+  <value column="Description" original="Setup a new Language of the system and translate elements">Thiết lập ngôn ngữ mới cho hệ thống và dịch các phần tử</value>
+  <value column="Help" original="Define a new language as a system language.">Định nghĩa ngôn ngữ mới làm ngôn ngữ hệ thống.</value>
+ </row>
+ <row id="104" trl="Y">
+  <value column="Name" original="Initial Tenant Setup Review">Rà soát thiết lập doanh nghiệp ban đầu</value>
+  <value column="Description" original="Review of system level setup of a new  Tenant">Rà soát thiết lập cấp hệ thống của doanh nghiệp mới</value>
+  <value column="Help" original="This workflow reviews the system setup of a new tenant as performed by the automatic Initial Tenant Setup.&#10;You may want to check also the following Workflows:&#10;- Accounting Setup&#10;- Business Partner Setup&#10;- Product Setup&#10;- Price list Setup&#10;- Warehouse Setup&#10;- Tax Setup">Quy trình này rà soát thiết lập hệ thống của doanh nghiệp mới được thực hiện bởi tiến trình Thiết lập doanh nghiệp ban đầu tự động.
+Bạn cũng có thể kiểm tra các Quy trình sau:
+- Thiết lập kế toán
+- Thiết lập đối tác
+- Thiết lập sản phẩm
+- Thiết lập bảng giá
+- Thiết lập kho
+- Thiết lập thuế</value>
+ </row>
+ <row id="105" trl="Y">
+  <value column="Name" original="Accounting Setup">Thiết lập kế toán</value>
+  <value column="Description" original="Review and change Accounting Setup">Rà soát và thay đổi thiết lập kế toán</value>
+  <value column="Help" original="This workflow allows you to review and change your Accounting Rules. ">Quy trình này cho phép bạn rà soát và thay đổi các quy tắc kế toán của mình. </value>
+ </row>
+ <row id="106" trl="Y">
+  <value column="Name" original="Business Partner Setup">Thiết lập đối tác</value>
+  <value column="Description" original="Setup Business Partner Rules">Thiết lập quy tắc đối tác</value>
+  <value column="Help" original="This workflow defines the Business Partners and the supporting rules.">Quy trình này định nghĩa các đối tác và những quy tắc hỗ trợ.</value>
+ </row>
+ <row id="107" trl="Y">
+  <value column="Name" original="Product Setup">Thiết lập sản phẩm</value>
+  <value column="Description" original="Set up Products">Thiết lập sản phẩm</value>
+  <value column="Help" original="Define your products manually. You should verify the settings especially if you import your products.">Định nghĩa sản phẩm theo cách thủ công. Bạn nên kiểm tra lại các thiết lập, đặc biệt nếu bạn nhập sản phẩm từ bên ngoài.</value>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="Price List Setup">Thiết lập bảng giá</value>
+  <value column="Description" original="Define your Price Lists and Discounts">Định nghĩa bảng giá và chiết khấu</value>
+  <value column="Help" original="You define your price lists after entering or importing your products. In addition to price lists, you can define discounts for business partners.  Assign specific Price Lists and Discounst to Business Partners.">Bạn định nghĩa bảng giá sau khi nhập tay hoặc nhập khẩu sản phẩm. Ngoài bảng giá, bạn có thể định nghĩa chiết khấu cho đối tác. Gán bảng giá và chiết khấu cụ thể cho từng đối tác.</value>
+ </row>
+ <row id="110" trl="Y">
+  <value column="Name" original="Tax Setup">Thiết lập thuế</value>
+  <value column="Description" original="Setup tax calculation">Thiết lập tính thuế</value>
+  <value column="Help" original="Setup the tax calculation for products, services and charges">Thiết lập cách tính thuế cho sản phẩm, dịch vụ và chi phí</value>
+ </row>
+ <row id="111" trl="Y">
+  <value column="Name" original="Sales Setup">Thiết lập bán hàng</value>
+  <value column="Description" original="Setup Sales">Thiết lập bán hàng</value>
+  <value column="Help" original="Setting up Sales Representatives, Commissions as well as Marketing Channels and Campaigns.">Thiết lập nhân viên kinh doanh, hoa hồng cũng như các kênh tiếp thị và chiến dịch.</value>
+ </row>
+ <row id="112" trl="Y">
+  <value column="Name" original="Performance Measurement Setup">Thiết lập đo lường hiệu suất</value>
+  <value column="Description" original="Setup your Performance Measurement">Thiết lập đo lường hiệu suất</value>
+  <value column="Help" original="This workflow guides you through setting up your performance measurement based on Key Performance Indicators, Balanced Scorecard, etc.&#10;&#10;Most important: Do your analysis first!&#10;- What are your goals and how do you measure it?&#10;&#10;When you are setting up the system, you do it in reverse:&#10;First you define how you measure it and last you define the goals for the measurements.&#10;You have three ways measuring performance:&#10;- via quantifiable measures (e.g. sales of $3 million in Q1)&#10;- via manual measures&#10;- via achievements (tasks)&#10;&#10;The system converts the measures into percentages (based on the target and achieved measure - or number of total and reached achievements)">Quy trình này hướng dẫn bạn thiết lập đo lường hiệu suất dựa trên Các chỉ số đánh giá hiệu quả (KPI), Thẻ điểm cân bằng (Balanced Scorecard), v.v.
+
+Quan trọng nhất: Hãy phân tích trước!
+- Mục tiêu của bạn là gì và bạn đo lường chúng như thế nào?
+
+Khi thiết lập hệ thống, bạn thực hiện theo thứ tự ngược lại:
+Trước tiên bạn định nghĩa cách đo lường, sau cùng mới định nghĩa mục tiêu cho các chỉ số đo lường.
+Bạn có ba cách đo lường hiệu suất:
+- qua các chỉ số định lượng được (ví dụ: doanh số 3 triệu USD trong Quý 1)
+- qua các chỉ số nhập thủ công
+- qua thành tựu (công việc hoàn thành)
+
+Hệ thống quy đổi các chỉ số đo lường thành tỷ lệ phần trăm (dựa trên mức mục tiêu và kết quả đạt được - hoặc số thành tựu đạt được trên tổng số thành tựu)</value>
+ </row>
+ <row id="113" trl="Y">
+  <value column="Name" original="Request Setup">Thiết lập yêu cầu</value>
+  <value column="Description" original="Set up the tenant to process requests">Thiết lập doanh nghiệp để xử lý yêu cầu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="115" trl="Y">
+  <value column="Name" original="Process_Requisition">Xử lý yêu cầu mua hàng</value>
+  <value column="Description" original="(Standard Process_Requisition)">(Xử lý yêu cầu mua hàng chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="116" trl="Y">
+  <value column="Name" original="Process_Order">Xử lý đơn hàng</value>
+  <value column="Description" original="(Standard Process Order)">(Xử lý đơn hàng chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="117" trl="Y">
+  <value column="Name" original="Process_Shipment">Xử lý phiếu xuất kho giao hàng</value>
+  <value column="Description" original="(Standard Process Shipment)">(Xử lý phiếu xuất kho giao hàng chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="118" trl="Y">
+  <value column="Name" original="Process_Invoice">Xử lý hóa đơn</value>
+  <value column="Description" original="(Standard Process Invoice)">(Xử lý hóa đơn chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="120" trl="Y">
+  <value column="Name" original="Process_Payment">Xử lý thanh toán</value>
+  <value column="Description" original="(Standard Process Payment)">(Xử lý thanh toán chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="121" trl="Y">
+  <value column="Name" original="Process_Journal">Xử lý bút toán</value>
+  <value column="Description" original="(Standard Process Journal)">(Xử lý bút toán chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="122" trl="Y">
+  <value column="Name" original="Process_JournalBatch">Xử lý lô bút toán</value>
+  <value column="Description" original="(Standard Process Journal Batch)">(Xử lý lô bút toán chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="123" trl="Y">
+  <value column="Name" original="Process_RMA">Xử lý phiếu trả hàng (RMA)</value>
+  <value column="Description" original="(Standard Process_RMA)">(Xử lý phiếu trả hàng RMA chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="124" trl="Y">
+  <value column="Name" original="Process_InOutConfirm">Xử lý xác nhận nhập/xuất kho</value>
+  <value column="Description" original="(Standard Process Confirmation)">(Xử lý xác nhận chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="125" trl="Y">
+  <value column="Name" original="Process_Allocation">Xử lý phân bổ</value>
+  <value column="Description" original="(Standard Process Allocation)">(Xử lý phân bổ chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="126" trl="Y">
+  <value column="Name" original="Process_TimeExpense">Xử lý báo cáo thời gian và chi phí</value>
+  <value column="Description" original="(Standard Process Time Expense)">(Xử lý thời gian và chi phí chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="127" trl="Y">
+  <value column="Name" original="Process_Inventory">Xử lý kiểm kê tồn kho</value>
+  <value column="Description" original="(Standard Process Inventory)">(Xử lý kiểm kê tồn kho chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="128" trl="Y">
+  <value column="Name" original="Process_Movement">Xử lý chuyển kho</value>
+  <value column="Description" original="(Standard Process Movement)">(Xử lý chuyển kho chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="129" trl="Y">
+  <value column="Name" original="Process_MovementConfirm">Xử lý xác nhận chuyển kho</value>
+  <value column="Description" original="(Standard Process Movement Confirmation)">(Xử lý xác nhận chuyển kho chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="130" trl="Y">
+  <value column="Name" original="Process_BankStatement">Xử lý sổ phụ ngân hàng</value>
+  <value column="Description" original="(Standard Process Bank Statement)">(Xử lý sổ phụ ngân hàng chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="131" trl="Y">
+  <value column="Name" original="Business Partner Approval">Phê duyệt đối tác</value>
+  <value column="Description" original="Example Document based workflow">Ví dụ quy trình dựa trên chứng từ</value>
+  <value column="Help" original="When a new Business Partner is created, it is forwarded for review and credit check.">Khi một đối tác mới được tạo, đối tác đó sẽ được chuyển đi để rà soát và kiểm tra hạn mức tín dụng.</value>
+ </row>
+ <row id="50012" trl="Y">
+  <value column="Name" original="Setup Replication">Thiết lập sao chép dữ liệu</value>
+  <value column="Description" original="Setup of data replication">Thiết lập sao chép dữ liệu</value>
+  <value column="Help" original="Data Replication allows you to synchronize data of remote instances with a central office.  All actions are initialized from the central office.&lt;p&gt;&#10;&lt;b&gt;Central System:&lt;/b&gt;&lt;br&gt;&#10;- setup system with all organizations, roles, etc.&lt;br&gt;&#10;- run the migration to make sure that it is up-to-date&lt;br&gt;&#10;- export the central system&lt;br&gt;&#10;&lt;p&gt;&#10;&lt;b&gt;Remote System:&lt;/b&gt;&#10;- install the exact version as Central System&lt;br&gt;&#10;- import data from Central System in the remote locations&lt;br&gt;&#10;&lt;p&gt;&#10;&lt;b&gt;Central System:&lt;/b&gt;&#10;- Replication Strategy&lt;br&gt;&#10;- Define Export Format&lt;br&gt;&#10;- Config Export Processor&lt;br&gt;&#10;- Start JMS Server&lt;br&gt;&#10;&lt;p&gt;&#10;** Enter Transactions **&#10;&lt;p&gt;&#10;&lt;b&gt;Remote System:&lt;/b&gt;&lt;br&gt;&#10;- Config Import Processor&lt;br&gt;">Sao chép dữ liệu cho phép bạn đồng bộ dữ liệu của các hệ thống từ xa với văn phòng trung tâm. Mọi thao tác đều được khởi tạo từ văn phòng trung tâm.&lt;p&gt;
+&lt;b&gt;Hệ thống trung tâm:&lt;/b&gt;&lt;br&gt;
+- thiết lập hệ thống với đầy đủ các đơn vị, vai trò, v.v.&lt;br&gt;
+- chạy tiến trình nâng cấp (migration) để đảm bảo hệ thống được cập nhật mới nhất&lt;br&gt;
+- xuất dữ liệu hệ thống trung tâm&lt;br&gt;
+&lt;p&gt;
+&lt;b&gt;Hệ thống từ xa:&lt;/b&gt;
+- cài đặt đúng phiên bản giống Hệ thống trung tâm&lt;br&gt;
+- nhập dữ liệu từ Hệ thống trung tâm tại các địa điểm từ xa&lt;br&gt;
+&lt;p&gt;
+&lt;b&gt;Hệ thống trung tâm:&lt;/b&gt;
+- Chiến lược sao chép&lt;br&gt;
+- Định nghĩa định dạng xuất&lt;br&gt;
+- Cấu hình bộ xử lý xuất&lt;br&gt;
+- Khởi động máy chủ JMS&lt;br&gt;
+&lt;p&gt;
+** Nhập các giao dịch **
+&lt;p&gt;
+&lt;b&gt;Hệ thống từ xa:&lt;/b&gt;&lt;br&gt;
+- Cấu hình bộ xử lý nhập&lt;br&gt;</value>
+ </row>
+ <row id="50015" trl="Y">
+  <value column="Name" original="Patio Chair">Ghế sân vườn</value>
+  <value column="Description" original="Routing for Assembly the Patio Chair">Quy trình lắp ráp ghế sân vườn</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50016" trl="Y">
+  <value column="Name" original="Lawn Fertilizer">Phân bón cỏ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50017" trl="Y">
+  <value column="Name" original="Fertilizer Packing Process">Quy trình đóng gói phân bón</value>
+  <value column="Description" original="Production Line to Packing the Fertilizer Bag 50 and 70 kg ">Dây chuyền sản xuất đóng gói bao phân bón 50 và 70 kg </value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50018" trl="Y">
+  <value column="Name" original="Patio Furniture Set">Bộ bàn ghế sân vườn</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50020" trl="Y">
+  <value column="Name" original="Process_Asset_Adition">Xử lý ghi tăng tài sản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50021" trl="Y">
+  <value column="Name" original="Process_Asset_Disposed">Xử lý thanh lý tài sản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50022" trl="Y">
+  <value column="Name" original="Process_Asset_Transfer">Xử lý điều chuyển tài sản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50023" trl="Y">
+  <value column="Name" original="Process_Asset_Reval">Xử lý đánh giá lại tài sản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50024" trl="Y">
+  <value column="Name" original="Process Asset Depreciation Entry">Xử lý bút toán khấu hao tài sản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200002" trl="Y">
+  <value column="Name" original="Process_Production">Xử lý sản xuất</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200005" trl="Y">
+  <value column="Name" original="Process_BankTransfer">Xử lý chuyển khoản ngân hàng</value>
+  <value column="Description" original="(Standard Process_BankTransfer)">(Xử lý chuyển khoản ngân hàng chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200007" trl="Y">
+  <value column="Name" original="Process_C_ProjectIssue">Xử lý xuất vật tư dự án</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200012" trl="Y">
+  <value column="Name" original="Process_DepositBatch">Xử lý lô nộp tiền</value>
+  <value column="Description" original="(Standard Process Deposit Batch)">(Xử lý lô nộp tiền chuẩn)</value>
+  <value column="Help" original=""/>
+ </row>
+</idempiereTrl>

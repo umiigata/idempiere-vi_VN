@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="A_Asset_Group">
+ <row id="100" trl="Y">
+  <value column="Name" original="Documentation">Tài liệu</value>
+  <value column="Description" original="Download Documentation">Tải xuống tài liệu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50000" trl="Y">
+  <value column="Name" original="Buildings">Nhà cửa, vật kiến trúc</value>
+  <value column="Description" original="Buildings">Nhà cửa, vật kiến trúc</value>
+  <value column="Help" original="All Buildings">Tất cả nhà cửa, vật kiến trúc</value>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="Software">Phần mềm</value>
+  <value column="Description" original="Software">Phần mềm</value>
+  <value column="Help" original="Software">Phần mềm</value>
+ </row>
+ <row id="50002" trl="Y">
+  <value column="Name" original="Documentation">Tài liệu</value>
+  <value column="Description" original="Download Documentation">Tải xuống tài liệu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50003" trl="Y">
+  <value column="Name" original="Data Processing Equipment">Thiết bị xử lý dữ liệu</value>
+  <value column="Description" original="Data Processing Equipment">Thiết bị xử lý dữ liệu</value>
+  <value column="Help" original="Group defines Data Processing Equipment">Nhóm định nghĩa thiết bị xử lý dữ liệu</value>
+ </row>
+ <row id="50004" trl="Y">
+  <value column="Name" original="Furniture">Nội thất văn phòng</value>
+  <value column="Description" original="Furniture">Nội thất văn phòng</value>
+  <value column="Help" original="Office furniture including office and shop">Đồ nội thất gồm thiết bị văn phòng và cửa hàng</value>
+ </row>
+ <row id="50005" trl="Y">
+  <value column="Name" original="Fixtures">Dụng cụ, đồ gá cố định</value>
+  <value column="Description" original="Fixtures">Dụng cụ, đồ gá cố định</value>
+  <value column="Help" original="Fixtures including tools &amp; dies">Đồ gá cố định bao gồm dụng cụ và khuôn dập</value>
+ </row>
+ <row id="50006" trl="Y">
+  <value column="Name" original="Vehicles">Phương tiện vận tải</value>
+  <value column="Description" original="Trucks Cars Vans Forklifts">Xe tải, ô tô, xe van, xe nâng</value>
+  <value column="Help" original="All vehicles">Tất cả phương tiện vận tải</value>
+ </row>
+ <row id="50007" trl="Y">
+  <value column="Name" original="Equipment">Máy móc, thiết bị</value>
+  <value column="Description" original="Equipment">Máy móc, thiết bị</value>
+  <value column="Help" original="Light equipment including  test equipment and computers">Thiết bị nhẹ bao gồm thiết bị kiểm thử và máy tính</value>
+ </row>
+</idempiereTrl>

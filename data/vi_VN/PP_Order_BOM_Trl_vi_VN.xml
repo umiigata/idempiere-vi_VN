@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="PP_Order_BOM">
+ <row id="50000" trl="Y">
+  <value column="Name" original="Fertilizer #50">Phân bón #50</value>
+  <value column="Description" original="50 # Bag of Lawn Fertilizer">Bao phân bón cỏ 50 lb</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="Fertilizer #70">Phân bón #70</value>
+  <value column="Description" original="70 # Bag of Lawn Fertilizer">Bao phân bón cỏ 70 lb</value>
+  <value column="Help" original=""/>
+ </row>
+</idempiereTrl>

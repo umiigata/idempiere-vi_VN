@@ -1,0 +1,2963 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_Reference">
+ <row id="1" trl="Y">
+  <value column="Name" original="AD_Reference Data Types">Kiểu dữ liệu AD_Reference</value>
+  <value column="Description" original="Data Type selection">Chọn kiểu dữ liệu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="2" trl="Y">
+  <value column="Name" original="AD_Reference Validation Types">Kiểu xác thực AD_Reference</value>
+  <value column="Description" original="Reference Validation Type list">Danh sách kiểu xác thực tham chiếu</value>
+  <value column="Help" original="e.g. I - Independent ">VD: I - Độc lập </value>
+ </row>
+ <row id="3" trl="Y">
+  <value column="Name" original="AD_Column ColumName">Tên cột AD_Column</value>
+  <value column="Description" original="Column selection">Chọn cột</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="4" trl="Y">
+  <value column="Name" original="AD_Reference Values">Giá trị AD_Reference</value>
+  <value column="Description" original="Reference (List and Table) selection">Chọn tham chiếu (Danh sách và Bảng)</value>
+  <value column="Help" original="(not DataType and Independent)">(không phải kiểu dữ liệu và độc lập)</value>
+ </row>
+ <row id="5" trl="Y">
+  <value column="Name" original="AD_Table Access Levels">Mức truy cập AD_Table</value>
+  <value column="Description" original="Table Access and Sharing Level list">Danh sách mức truy cập và chia sẻ bảng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="10" trl="Y">
+  <value column="Name" original="String">Chuỗi ký tự</value>
+  <value column="Description" original="Character String">Chuỗi ký tự</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="11" trl="Y">
+  <value column="Name" original="Integer">Số nguyên</value>
+  <value column="Description" original="10 Digit numeric">Số 10 chữ số</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="12" trl="Y">
+  <value column="Name" original="Amount">Số tiền</value>
+  <value column="Description" original="Number with 4 decimals">Số có 4 chữ số thập phân</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="13" trl="Y">
+  <value column="Name" original="ID">ID</value>
+  <value column="Description" original="10 Digit Identifier">Mã định danh 10 chữ số</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="14" trl="Y">
+  <value column="Name" original="Text">Văn bản</value>
+  <value column="Description" original="Character String up to 2000 characters">Chuỗi ký tự tối đa 2000 ký tự</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="15" trl="Y">
+  <value column="Name" original="Date">Ngày</value>
+  <value column="Description" original="Date mm/dd/yyyy">Ngày mm/dd/yyyy</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="16" trl="Y">
+  <value column="Name" original="Date+Time">Ngày+Giờ</value>
+  <value column="Description" original="Date with time">Ngày kèm giờ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="17" trl="Y">
+  <value column="Name" original="List">Danh sách</value>
+  <value column="Description" original="Reference List">Danh sách tham chiếu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="18" trl="Y">
+  <value column="Name" original="Table">Bảng</value>
+  <value column="Description" original="Table List">Danh sách bảng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="19" trl="Y">
+  <value column="Name" original="Table Direct">Bảng trực tiếp</value>
+  <value column="Description" original="Direct Table Access">Truy cập bảng trực tiếp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="20" trl="Y">
+  <value column="Name" original="Yes-No">Có-Không</value>
+  <value column="Description" original="CheckBox">Hộp kiểm</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="21" trl="Y">
+  <value column="Name" original="Location (Address)">Địa điểm (Địa chỉ)</value>
+  <value column="Description" original="Location/Address">Địa điểm/Địa chỉ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="22" trl="Y">
+  <value column="Name" original="Number">Số</value>
+  <value column="Description" original="Float Number">Số thực dấu phẩy động</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="23" trl="Y">
+  <value column="Name" original="Binary">Nhị phân</value>
+  <value column="Description" original="Binary Data">Dữ liệu nhị phân</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="24" trl="Y">
+  <value column="Name" original="Time">Thời gian</value>
+  <value column="Description" original="Time">Thời gian</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="25" trl="Y">
+  <value column="Name" original="Account">Tài khoản</value>
+  <value column="Description" original="Account Element">Thành phần tài khoản</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="27" trl="Y">
+  <value column="Name" original="Color">Màu sắc</value>
+  <value column="Description" original="Color element">Phần tử màu sắc</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="28" trl="Y">
+  <value column="Name" original="Button">Nút bấm</value>
+  <value column="Description" original="Command Button - starts a process">Nút lệnh - khởi chạy một tiến trình</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="29" trl="Y">
+  <value column="Name" original="Quantity">Số lượng</value>
+  <value column="Description" original="Quantity data type">Kiểu dữ liệu số lượng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="30" trl="Y">
+  <value column="Name" original="Search">Tìm kiếm</value>
+  <value column="Description" original="Search Field">Trường tìm kiếm</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="31" trl="Y">
+  <value column="Name" original="Locator (WH)">Vị trí kho (WH)</value>
+  <value column="Description" original="Warehouse Locator Data type">Kiểu dữ liệu vị trí kho</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="32" trl="Y">
+  <value column="Name" original="Image">Hình ảnh</value>
+  <value column="Description" original="Binary Image Data">Dữ liệu ảnh nhị phân</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="33" trl="Y">
+  <value column="Name" original="Assignment">Phân công</value>
+  <value column="Description" original="Resource Assignment">Phân công nguồn lực</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="34" trl="Y">
+  <value column="Name" original="Memo">Ghi chú</value>
+  <value column="Description" original="Large Text Editor - Character String up to 2000 characters">Trình soạn thảo văn bản lớn - Chuỗi tối đa 2000 ký tự</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="35" trl="Y">
+  <value column="Name" original="Product Attribute">Thuộc tính sản phẩm</value>
+  <value column="Description" original="Product Attribute">Thuộc tính sản phẩm</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="36" trl="Y">
+  <value column="Name" original="Text Long">Văn bản dài</value>
+  <value column="Description" original="Text (Long) - Text &gt; 2000 characters">Văn bản (Dài) - Văn bản &gt; 2000 ký tự</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="37" trl="Y">
+  <value column="Name" original="Costs+Prices">Chi phí+Giá</value>
+  <value column="Description" original="Costs + Prices (minimum currency precision but if exists more)">Chi phí + Giá (độ chính xác tiền tệ tối thiểu, giữ thêm nếu có)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="38" trl="Y">
+  <value column="Name" original="FilePath">Đường dẫn tệp</value>
+  <value column="Description" original="Local File Path">Đường dẫn tệp cục bộ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="39" trl="Y">
+  <value column="Name" original="FileName">Tên tệp</value>
+  <value column="Description" original="Local File">Tệp cục bộ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="40" trl="Y">
+  <value column="Name" original="URL">URL</value>
+  <value column="Description" original="URL">URL</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="42" trl="Y">
+  <value column="Name" original="Printer Name">Tên máy in</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="100" trl="Y">
+  <value column="Name" original="AD_Validation Rules Parent">Quy tắc xác thực cha AD_Validation</value>
+  <value column="Description" original="Validation rule Parent selection">Chọn quy tắc xác thực cha</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="101" trl="Y">
+  <value column="Name" original="AD_Validation Rule Types">Loại quy tắc xác thực AD_Validation</value>
+  <value column="Description" original="Validation Rule Type list">Danh sách loại quy tắc xác thực</value>
+  <value column="Help" original="e.g. S - SQL">VD: S - SQL</value>
+ </row>
+ <row id="102" trl="Y">
+  <value column="Name" original="AD_Message">AD_Message</value>
+  <value column="Description" original="Message selection">Chọn thông báo</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Name" original="AD_Message Type">Loại AD_Message</value>
+  <value column="Description" original="Message Type list">Danh sách loại thông báo</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="104" trl="Y">
+  <value column="Name" original="AD_Menu Action">Hành động AD_Menu</value>
+  <value column="Description" original="Menu Action list">Danh sách hành động menu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="105" trl="Y">
+  <value column="Name" original="AD_Menu Parent">AD_Menu cha</value>
+  <value column="Description" original="Menu Parent selection">Chọn menu cha</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="106" trl="Y">
+  <value column="Name" original="AD_Language">AD_Language</value>
+  <value column="Description" original="Language selection">Chọn ngôn ngữ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="AD_Window Types">Loại cửa sổ AD_Window</value>
+  <value column="Description" original="Window Type list">Danh sách loại cửa sổ</value>
+  <value column="Help" original="e.g. M = Multi/Single (one uppercase character)">VD: M = Đa/Đơn (một ký tự viết hoa)</value>
+ </row>
+ <row id="109" trl="Y">
+  <value column="Name" original="AD_WF_Next Nodes">Nút tiếp theo AD_WF</value>
+  <value column="Description" original="Next workflow node selection">Chọn nút quy trình tiếp theo</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="110" trl="Y">
+  <value column="Name" original="AD_User">AD_User</value>
+  <value column="Description" original="User selection">Chọn người dùng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="111" trl="Y">
+  <value column="Name" original="C_Conversion_Rate Types">Loại tỷ giá C_Conversion_Rate</value>
+  <value column="Description" original="Conversion Rate Type list">Danh sách loại tỷ giá</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="112" trl="Y">
+  <value column="Name" original="C_Currencies">C_Currencies</value>
+  <value column="Description" original="Currencies with dynamic exchange rate selection">Chọn tiền tệ có tỷ giá động</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="113" trl="Y">
+  <value column="Name" original="AD_Org Parent">Đơn vị cha AD_Org</value>
+  <value column="Description" original="Organization Parent selection">Chọn đơn vị cha</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="114" trl="Y">
+  <value column="Name" original="C_UOM">C_UOM</value>
+  <value column="Description" original="Unit of Measure selection">Chọn đơn vị tính</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="115" trl="Y">
+  <value column="Name" original="C_Period Type">Loại kỳ C_Period</value>
+  <value column="Description" original="Period Type list">Danh sách loại kỳ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="116" trl="Y">
+  <value column="Name" original="C_Element Type">Loại phần tử C_Element</value>
+  <value column="Description" original="Account Element Types">Loại thành phần tài khoản</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="117" trl="Y">
+  <value column="Name" original="C_ElementValue AccountType">Loại tài khoản C_ElementValue</value>
+  <value column="Description" original="Account Type list">Danh sách loại tài khoản</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="118" trl="Y">
+  <value column="Name" original="C_ElementValue Account Sign">Dấu tài khoản C_ElementValue</value>
+  <value column="Description" original="Account Sign list">Danh sách dấu tài khoản</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="120" trl="Y">
+  <value column="Name" original="AD_TreeType Type">Loại cây AD_TreeType</value>
+  <value column="Description" original="Tree Type list">Danh sách loại cây</value>
+  <value column="Help" original="Determines which element to use as the base for the information">Xác định phần tử nào được dùng làm cơ sở cho thông tin</value>
+ </row>
+ <row id="121" trl="Y">
+  <value column="Name" original="X12DE98 Entity Identifier Code">Mã định danh thực thể X12DE98</value>
+  <value column="Description" original="X12DE98 Entity Identifier Code list">Danh sách mã định danh thực thể X12DE98</value>
+  <value column="Help" original="Identify organizational entity physical location property or individual list">Danh sách xác định thực thể tổ chức, tài sản địa điểm vật lý hoặc cá nhân</value>
+ </row>
+ <row id="122" trl="Y">
+  <value column="Name" original="C_AcctSchema Costing Method">Phương pháp tính giá C_AcctSchema</value>
+  <value column="Description" original="Costing Method list">Danh sách phương pháp tính giá</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="123" trl="Y">
+  <value column="Name" original="C_AcctSchema GAAP">Chuẩn mực kế toán C_AcctSchema</value>
+  <value column="Description" original="General Accepted Accounting Principle list">Danh sách nguyên tắc kế toán được chấp nhận chung (GAAP)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="124" trl="Y">
+  <value column="Name" original="C_BPartner Parent">Đối tác cha C_BPartner</value>
+  <value column="Description" original="Business Partner Parent selection">Chọn đối tác cha</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="125" trl="Y">
+  <value column="Name" original="_Posting Type">_Loại ghi sổ</value>
+  <value column="Description" original="Posting Type (Actual Budget etc.) list">Danh sách loại ghi sổ (Thực tế, Ngân sách, v.v.)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="126" trl="Y">
+  <value column="Name" original="AD_Table Replication Type">Loại nhân bản AD_Table</value>
+  <value column="Description" original="Replication Type">Loại nhân bản</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="128" trl="Y">
+  <value column="Name" original="AD_Sequence for Documents">AD_Sequence cho chứng từ</value>
+  <value column="Description" original="Sequence for Document selection">Chọn dãy số cho chứng từ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="129" trl="Y">
+  <value column="Name" original="AD_Client">AD_Client</value>
+  <value column="Description" original="Tenant selection">Chọn doanh nghiệp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="130" trl="Y">
+  <value column="Name" original="AD_Org (Trx)">AD_Org (Giao dịch)</value>
+  <value column="Description" original="Organization selection, no summary, no 0">Chọn đơn vị, không tổng hợp, không có 0</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="131" trl="Y">
+  <value column="Name" original="_Document Status">_Trạng thái chứng từ</value>
+  <value column="Description" original="Document Status list">Danh sách trạng thái chứng từ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="132" trl="Y">
+  <value column="Name" original="Account_ID (Trx)">Account_ID (Giao dịch)</value>
+  <value column="Description" original="Account selection based on Tenant">Chọn tài khoản theo doanh nghiệp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="133" trl="Y">
+  <value column="Name" original="C_Location">C_Location</value>
+  <value column="Description" original="Location selection">Chọn địa điểm</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="134" trl="Y">
+  <value column="Name" original="Account_ID - User1">Account_ID - Người dùng 1</value>
+  <value column="Description" original="User1 selection based on Tenant">Chọn Người dùng 1 theo doanh nghiệp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="135" trl="Y">
+  <value column="Name" original="_Document Action">_Hành động chứng từ</value>
+  <value column="Description" original="Document action list">Danh sách hành động chứng từ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="136" trl="Y">
+  <value column="Name" original="C_AcctSchema">C_AcctSchema</value>
+  <value column="Description" original="Accounting Schema selection">Chọn lược đồ kế toán</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="137" trl="Y">
+  <value column="Name" original="Account_ID - User2">Account_ID - Người dùng 2</value>
+  <value column="Description" original="User2 selection based on Tenant">Chọn Người dùng 2 theo doanh nghiệp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="138" trl="Y">
+  <value column="Name" original="C_BPartner (Trx)">C_BPartner (Giao dịch)</value>
+  <value column="Description" original="Business Partner selection (no Summary)">Chọn đối tác (không tổng hợp)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="141" trl="Y">
+  <value column="Name" original="C_Project (No summary)">C_Project (Không tổng hợp)</value>
+  <value column="Description" original="Project selection">Chọn dự án</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="142" trl="Y">
+  <value column="Name" original="C_Activity (No summary)">C_Activity (Không tổng hợp)</value>
+  <value column="Description" original="Activity selection">Chọn hoạt động</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="143" trl="Y">
+  <value column="Name" original="C_Campaign (No summary)">C_Campaign (Không tổng hợp)</value>
+  <value column="Description" original="Campaign selection">Chọn chiến dịch</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="144" trl="Y">
+  <value column="Name" original="C_Sales Region (No summary)">C_Sales Region (Không tổng hợp)</value>
+  <value column="Description" original="Sales Region selection (No summary)">Chọn khu vực bán hàng (Không tổng hợp)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="145" trl="Y">
+  <value column="Name" original="C_Element">C_Element</value>
+  <value column="Description" original="Element selection">Chọn phần tử</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="148" trl="Y">
+  <value column="Name" original="C_DocType SubTypeSO">Loại đơn hàng C_DocType</value>
+  <value column="Description" original="Order Types list">Danh sách loại đơn hàng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="149" trl="Y">
+  <value column="Name" original="C_Payment CreditCard Type">Loại thẻ tín dụng C_Payment</value>
+  <value column="Description" original="C_Payment Credit Card Type list">Danh sách loại thẻ tín dụng C_Payment</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="150" trl="Y">
+  <value column="Name" original="C_Order InvoiceRule">Quy tắc lập hóa đơn C_Order</value>
+  <value column="Description" original="Invoicing Rules list">Danh sách quy tắc lập hóa đơn</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="151" trl="Y">
+  <value column="Name" original="C_Order DeliveryRule">Quy tắc giao hàng C_Order</value>
+  <value column="Description" original="Delivery Rules list">Danh sách quy tắc giao hàng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="152" trl="Y">
+  <value column="Name" original="C_Order DeliveryViaRule">Hình thức giao hàng C_Order</value>
+  <value column="Description" original="Delivery via Rule list">Danh sách hình thức giao hàng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="153" trl="Y">
+  <value column="Name" original="C_Order FreightCostRule">Quy tắc phí vận chuyển C_Order</value>
+  <value column="Description" original="Freight cost Rule list">Danh sách quy tắc phí vận chuyển</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="154" trl="Y">
+  <value column="Name" original="_PriorityRule">_Quy tắc ưu tiên</value>
+  <value column="Description" original="Priority scale list">Danh sách mức độ ưu tiên</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="155" trl="Y">
+  <value column="Name" original="M_DiscountPriceList RoundingRule">Quy tắc làm tròn M_DiscountPriceList</value>
+  <value column="Description" original="Price Rounding Rule list">Danh sách quy tắc làm tròn giá</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="156" trl="Y">
+  <value column="Name" original="C_Country">C_Country</value>
+  <value column="Description" original="Country selection">Chọn quốc gia</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="157" trl="Y">
+  <value column="Name" original="C_Region">C_Region</value>
+  <value column="Description" original="Region selection">Chọn tỉnh/bang</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="158" trl="Y">
+  <value column="Name" original="C_Tax">C_Tax</value>
+  <value column="Description" original="Tax selection">Chọn thuế</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="159" trl="Y">
+  <value column="Name" original="C_BPartner Location">Địa điểm đối tác C_BPartner</value>
+  <value column="Description" original="Locations of a Business Partner">Địa điểm của đối tác</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="161" trl="Y">
+  <value column="Name" original="M_Product Parent">Sản phẩm cha M_Product</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="162" trl="Y">
+  <value column="Name" original="M_Product (no summary)">M_Product (không tổng hợp)</value>
+  <value column="Description" original="Product selection no summary">Chọn sản phẩm (không tổng hợp)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="163" trl="Y">
+  <value column="Name" original="M_Product Category ">Nhóm sản phẩm M_Product </value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="164" trl="Y">
+  <value column="Name" original="M_Replenish Type">Loại bổ sung hàng M_Replenish</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="166" trl="Y">
+  <value column="Name" original="M_PriceList">M_PriceList</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="167" trl="Y">
+  <value column="Name" original="Weekdays">Ngày trong tuần</value>
+  <value column="Description" original="List of days">Danh sách các ngày</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="168" trl="Y">
+  <value column="Name" original="C_InvoiceSchedule InvoiceFrequency">Tần suất hóa đơn C_InvoiceSchedule</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="169" trl="Y">
+  <value column="Name" original="C_Project Parent">Dự án cha C_Project</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="170" trl="Y">
+  <value column="Name" original="C_DocType">C_DocType</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="171" trl="Y">
+  <value column="Name" original="M_Product (stocked)">M_Product (lưu kho)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="172" trl="Y">
+  <value column="Name" original="C_DocType SO">C_DocType bán hàng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="173" trl="Y">
+  <value column="Name" original="C_BPartner Customers">Khách hàng C_BPartner</value>
+  <value column="Description" original="Customer selection">Chọn khách hàng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="174" trl="Y">
+  <value column="Name" original="AD_Workflow">AD_Workflow</value>
+  <value column="Description" original="Workflows">Các quy trình</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="175" trl="Y">
+  <value column="Name" original="C_ValidCombination">C_ValidCombination</value>
+  <value column="Description" original="Valid Account combinations">Tổ hợp tài khoản hợp lệ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="176" trl="Y">
+  <value column="Name" original="C_PeriodControl Action">Hành động C_PeriodControl</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="177" trl="Y">
+  <value column="Name" original="C_PeriodControl Status">Trạng thái C_PeriodControl</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="178" trl="Y">
+  <value column="Name" original="GL_Budget Status">Trạng thái GL_Budget</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="179" trl="Y">
+  <value column="Name" original="C_SalesRegion Parent">Khu vực bán hàng cha C_SalesRegion</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="180" trl="Y">
+  <value column="Name" original="_ErrorType">_Loại lỗi</value>
+  <value column="Description" original="List of type of errors">Danh sách loại lỗi</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="181" trl="Y">
+  <value column="Name" original="C_AcctSchema ElementType">Loại phần tử C_AcctSchema</value>
+  <value column="Description" original="Element Types for Accounting Elements">Loại phần tử cho thành phần kế toán</value>
+  <value column="Help" original="Hardcoded Element Types">Các loại phần tử được mã hóa cứng</value>
+ </row>
+ <row id="182" trl="Y">
+  <value column="Name" original="C_ElementValue (all)">C_ElementValue (tất cả)</value>
+  <value column="Description" original="Element Values">Giá trị phần tử</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="183" trl="Y">
+  <value column="Name" original="C_DocType DocBaseType">Loại chứng từ gốc C_DocType</value>
+  <value column="Description" original="Base Document Types">Loại chứng từ gốc</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="184" trl="Y">
+  <value column="Name" original="AD_Tree">AD_Tree</value>
+  <value column="Description" original="Tree selection">Chọn cây</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="188" trl="Y">
+  <value column="Name" original="M_PriceList Version">Phiên bản bảng giá M_PriceList</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="189" trl="Y">
+  <value column="Name" original="M_Transaction Movement Type">Loại biến động M_Transaction</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="190" trl="Y">
+  <value column="Name" original="AD_User - SalesRep">AD_User - Nhân viên kinh doanh</value>
+  <value column="Description" original="Sales Representative">Nhân viên kinh doanh</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="191" trl="Y">
+  <value column="Name" original="M_Locator">M_Locator</value>
+  <value column="Description" original="Warehouse Locator">Vị trí lưu kho</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="192" trl="Y">
+  <value column="Name" original="C_BPartner Vendors">Nhà cung cấp C_BPartner</value>
+  <value column="Description" original="Vendor selection">Chọn nhà cung cấp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="193" trl="Y">
+  <value column="Name" original="C_BankAccount for Credit Card">C_BankAccount cho thẻ tín dụng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="194" trl="Y">
+  <value column="Name" original="M_DiscountPriceList Base">Cơ sở giá M_DiscountPriceList</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="195" trl="Y">
+  <value column="Name" original="_Payment Rule">_Phương thức thanh toán</value>
+  <value column="Description" original="In &amp; Out Payment Options">Tùy chọn thu &amp; chi thanh toán</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="196" trl="Y">
+  <value column="Name" original="C_RevenueRecognition Frequency">Tần suất C_RevenueRecognition</value>
+  <value column="Description" original="Frequency of Revenue Recognition">Tần suất ghi nhận doanh thu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="197" trl="Y">
+  <value column="Name" original="M_Warehouse of Tenant">M_Warehouse của doanh nghiệp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="198" trl="Y">
+  <value column="Name" original="M_Inventory ReportType">Loại báo cáo M_Inventory</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="199" trl="Y">
+  <value column="Name" original="M_PriceList_Version for Tenant">M_PriceList_Version của doanh nghiệp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200" trl="Y">
+  <value column="Name" original="C_Charge">C_Charge</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="201" trl="Y">
+  <value column="Name" original="C_BP_EDI EDI Type">Loại EDI C_BP_EDI</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="202" trl="Y">
+  <value column="Name" original="M_EDI Status">Trạng thái M_EDI</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="203" trl="Y">
+  <value column="Name" original="M_EDI Trx Type">Loại giao dịch M_EDI</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="204" trl="Y">
+  <value column="Name" original="AD_Find AndOr">Toán tử Và/Hoặc AD_Find</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="205" trl="Y">
+  <value column="Name" original="AD_Find Operation">Phép toán AD_Find</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="206" trl="Y">
+  <value column="Name" original="AD_Table Posting">Ghi sổ AD_Table</value>
+  <value column="Description" original="Posting Tables">Các bảng ghi sổ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="207" trl="Y">
+  <value column="Name" original="GL Category Type">Loại danh mục GL</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="208" trl="Y">
+  <value column="Name" original="AD_ImpFormat Type">Loại AD_ImpFormat</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="209" trl="Y">
+  <value column="Name" original="AD_ImpFormat FormatType">Kiểu định dạng AD_ImpFormat</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="210" trl="Y">
+  <value column="Name" original="AD_ImpFormat_Row Type">Loại dòng AD_ImpFormat_Row</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="211" trl="Y">
+  <value column="Name" original="M_Product BOM (stocked)">M_Product BOM (lưu kho)</value>
+  <value column="Description" original="Products that are BOMs and stocked">Sản phẩm là BOM và có lưu kho</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="212" trl="Y">
+  <value column="Name" original="M_InventoryCount QtyRange">Khoảng số lượng M_InventoryCount</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="213" trl="Y">
+  <value column="Name" original="C_Payment AVS">AVS của C_Payment</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="214" trl="Y">
+  <value column="Name" original="C_Payment Tender Type">Phương thức thanh toán C_Payment</value>
+  <value column="Description" original="Direct Debit/Deposit - Check - CC">Ghi nợ/Gửi tiền trực tiếp - Séc - Thẻ tín dụng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="215" trl="Y">
+  <value column="Name" original="C_Payment Trx Type">Loại giao dịch C_Payment</value>
+  <value column="Description" original="CC Trx Type">Loại giao dịch thẻ tín dụng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="216" trl="Y">
+  <value column="Name" original="C_Bank Account Type">Loại tài khoản ngân hàng C_Bank</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="217" trl="Y">
+  <value column="Name" original="C_Cash Trx Type">Loại giao dịch C_Cash</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="218" trl="Y">
+  <value column="Name" original="R_Request Request Type">Loại yêu cầu R_Request</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="219" trl="Y">
+  <value column="Name" original="R_Request Next Action">Hành động tiếp theo R_Request</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="221" trl="Y">
+  <value column="Name" original="_Frequency Type">_Loại tần suất</value>
+  <value column="Description" original="Processor Frequency Type">Loại tần suất bộ xử lý</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="222" trl="Y">
+  <value column="Name" original="R_Request Due Type">Loại hạn xử lý R_Request</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="223" trl="Y">
+  <value column="Name" original="C_BPartner Vendors Active">C_BPartner Nhà cung cấp hoạt động</value>
+  <value column="Description" original="Vendor selection">Chọn nhà cung cấp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="224" trl="Y">
+  <value column="Name" original="C_Commission DocBasis">C_Commission Cơ sở chứng từ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="225" trl="Y">
+  <value column="Name" original="C_Commission Frequency">C_Commission Tần suất</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="226" trl="Y">
+  <value column="Name" original="AD_Role User Level">AD_Role Cấp độ người dùng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="227" trl="Y">
+  <value column="Name" original="C_PaymentTerm">C_PaymentTerm</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="228" trl="Y">
+  <value column="Name" original="PA_Goal">PA_Goal</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="229" trl="Y">
+  <value column="Name" original="PA_Achievement Parent">PA_Achievement Thành tích cha</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="230" trl="Y">
+  <value column="Name" original="PA_Goal Parent">PA_Goal Mục tiêu cha</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="231" trl="Y">
+  <value column="Name" original="PA_Measure Type">PA_Measure Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="232" trl="Y">
+  <value column="Name" original="C_BPartner Vendor or SalesRep">C_BPartner Nhà cung cấp hoặc NV kinh doanh</value>
+  <value column="Description" original="Vendor or SalesRep selection">Chọn nhà cung cấp hoặc nhân viên kinh doanh</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="233" trl="Y">
+  <value column="Name" original="C_Period (Open)">C_Period (Kỳ mở)</value>
+  <value column="Description" original="Periods Sorted by Date">Các kỳ được sắp xếp theo ngày</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="234" trl="Y">
+  <value column="Name" original="_Posted Status">_Posted Trạng thái ghi sổ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="236" trl="Y">
+  <value column="Name" original="PA_Report CalculationType">PA_Report Loại tính toán</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="237" trl="Y">
+  <value column="Name" original="PA_Report ColumnType">PA_Report Loại cột</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="238" trl="Y">
+  <value column="Name" original="PA_Report CurrencyType">PA_Report Loại tiền tệ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="239" trl="Y">
+  <value column="Name" original="PA_ReportColumn">PA_ReportColumn</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="240" trl="Y">
+  <value column="Name" original="PA_ReportLine">PA_ReportLine</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="241" trl="Y">
+  <value column="Name" original="PA_Report LineType">PA_Report Loại dòng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="242" trl="Y">
+  <value column="Name" original="PA_ReportLine Parent">PA_ReportLine Dòng cha</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="243" trl="Y">
+  <value column="Name" original="AD_Color Type">AD_Color Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="244" trl="Y">
+  <value column="Name" original="AD_Column Key ColumnNames">AD_Column Tên cột khóa</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="245" trl="Y">
+  <value column="Name" original="_Entity Type">_Entity Loại thực thể</value>
+  <value column="Description" original="Entity Type (Dictionary, ..)">Loại thực thể (Từ điển, ..)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="246" trl="Y">
+  <value column="Name" original="M_Discount CumulativeLevel">M_Discount Mức tích lũy</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="247" trl="Y">
+  <value column="Name" original="M_Discount Type">M_Discount Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="248" trl="Y">
+  <value column="Name" original="AD_Color StartPoint">AD_Color Điểm bắt đầu</value>
+  <value column="Description" original="Nord-West-..">Bắc-Tây-..</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="249" trl="Y">
+  <value column="Name" original="M_DiscountSchema">M_DiscountSchema</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="250" trl="Y">
+  <value column="Name" original="CostUpdate Source">Nguồn cập nhật giá vốn</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="251" trl="Y">
+  <value column="Name" original="AD_Column Name">AD_Column Tên cột</value>
+  <value column="Description" original="Column selection">Chọn cột</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="252" trl="Y">
+  <value column="Name" original="C_BPartner Employee">C_BPartner Nhân viên</value>
+  <value column="Description" original="Business Partners who are Employee">Các đối tác là nhân viên</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="253" trl="Y">
+  <value column="Name" original="AD_Print Field Alignment">AD_Print Căn lề trường</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="254" trl="Y">
+  <value column="Name" original="AD_Print Line Alignment">AD_Print Căn lề dòng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="255" trl="Y">
+  <value column="Name" original="AD_Print Format Type">AD_Print Loại mẫu in</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="256" trl="Y">
+  <value column="Name" original="AD_Print Area">AD_Print Vùng in</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="257" trl="Y">
+  <value column="Name" original="AD_Column Integer">AD_Column Số nguyên</value>
+  <value column="Description" original="Integer Type only (Name)">Chỉ kiểu số nguyên (Tên)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="258" trl="Y">
+  <value column="Name" original="AD_Column YesNo">AD_Column Có/Không</value>
+  <value column="Description" original="Coluns YesNo (Name)">Các cột Có/Không (Tên)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="259" trl="Y">
+  <value column="Name" original="AD_PrintFormat">AD_PrintFormat</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="261" trl="Y">
+  <value column="Name" original="AD_PrintFormat Invoice">AD_PrintFormat Hóa đơn</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="262" trl="Y">
+  <value column="Name" original="AD_PrintFormat Order">AD_PrintFormat Đơn hàng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="263" trl="Y">
+  <value column="Name" original="AD_PrintFormat Shipment">AD_PrintFormat Phiếu xuất kho</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="264" trl="Y">
+  <value column="Name" original="AD_PrintFormatItem">AD_PrintFormatItem</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="265" trl="Y">
+  <value column="Name" original="AD_Print Graph Type">AD_Print Loại biểu đồ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="266" trl="Y">
+  <value column="Name" original="AD_PrintColor">AD_PrintColor</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="267" trl="Y">
+  <value column="Name" original="AD_PrintFont">AD_PrintFont</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="268" trl="Y">
+  <value column="Name" original="AD_PrintFormat Check">AD_PrintFormat Séc</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="269" trl="Y">
+  <value column="Name" original="AD_PrintFormat Not TableBased">AD_PrintFormat Không theo bảng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="270" trl="Y">
+  <value column="Name" original="M_Product_ProductType">M_Product_ProductType</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="271" trl="Y">
+  <value column="Name" original="C_OrderLine">C_OrderLine</value>
+  <value column="Description" original="Order Line">Dòng đơn hàng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="272" trl="Y">
+  <value column="Name" original="I_ElementValue Column">I_ElementValue Cột</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="274" trl="Y">
+  <value column="Name" original="R_MailText">R_MailText</value>
+  <value column="Description" original="Mail Text">Nội dung thư</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="275" trl="Y">
+  <value column="Name" original="C_Period (all)">C_Period (tất cả)</value>
+  <value column="Description" original="Periods Sorted by Date">Các kỳ được sắp xếp theo ngày</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="276" trl="Y">
+  <value column="Name" original="AD_Org (all)">AD_Org (tất cả)</value>
+  <value column="Description" original="Organization selection">Chọn đơn vị</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="277" trl="Y">
+  <value column="Name" original="C_BPartner Employee w Address">C_BPartner Nhân viên có địa chỉ</value>
+  <value column="Description" original="Business Partners who are Employee and have addresses">Các đối tác là nhân viên và có địa chỉ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="278" trl="Y">
+  <value column="Name" original="AD_Tab">AD_Tab</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="279" trl="Y">
+  <value column="Name" original="M_Product BOM Product TypeX">M_Product Loại sản phẩm BOM (X)</value>
+  <value column="Description" original="Old">Cũ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="280" trl="Y">
+  <value column="Name" original="AD_Print Label Line Type">AD_Print Loại dòng nhãn</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="282" trl="Y">
+  <value column="Name" original="C_Recurring Type">C_Recurring Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="283" trl="Y">
+  <value column="Name" original="C_Recurring Frequency">C_Recurring Tần suất</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="284" trl="Y">
+  <value column="Name" original="AD_Window">AD_Window</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="285" trl="Y">
+  <value column="Name" original="K_Entry Related">K_Entry Liên quan</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="286" trl="Y">
+  <value column="Name" original="AD_User - Internal">AD_User - Nội bộ</value>
+  <value column="Description" original="Employee or SalesRep">Nhân viên hoặc nhân viên kinh doanh</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="287" trl="Y">
+  <value column="Name" original="C_Tax SPPOType">C_Tax Loại SPPO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="288" trl="Y">
+  <value column="Name" original="C_ProjectType Category">C_ProjectType Nhóm</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="289" trl="Y">
+  <value column="Name" original="C_BPartner SOCreditStatus">C_BPartner Trạng thái tín dụng bán</value>
+  <value column="Description" original="Sales Credit Status">Trạng thái tín dụng bán hàng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="290" trl="Y">
+  <value column="Name" original="C_Order">C_Order</value>
+  <value column="Description" original="Order">Đơn hàng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="291" trl="Y">
+  <value column="Name" original="AD_Field ObscureType">AD_Field Kiểu che dữ liệu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="292" trl="Y">
+  <value column="Name" original="M_Inventory Type">M_Inventory Loại kiểm kê</value>
+  <value column="Description" original="Inventory Type (Difference - Charge)">Loại kiểm kê (Chênh lệch - Chi phí)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="293" trl="Y">
+  <value column="Name" original="AD_Table_Access RuleType">AD_Table_Access Loại quy tắc</value>
+  <value column="Description" original="AccessRuleType">Loại quy tắc truy cập</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="294" trl="Y">
+  <value column="Name" original="M_TransactionAllocation Type">M_TransactionAllocation Loại phân bổ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="295" trl="Y">
+  <value column="Name" original="M_InOutLine">M_InOutLine</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="296" trl="Y">
+  <value column="Name" original="M_InventoryLine">M_InventoryLine</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="297" trl="Y">
+  <value column="Name" original="M_ProductionLine">M_ProductionLine</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="298" trl="Y">
+  <value column="Name" original="M_Transaction">M_Transaction</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="299" trl="Y">
+  <value column="Name" original="WF_DurationUnit">WF_DurationUnit</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="300" trl="Y">
+  <value column="Name" original="WF_Transition Type">WF_Transition Loại chuyển tiếp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="301" trl="Y">
+  <value column="Name" original="WF_Join_Split">WF_Join_Split</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="302" trl="Y">
+  <value column="Name" original="WF_Action">WF_Action</value>
+  <value column="Description" original="Superset of Menu Action">Tập cha của hành động menu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="303" trl="Y">
+  <value column="Name" original="WF_Start-Finish Mode">WF_Start-Finish Chế độ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="304" trl="Y">
+  <value column="Name" original="WF_Participant Type">WF_Participant Loại người tham gia</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="305" trl="Y">
+  <value column="Name" original="WF_Instance State">WF_Instance Trạng thái</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="306" trl="Y">
+  <value column="Name" original="WF_EventType">WF_EventType</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="307" trl="Y">
+  <value column="Name" original="WF_SubFlow Execution">WF_SubFlow Thực thi</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="308" trl="Y">
+  <value column="Name" original="WF_LoopType">WF_LoopType</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="310" trl="Y">
+  <value column="Name" original="_PublishStatus">_PublishStatus</value>
+  <value column="Description" original="Publication Status">Trạng thái phát hành</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="311" trl="Y">
+  <value column="Name" original="AD_Language Maintenance">AD_Language Bảo trì ngôn ngữ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="312" trl="Y">
+  <value column="Name" original="AD_PrintTableFormat Stroke">AD_PrintTableFormat Nét vẽ</value>
+  <value column="Description" original="Stroke Type">Kiểu nét vẽ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="313" trl="Y">
+  <value column="Name" original="M_RelatedProduct Type">M_RelatedProduct Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="314" trl="Y">
+  <value column="Name" original="C_RfQ QuoteType">C_RfQ Loại báo giá</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="315" trl="Y">
+  <value column="Name" original="B_TopicType AuctionType">B_TopicType Loại đấu giá</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="316" trl="Y">
+  <value column="Name" original="AD_User - Supervisor">AD_User - Người giám sát</value>
+  <value column="Description" original="Employee or SalesRep - or System">Nhân viên, nhân viên kinh doanh hoặc hệ thống</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="318" trl="Y">
+  <value column="Name" original="AD_Scheduler Type">AD_Scheduler Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="319" trl="Y">
+  <value column="Name" original="_YesNo">_YesNo</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="320" trl="Y">
+  <value column="Name" original="M_InOutConfirm Type">M_InOutConfirm Loại xác nhận</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="321" trl="Y">
+  <value column="Name" original="C_DocType RMA">C_DocType Phiếu trả hàng (RMA)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="322" trl="Y">
+  <value column="Name" original="AD_Org (all but 0)">AD_Org (tất cả trừ 0)</value>
+  <value column="Description" original="Organization selection">Chọn đơn vị</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="323" trl="Y">
+  <value column="Name" original="C_Allocation">C_Allocation</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="324" trl="Y">
+  <value column="Name" original="M_AttributeSet MandatoryType">M_AttributeSet Kiểu bắt buộc</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="325" trl="Y">
+  <value column="Name" original="M_DiscountSchema not PL">M_DiscountSchema không phải bảng giá</value>
+  <value column="Description" original="Not Price List Discount Schema">Không phải lược đồ chiết khấu bảng giá</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="326" trl="Y">
+  <value column="Name" original="M_Attribute Value Type">M_Attribute Loại giá trị</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="327" trl="Y">
+  <value column="Name" original="AD_Language System">AD_Language Hệ thống</value>
+  <value column="Description" original="Language selection">Chọn ngôn ngữ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="328" trl="Y">
+  <value column="Name" original="AD_Workflow Type">AD_Workflow Loại</value>
+  <value column="Description" original="Workflow Type">Loại quy trình</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="329" trl="Y">
+  <value column="Name" original="M_Replenishment Create">M_Replenishment Tạo</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="330" trl="Y">
+  <value column="Name" original="AD_Role PreferenceType">AD_Role Loại tùy chọn</value>
+  <value column="Description" original="Preference Type">Loại tùy chọn</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="331" trl="Y">
+  <value column="Name" original="Account_ID">Account_ID</value>
+  <value column="Description" original="Account selection based on Tenant">Chọn tài khoản theo doanh nghiệp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="332" trl="Y">
+  <value column="Name" original="APAR">Phải trả/Phải thu (AP/AR)</value>
+  <value column="Description" original="AP and/or AR">Phải trả và/hoặc Phải thu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="333" trl="Y">
+  <value column="Name" original="AD_PrintFormatItem ShapeType">AD_PrintFormatItem Loại hình dạng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="334" trl="Y">
+  <value column="Name" original="AD_Client AutoArchive">AD_Client Tự động lưu trữ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="335" trl="Y">
+  <value column="Name" original="_MMPolicy">_MMPolicy</value>
+  <value column="Description" original="Material Movement Policy">Chính sách luân chuyển vật tư</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="336" trl="Y">
+  <value column="Name" original="C_Invoice">C_Invoice</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="337" trl="Y">
+  <value column="Name" original="M_InOut">M_InOut</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="338" trl="Y">
+  <value column="Name" original="M_CostElement Type">M_CostElement Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="339" trl="Y">
+  <value column="Name" original="C_LandedCost Distribution">C_LandedCost Phân bổ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="340" trl="Y">
+  <value column="Name" original="R_Request Confidential">R_Request Bảo mật</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="341" trl="Y">
+  <value column="Name" original="R_Request">R_Request</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="342" trl="Y">
+  <value column="Name" original="W_MailMsg Type">W_MailMsg Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="343" trl="Y">
+  <value column="Name" original="C_Payment">C_Payment</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="344" trl="Y">
+  <value column="Name" original="AD_User NotificationType">AD_User Loại thông báo</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="345" trl="Y">
+  <value column="Name" original="R_Status">R_Status</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="346" trl="Y">
+  <value column="Name" original="C_Remuneration Type">C_Remuneration Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="347" trl="Y">
+  <value column="Name" original="M_BOM Type">M_BOM Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="348" trl="Y">
+  <value column="Name" original="M_BOM Use">M_BOM Mục đích dùng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="349" trl="Y">
+  <value column="Name" original="M_BOMProduct Type">M_BOMProduct Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="350" trl="Y">
+  <value column="Name" original="C_BP_Group PriorityBase">C_BP_Group Cơ sở ưu tiên</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="351" trl="Y">
+  <value column="Name" original="M_ChangeNotice">M_ChangeNotice</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="352" trl="Y">
+  <value column="Name" original="C_ConversionType">C_ConversionType</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="353" trl="Y">
+  <value column="Name" original="C_BPartner SalesRep">C_BPartner Nhân viên kinh doanh</value>
+  <value column="Description" original="BP SalesRep selection">Chọn nhân viên kinh doanh của đối tác</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="354" trl="Y">
+  <value column="Name" original="AD_Column Encrypted">AD_Column Mã hóa</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="355" trl="Y">
+  <value column="Name" original="C_AcctSchema CostingLevel">C_AcctSchema Cấp tính giá vốn</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="356" trl="Y">
+  <value column="Name" original="C_Greeting">C_Greeting</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="358" trl="Y">
+  <value column="Name" original="AD_User BP AccessType">AD_User Loại truy cập đối tác</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="359" trl="Y">
+  <value column="Name" original="C_AcctSchema CommitmentType">C_AcctSchema Loại cam kết</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="360" trl="Y">
+  <value column="Name" original="C_Invoice MatchRequirement">C_Invoice Yêu cầu đối chiếu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="361" trl="Y">
+  <value column="Name" original="GL_BudgetControl Scope">GL_BudgetControl Phạm vi</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="362" trl="Y">
+  <value column="Name" original="C_ElementValue (trx)">C_ElementValue (giao dịch)</value>
+  <value column="Description" original="Element Values">Giá trị phần tử</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="363" trl="Y">
+  <value column="Name" original="AD_WF_Node EMailRecipient">AD_WF_Node Người nhận email</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="364" trl="Y">
+  <value column="Name" original="AD_User ConnectionProfile">AD_User Hồ sơ kết nối</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="365" trl="Y">
+  <value column="Name" original="AD_Client ShareType">AD_Client Loại chia sẻ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="366" trl="Y">
+  <value column="Name" original="R_Request TaskStatus">R_Request Trạng thái công việc</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="367" trl="Y">
+  <value column="Name" original="PA_Goal Scope">PA_Goal Phạm vi</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="368" trl="Y">
+  <value column="Name" original="PA_Goal Restriction Type">PA_Goal Loại giới hạn</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="369" trl="Y">
+  <value column="Name" original="PA_Measure DataType">PA_Measure Loại dữ liệu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="370" trl="Y">
+  <value column="Name" original="PA_Benschmark Accumulation Type">PA_Benschmark Loại tích lũy</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="371" trl="Y">
+  <value column="Name" original="PA_Ratio">PA_Ratio</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="372" trl="Y">
+  <value column="Name" original="PA_Ratio ElementType">PA_Ratio Loại phần tử</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="373" trl="Y">
+  <value column="Name" original="PA_Ratio Operand">PA_Ratio Toán hạng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="374" trl="Y">
+  <value column="Name" original="AD_System Status">AD_System Trạng thái</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="375" trl="Y">
+  <value column="Name" original="AD_PrintPaper Units">AD_PrintPaper Đơn vị</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="376" trl="Y">
+  <value column="Name" original="M_Inventory CountSet">M_Inventory Bộ đếm kiểm kê</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="377" trl="Y">
+  <value column="Name" original="AD_PrintFormatItem BarcodeType">AD_PrintFormatItem Loại mã vạch</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="383" trl="Y">
+  <value column="Name" original="C_Project InvoiceRule">C_Project Quy tắc lập hóa đơn</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="384" trl="Y">
+  <value column="Name" original="C_Project LineLevel">C_Project Cấp dòng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="385" trl="Y">
+  <value column="Name" original="CM_Container Type">CM_Container Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="386" trl="Y">
+  <value column="Name" original="CM_Container">CM_Container</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="387" trl="Y">
+  <value column="Name" original="CM_CStage">CM_CStage</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="388" trl="Y">
+  <value column="Name" original="CM_Media Media Type">CM_Media Loại phương tiện</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="389" trl="Y">
+  <value column="Name" original="_EntityTypeNew">_EntityTypeNew</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="390" trl="Y">
+  <value column="Name" original="CM_WebAccessLog Type">CM_WebAccessLog Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="391" trl="Y">
+  <value column="Name" original="K_IndexLog QuerySource">K_IndexLog Nguồn truy vấn</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="392" trl="Y">
+  <value column="Name" original="C_AcctSchema TaxCorrectionType">C_AcctSchema Loại điều chỉnh thuế</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="393" trl="Y">
+  <value column="Name" original="C_BPartner BPBankAcctUse">C_BPartner Mục đích TK ngân hàng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="394" trl="Y">
+  <value column="Name" original="C_Invoice InvoiceCollectionType">C_Invoice Loại thu hồi công nợ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="395" trl="Y">
+  <value column="Name" original="CM_Chat ModerationType">CM_Chat Loại kiểm duyệt</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="396" trl="Y">
+  <value column="Name" original="CM_ChatEntry ModeratorStatus">CM_ChatEntry Trạng thái kiểm duyệt</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="397" trl="Y">
+  <value column="Name" original="CM_WikiToken Type">CM_WikiToken Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="398" trl="Y">
+  <value column="Name" original="CM_Chat EntryType">CM_Chat Loại mục</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="399" trl="Y">
+  <value column="Name" original="CM_ChatEntry">CM_ChatEntry</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="400" trl="Y">
+  <value column="Name" original="AD_Process_JasperReports">AD_Process_JasperReports</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="AD_Package_Type">AD_Package_Type</value>
+  <value column="Description" original="Defines the type of packages available">Định nghĩa các loại gói hiện có</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50002" trl="Y">
+  <value column="Name" original="Package_Releases">Package_Releases</value>
+  <value column="Description" original="List of Package Releases">Danh sách phiên bản phát hành gói</value>
+  <value column="Help" original="Indicates what release the package is for.  Entering no specific release indicates the package is for all releases.">Cho biết gói dành cho phiên bản phát hành nào. Nếu không nhập phiên bản cụ thể, gói sẽ áp dụng cho mọi phiên bản.</value>
+ </row>
+ <row id="50003" trl="Y">
+  <value column="Name" original="AD_Package_Exp_DB">AD_Package_Exp_DB</value>
+  <value column="Description" original="List of database types">Danh sách các loại cơ sở dữ liệu</value>
+  <value column="Help" original="This is a list of database types used by the inbound packaging processing to determine if the sql statement is fired.">Đây là danh sách các loại cơ sở dữ liệu được tiến trình nhập gói sử dụng để xác định câu lệnh SQL có được thực thi hay không.</value>
+ </row>
+ <row id="50004" trl="Y">
+  <value column="Name" original="AD_Package_Build_Type">AD_Package_Build_Type</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50005" trl="Y">
+  <value column="Name" original="AD_Package_Source_Type">AD_Package_Source_Type</value>
+  <value column="Description" original="List of package source types">Danh sách các loại nguồn gói</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50007" trl="Y">
+  <value column="Name" original="ShowHelp List">Danh sách hiển thị trợ giúp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="52000" trl="Y">
+  <value column="Name" original="U_WebMenu_ID">U_WebMenu_ID</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="52001" trl="Y">
+  <value column="Name" original="C_Bank">C_Bank</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="52002" trl="Y">
+  <value column="Name" original="_TransferType">_TransferType</value>
+  <value column="Description" original="Where money should be transferred to">Nơi tiền sẽ được chuyển đến</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="52004" trl="Y">
+  <value column="Name" original="C_CashBook">C_CashBook</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53000" trl="Y">
+  <value column="Name" original="AD_FieldGroup">AD_FieldGroup</value>
+  <value column="Description" original="Field Group Type">Loại nhóm trường</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53222" trl="Y">
+  <value column="Name" original="AD_SysConfig ConfigurationLevel">AD_SysConfig Cấp cấu hình</value>
+  <value column="Description" original="Configuration Level">Cấp cấu hình</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53223" trl="Y">
+  <value column="Name" original="S_Resource MFG Type">S_Resource Loại sản xuất</value>
+  <value column="Description" original="Manufacturing Resource Type">Loại nguồn lực sản xuất</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53224" trl="Y">
+  <value column="Name" original="PP_Process Type">PP_Process Loại</value>
+  <value column="Description" original="Process Type">Loại tiến trình</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53225" trl="Y">
+  <value column="Name" original="PP_ComponentType">PP_ComponentType</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53226" trl="Y">
+  <value column="Name" original="PP_Product_BOM IssueMethod">PP_Product_BOM Phương pháp xuất</value>
+  <value column="Description" original="Issue Method">Phương thức xuất vật tư</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53227" trl="Y">
+  <value column="Name" original="PP_Product_BOM Component Change">PP_Product_BOM Thay đổi thành phần</value>
+  <value column="Description" original="Component Change">Thay đổi thành phần</value>
+  <value column="Help" original="Component Change">Thay đổi thành phần</value>
+ </row>
+ <row id="53228" trl="Y">
+  <value column="Name" original="PP_Product_Planning Order Policy">PP_Product_Planning Chính sách đặt hàng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53229" trl="Y">
+  <value column="Name" original="_MRP Order Type">_MRP Loại lệnh</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53230" trl="Y">
+  <value column="Name" original="_MRP Type">_MRP Loại</value>
+  <value column="Description" original="MRP type can be a Demand or Supply">Loại MRP có thể là Nhu cầu hoặc Nguồn cung</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53231" trl="Y">
+  <value column="Name" original="CRM Schedule">Lịch trình CRM</value>
+  <value column="Description" original=""/>
+  <value column="Help" original="Forward and Backward Scheduling">Lập lịch xuôi và lập lịch ngược</value>
+ </row>
+ <row id="53232" trl="Y">
+  <value column="Name" original="PP_Order_Node">PP_Order_Node</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53233" trl="Y">
+  <value column="Name" original="C_DocType MFG">C_DocType Sản xuất (MFG)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53234" trl="Y">
+  <value column="Name" original="ASP_Status">ASP_Status</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53235" trl="Y">
+  <value column="Name" original="AD_Rule_RuleType">AD_Rule_RuleType</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53236" trl="Y">
+  <value column="Name" original="AD_Rule_EventType">AD_Rule_EventType</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53237" trl="Y">
+  <value column="Name" original="EventModelValidator">EventModelValidator</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53238" trl="Y">
+  <value column="Name" original="EventChangeLog">EventChangeLog</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53239" trl="Y">
+  <value column="Name" original="MigrationScriptStatus">MigrationScriptStatus</value>
+  <value column="Description" original="Migration Script Status">Trạng thái tập lệnh di chuyển dữ liệu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53240" trl="Y">
+  <value column="Name" original="C_TaxBase">C_TaxBase</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53241" trl="Y">
+  <value column="Name" original="EXP_Line_Type">EXP_Line_Type</value>
+  <value column="Description" original="List with Export Line types">Danh sách các loại dòng xuất dữ liệu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53242" trl="Y">
+  <value column="Name" original="EXP_Format">EXP_Format</value>
+  <value column="Description" original="Embedded Export Format">Định dạng xuất dữ liệu nhúng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53243" trl="Y">
+  <value column="Name" original="HR ColumnType">HR Loại cột</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53244" trl="Y">
+  <value column="Name" original="HR Job">HR Công việc</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53245" trl="Y">
+  <value column="Name" original="HR Type">HR Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53246" trl="Y">
+  <value column="Name" original="HR Table">HR Bảng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53249" trl="Y">
+  <value column="Name" original="M_Inventory">M_Inventory</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53250" trl="Y">
+  <value column="Name" original="GL_Journal">GL_Journal</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53251" trl="Y">
+  <value column="Name" original="GL_JournalBatch">GL_JournalBatch</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53252" trl="Y">
+  <value column="Name" original="M_Movement">M_Movement</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53253" trl="Y">
+  <value column="Name" original="HR_Process">HR_Process</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53254" trl="Y">
+  <value column="Name" original="PP_Cost_Collector">PP_Cost_Collector</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53255" trl="Y">
+  <value column="Name" original="A_Table_Rate_Type">A_Table_Rate_Type</value>
+  <value column="Description" original="List that contains type of rate">Danh sách chứa loại tỷ lệ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53256" trl="Y">
+  <value column="Name" original="A_Depreciation_Manual_Period">A_Depreciation_Manual_Period</value>
+  <value column="Description" original="List available periods for calculating manual depreciation expense">Danh sách các kỳ khả dụng để tính chi phí khấu hao thủ công</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53257" trl="Y">
+  <value column="Name" original="A_Entry_Type">A_Entry_Type</value>
+  <value column="Description" original="Entry Types for Fixed Assets">Loại bút toán cho tài sản cố định</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53258" trl="Y">
+  <value column="Name" original="A_Asset_ID">A_Asset_ID</value>
+  <value column="Description" original="Asset ID">Mã tài sản</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53259" trl="Y">
+  <value column="Name" original="A_Reval_Method_Type">A_Reval_Method_Type</value>
+  <value column="Description" original="List of Revaluation Types">Danh sách các loại đánh giá lại</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53260" trl="Y">
+  <value column="Name" original="A_Reval_Multiplier">A_Reval_Multiplier</value>
+  <value column="Description" original="Revaluation Multiplier Type">Loại hệ số nhân đánh giá lại</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53261" trl="Y">
+  <value column="Name" original="A_Reval_Effectivity">A_Reval_Effectivity</value>
+  <value column="Description" original="Sets the date as to when the revaluation will be based on">Thiết lập ngày làm cơ sở cho việc đánh giá lại</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53262" trl="Y">
+  <value column="Name" original="A_Reval_Code">A_Reval_Code</value>
+  <value column="Description" original="Lookup Valid Revaluation Codes">Tra cứu mã đánh giá lại hợp lệ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53263" trl="Y">
+  <value column="Name" original="A_Split_Type">A_Split_Type</value>
+  <value column="Description" original="Split Type">Loại tách</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53264" trl="Y">
+  <value column="Name" original="A_Depreciation_Type">A_Depreciation_Type</value>
+  <value column="Description" original="Depreciation Type selection">Chọn loại khấu hao</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53265" trl="Y">
+  <value column="Name" original="A_Depreciation_Table_Codes">A_Depreciation_Table_Codes</value>
+  <value column="Description" original="List of depreciation table codes">Danh sách mã bảng khấu hao</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53266" trl="Y">
+  <value column="Name" original="A_Depreciation_Calc_Type">A_Depreciation_Calc_Type</value>
+  <value column="Description" original="Depreciation Calculation Type selection">Chọn phương pháp tính khấu hao</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53267" trl="Y">
+  <value column="Name" original="A_ConventionType">A_ConventionType</value>
+  <value column="Description" original="Display mid year convention types">Hiển thị các loại quy ước giữa năm</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53268" trl="Y">
+  <value column="Name" original="A_Asset_Spread">A_Asset_Spread</value>
+  <value column="Description" original="Depreciation Type Spread">Phân bổ theo loại khấu hao</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53269" trl="Y">
+  <value column="Name" original="A_Disposed_Reason">A_Disposed_Reason</value>
+  <value column="Description" original="Reason for Disposal">Lý do thanh lý</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53270" trl="Y">
+  <value column="Name" original="A_Disposal_Method">A_Disposal_Method</value>
+  <value column="Description" original="Method of Disposals">Phương thức thanh lý</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53271" trl="Y">
+  <value column="Name" original="A_Finance_Method">A_Finance_Method</value>
+  <value column="Description" original="Financing Methods">Phương thức tài trợ</value>
+  <value column="Help" original="List of financing methods for assets">Danh sách các phương thức tài trợ cho tài sản</value>
+ </row>
+ <row id="53272" trl="Y">
+  <value column="Name" original="A_Payment_Due">A_Payment_Due</value>
+  <value column="Description" original="Payment due every">Thanh toán đến hạn mỗi</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53273" trl="Y">
+  <value column="Name" original="A_Update_Type">A_Update_Type</value>
+  <value column="Description" original="Update Type">Loại cập nhật</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53274" trl="Y">
+  <value column="Name" original="DocumentNo Invoice Vendor">Số chứng từ hóa đơn mua hàng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53275" trl="Y">
+  <value column="Name" original="C_Invoice (Vendor)">C_Invoice (Nhà cung cấp)</value>
+  <value column="Description" original="Vendor Invoices">Hóa đơn mua hàng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53276" trl="Y">
+  <value column="Name" original="A_SourceType">A_SourceType</value>
+  <value column="Description" original="Entry Source Types">Loại nguồn bút toán</value>
+  <value column="Help" original="Listing of entry source types">Danh sách các loại nguồn bút toán</value>
+ </row>
+ <row id="53277" trl="Y">
+  <value column="Name" original="A_CapvsExp">A_CapvsExp</value>
+  <value column="Description" original="Capital vs Expense">Vốn hóa và Chi phí</value>
+  <value column="Help" original="Inidcates if charge is capital or expense">Cho biết chi phí thuộc loại vốn hóa hay chi phí phát sinh</value>
+ </row>
+ <row id="53278" trl="Y">
+  <value column="Name" original="C_ValidCombination (Assets)">C_ValidCombination (Tài sản)</value>
+  <value column="Description" original="Valid Account combinations">Tổ hợp tài khoản hợp lệ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53280" trl="Y">
+  <value column="Name" original="PA_ReportSource ElementType">PA_ReportSource Loại phần tử</value>
+  <value column="Description" original="Element Types for Accounting Elements - equal to C_AcctSchema ElementType plus Combination">Loại phần tử cho các phần tử kế toán - tương đương C_AcctSchema ElementType cộng với Tổ hợp</value>
+  <value column="Help" original="Hardcoded Element Types">Các loại phần tử được mã hóa cứng</value>
+ </row>
+ <row id="53281" trl="Y">
+  <value column="Name" original="AD_PrintFormat Manufacturing Order">AD_PrintFormat Lệnh sản xuất</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53282" trl="Y">
+  <value column="Name" original="AD_PrintFormat Distribution Order">AD_PrintFormat Lệnh điều chuyển</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53283" trl="Y">
+  <value column="Name" original="C_BankAccount">C_BankAccount</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53284" trl="Y">
+  <value column="Name" original="M_MovementLine">M_MovementLine</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53285" trl="Y">
+  <value column="Name" original="Scaling Factors">Hệ số tỷ lệ</value>
+  <value column="Description" original="Factors for scaling the results of financial reports.">Hệ số quy đổi đơn vị cho kết quả báo cáo tài chính.</value>
+  <value column="Help" original="Currently supported: thousand, million.">Hiện hỗ trợ: nghìn, triệu.</value>
+ </row>
+ <row id="53287" trl="Y">
+  <value column="Name" original="PP_CostCollectorType Transaction Manufacturing Management">PP_CostCollectorType Giao dịch quản lý sản xuất</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53288" trl="Y">
+  <value column="Name" original="WS Parameter Type">Loại tham số WS</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53289" trl="Y">
+  <value column="Name" original="C_DocType MFG Cost Collector">C_DocType Tập hợp chi phí SX</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53290" trl="Y">
+  <value column="Name" original="AD_Table TableName">AD_Table Tên bảng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53291" trl="Y">
+  <value column="Name" original="SearchType">Loại tìm kiếm</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53292" trl="Y">
+  <value column="Name" original="AD_SearchDefinition_DataType">AD_SearchDefinition_DataType</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53294" trl="Y">
+  <value column="Name" original="M_PromotionDistribution Operation">M_PromotionDistribution Phép toán</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53295" trl="Y">
+  <value column="Name" original="M_PromotionDistrition Type">M_PromotionDistrition Loại</value>
+  <value column="Description" original="Type of quantity distribution">Loại phân bổ số lượng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53296" trl="Y">
+  <value column="Name" original="M_PromotionDistribution Sorting">M_PromotionDistribution Sắp xếp</value>
+  <value column="Description" original="Quantity distribution sorting direction">Chiều sắp xếp phân bổ số lượng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53297" trl="Y">
+  <value column="Name" original="M_PromotionDistribution">M_PromotionDistribution</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53298" trl="Y">
+  <value column="Name" original="M_PromotionReward Type">M_PromotionReward Loại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53299" trl="Y">
+  <value column="Name" original="PA_ReportCube">PA_ReportCube</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53306" trl="Y">
+  <value column="Name" original="M_RMA">M_RMA</value>
+  <value column="Description" original="RMA">Phiếu trả hàng (RMA)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53307" trl="Y">
+  <value column="Name" original="M_RMALine">M_RMALine</value>
+  <value column="Description" original="RMA Line">Dòng phiếu trả hàng (RMA)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53315" trl="Y">
+  <value column="Name" original="PA_Goal ChartType">PA_Goal Loại biểu đồ</value>
+  <value column="Description" original="Chart Type">Loại biểu đồ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53316" trl="Y">
+  <value column="Name" original="PA_DashboardContent GoalDisplay">PA_DashboardContent Hiển thị mục tiêu</value>
+  <value column="Description" original="Type of goal display on dashboard">Kiểu hiển thị mục tiêu trên bảng điều khiển</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53317" trl="Y">
+  <value column="Name" original="AD_Role">AD_Role</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53319" trl="Y">
+  <value column="Name" original="AD_Workflow_Manufacturing">AD_Workflow_Manufacturing</value>
+  <value column="Description" original="Manufacturing Workflows">Quy trình sản xuất</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53320" trl="Y">
+  <value column="Name" original="S_Resource_Manufacturing">S_Resource_Manufacturing</value>
+  <value column="Description" original="Manufacturing Resources">Nguồn lực sản xuất</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53323" trl="Y">
+  <value column="Name" original="UOM Type">Loại ĐVT</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53327" trl="Y">
+  <value column="Name" original="PA_Report Period Type">PA_Report Loại kỳ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53328" trl="Y">
+  <value column="Name" original="PA_Report Amount Type">PA_Report Loại số tiền</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53330" trl="Y">
+  <value column="Name" original="AD_Reference Table">AD_Reference Bảng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53331" trl="Y">
+  <value column="Name" original="AD_RelationType Role">AD_RelationType Vai trò</value>
+  <value column="Description" original='Defines the possible "roles" a the records of a relation can have'>Định nghĩa các "vai trò" có thể có của các bản ghi trong một quan hệ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53332" trl="Y">
+  <value column="Name" original="AD_RelationType Type">AD_RelationType Loại</value>
+  <value column="Description" original='"Type" of a relation type'>"Loại" của một loại quan hệ</value>
+  <value column="Help" original="For now we only have implicit relation types, i.e. the record pairs are defined by the rule itself. In future we would like to have explicit types also. An explicit type just defines a template, the actual pairs can be added by a user or by the system itself.">Hiện tại chúng ta mới chỉ có các loại quan hệ ngầm định, tức là các cặp bản ghi được định nghĩa bởi chính quy tắc đó. Trong tương lai, chúng ta cũng muốn có các loại tường minh. Một loại tường minh chỉ định nghĩa một mẫu, còn các cặp thực tế có thể được thêm bởi người dùng hoặc bởi chính hệ thống.</value>
+ </row>
+ <row id="53333" trl="Y">
+  <value column="Name" original="RelType C_Order (Sales) &lt;= C_Invoice_ID (Customer)">Loại quan hệ C_Order (Bán) &lt;= C_Invoice_ID (Khách hàng)</value>
+  <value column="Description" original="Finds C_Order_IDs for a given C_Invoice_ID">Tìm C_Order_ID cho C_Invoice_ID đã cho</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53334" trl="Y">
+  <value column="Name" original="RelType C_Invoice (Customer) &lt;= C_Order_ID (Sales)">Loại quan hệ C_Invoice (Khách hàng) &lt;= C_Order_ID (Bán)</value>
+  <value column="Description" original="Finds C_Invoice_IDs for a given C_C_Order_ID">Tìm C_Invoice_ID cho C_C_Order_ID đã cho</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53335" trl="Y">
+  <value column="Name" original="C_BPartner -Active,Manufacturer, Non summary">C_BPartner - Hoạt động, Nhà sản xuất, Không tổng hợp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53343" trl="Y">
+  <value column="Name" original="M_DiscountSchema PL">M_DiscountSchema Bảng giá</value>
+  <value column="Description" original="Price List Discount Schema">Lược đồ chiết khấu bảng giá</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53345" trl="Y">
+  <value column="Name" original="RelType M_InOut (Shipment) &lt;= C_Invoice_ID (Customer)">Loại quan hệ M_InOut (Xuất kho) &lt;= C_Invoice_ID (KH)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53347" trl="Y">
+  <value column="Name" original="RelType M_InOut (Shipment) &lt;=  C_Order_ID">Loại quan hệ M_InOut (Xuất kho) &lt;= C_Order_ID</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53348" trl="Y">
+  <value column="Name" original="RelType C_Invoice (Customer) &lt;= M_InOut_ID (Shipment)">Loại quan hệ C_Invoice (KH) &lt;= M_InOut_ID (Xuất kho)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53349" trl="Y">
+  <value column="Name" original="RelType C_Order (Sales) &lt;=  M_InOut_ID (Shipment)">Loại quan hệ C_Order (Bán) &lt;= M_InOut_ID (Xuất kho)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53350" trl="Y">
+  <value column="Name" original="C_POSKeyLayout">C_POSKeyLayout</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53351" trl="Y">
+  <value column="Name" original="POSKeyLayoutType">Loại bố cục phím POS</value>
+  <value column="Description" original="POS Key layout types">Các loại bố cục phím POS</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53352" trl="Y">
+  <value column="Name" original="RelType C_BPartner &lt;= Vendor/Customer Return">Loại quan hệ C_BPartner &lt;= Trả hàng NCC/Khách hàng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53353" trl="Y">
+  <value column="Name" original="RelType Customer Return &lt;= C_BPartner_ID">Loại quan hệ Trả hàng khách hàng &lt;= C_BPartner_ID</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53354" trl="Y">
+  <value column="Name" original="RelType Vendor Return &lt;= C_BPartner_ID">Loại quan hệ Trả hàng nhà cung cấp &lt;= C_BPartner_ID</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53357" trl="Y">
+  <value column="Name" original="A_Asset_Group">A_Asset_Group</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53358" trl="Y">
+  <value column="Name" original="A_Asset_Class (all)">A_Asset_Class (tất cả)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53359" trl="Y">
+  <value column="Name" original="A_Asset Status">Trạng thái A_Asset</value>
+  <value column="Description" original="Asset Status">Trạng thái tài sản</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53360" trl="Y">
+  <value column="Name" original="A_Asset Actions">Hành động A_Asset</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53361" trl="Y">
+  <value column="Name" original="A_Tip_Finantare">A_Tip_Finantare</value>
+  <value column="Description" original="Tip finantare investitii">Loại tài trợ đầu tư</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53362" trl="Y">
+  <value column="Name" original="A_Depreciation_Method">A_Depreciation_Method</value>
+  <value column="Description" original="Depreciation Calculation Method">Phương pháp tính khấu hao</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53363" trl="Y">
+  <value column="Name" original="M_MatchInv for Asset Addition">M_MatchInv cho Tăng tài sản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53364" trl="Y">
+  <value column="Name" original="A_Activation_Method">A_Activation_Method</value>
+  <value column="Description" original="Activation Methods">Các phương pháp kích hoạt</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53365" trl="Y">
+  <value column="Name" original="Yes-No-Unknown">Có-Không-Không rõ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53366" trl="Y">
+  <value column="Name" original="C_Period - all, acct, sysdate, desc">C_Period - tất cả, kế toán, ngày HT, giảm dần</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53370" trl="Y">
+  <value column="Name" original="Chart">Biểu đồ</value>
+  <value column="Description" original="Chart">Biểu đồ</value>
+  <value column="Help" original="A chart provides a graphical display of information.">Biểu đồ cung cấp hiển thị trực quan cho thông tin.</value>
+ </row>
+ <row id="53371" trl="Y">
+  <value column="Name" original="Reconciliation Type">Loại đối soát</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53372" trl="Y">
+  <value column="Name" original="Reconciliation Rules">Quy tắc đối soát</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53375" trl="Y">
+  <value column="Name" original="ChartOrientation">Hướng biểu đồ</value>
+  <value column="Description" original="Chart Orientation">Hướng biểu đồ</value>
+  <value column="Help" original="Horizontal or vertical">Ngang hoặc dọc</value>
+ </row>
+ <row id="53376" trl="Y">
+  <value column="Name" original="TimeUnit">Đơn vị thời gian</value>
+  <value column="Description" original="Time units for charting.">Đơn vị thời gian cho biểu đồ.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53377" trl="Y">
+  <value column="Name" original="ChartType">Loại biểu đồ</value>
+  <value column="Description" original="Chart Type">Loại biểu đồ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53382" trl="Y">
+  <value column="Name" original="C_PaymentTerm PaymentTermUsage">C_PaymentTerm Mục đích sử dụng ĐKTT</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53383" trl="Y">
+  <value column="Name" original="C_PaymentTerm Sales">C_PaymentTerm Bán hàng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53384" trl="Y">
+  <value column="Name" original="C_PaymentTerm Purchases">C_PaymentTerm Mua hàng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53385" trl="Y">
+  <value column="Name" original="C_CashPlan CashFlowType">C_CashPlan Loại dòng tiền</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53386" trl="Y">
+  <value column="Name" original="Generate Cash Plan Periodicity">Chu kỳ tạo kế hoạch tiền mặt</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53387" trl="Y">
+  <value column="Name" original="T_CashFlow CashFlowSource">T_CashFlow Nguồn dòng tiền</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53410" trl="Y">
+  <value column="Name" original="PriceOverrideType">Loại ghi đè giá</value>
+  <value column="Description" original="Price Override Type">Loại ghi đè giá</value>
+  <value column="Help" original="Fixed price or discount off list">Giá cố định hoặc chiết khấu từ giá niêm yết</value>
+ </row>
+ <row id="53412" trl="Y">
+  <value column="Name" original="M_Replenishment Production Create ">M_Replenishment Tạo sản xuất </value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53415" trl="Y">
+  <value column="Name" original="Lead Source">Nguồn khách hàng tiềm năng</value>
+  <value column="Description" original="Lead Source">Nguồn khách hàng tiềm năng</value>
+  <value column="Help" original="The source of a lead">Nguồn của khách hàng tiềm năng</value>
+ </row>
+ <row id="53416" trl="Y">
+  <value column="Name" original="Lead Status">Trạng thái khách hàng tiềm năng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53423" trl="Y">
+  <value column="Name" original="C_ContactActivity Type">Loại C_ContactActivity</value>
+  <value column="Description" original="Contact Activity Types">Các loại hoạt động liên hệ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53424" trl="Y">
+  <value column="Name" original="C_SalesStage">C_SalesStage</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200001" trl="Y">
+  <value column="Name" original="C_ValidCombination (with Alias defined)">C_ValidCombination (có định nghĩa bí danh)</value>
+  <value column="Description" original="Valid Account combinations">Tổ hợp tài khoản hợp lệ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200002" trl="Y">
+  <value column="Name" original="C_ElementValue (trx) Not Doc Controlled">C_ElementValue (giao dịch) Không kiểm soát CT</value>
+  <value column="Description" original="Element Values">Giá trị phần tử</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200003" trl="Y">
+  <value column="Name" original="AD_WizardProcess Status">Trạng thái AD_WizardProcess</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200007" trl="Y">
+  <value column="Name" original="Check Status">Trạng thái séc</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200008" trl="Y">
+  <value column="Name" original="GL_JournalGeneratorLine BPDimensionType">GL_JournalGeneratorLine Loại chiều đối tác</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200012" trl="Y">
+  <value column="Name" original="Payment">Thanh toán</value>
+  <value column="Description" original="Payment Rule list and Process Payment button">Danh sách phương thức thanh toán và nút Xử lý thanh toán</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200014" trl="Y">
+  <value column="Name" original="C_PaymentTransaction">C_PaymentTransaction</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200017" trl="Y">
+  <value column="Name" original="M_MatchPO">M_MatchPO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200018" trl="Y">
+  <value column="Name" original="M_MatchInv">M_MatchInv</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200019" trl="Y">
+  <value column="Name" original="StorageProvider">Nhà cung cấp lưu trữ</value>
+  <value column="Description" original="StorageProvider">Nhà cung cấp lưu trữ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200020" trl="Y">
+  <value column="Name" original="AD_BroadcastMessage_Frequency">AD_BroadcastMessage_Frequency</value>
+  <value column="Description" original="Frequency of Broadcast">Tần suất phát thông báo</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200021" trl="Y">
+  <value column="Name" original="AD_BroadcastMessage_Type">AD_BroadcastMessage_Type</value>
+  <value column="Description" original="Type of broadcast messages">Loại thông báo phát sóng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200022" trl="Y">
+  <value column="Name" original="AD_BroadcastMessage_Target">AD_BroadcastMessage_Target</value>
+  <value column="Description" original="Target Tenant">Doanh nghiệp đích</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200023" trl="Y">
+  <value column="Name" original="AD_StorageProvider_ID">AD_StorageProvider_ID</value>
+  <value column="Description" original="AD_StorageProvider_ID">AD_StorageProvider_ID</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200024" trl="Y">
+  <value column="Name" original="DotHazardClassOrDivision">Phân loại hàng nguy hiểm DOT</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200025" trl="Y">
+  <value column="Name" original="HomeDeliveryPremiumType">Loại dịch vụ giao tận nhà</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200026" trl="Y">
+  <value column="Name" original="M_Package Notification Type">Loại thông báo M_Package</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200027" trl="Y">
+  <value column="Name" original="LabelPrintMethods">Phương thức in nhãn</value>
+  <value column="Description" original="Label Print Methods">Phương thức in nhãn</value>
+  <value column="Help" original="Label print methods - Image, Zebra or Eltron">Phương thức in nhãn - Image, Zebra hoặc Eltron</value>
+ </row>
+ <row id="200028" trl="Y">
+  <value column="Name" original="Freight Charges">Khoản phí vận chuyển</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200029" trl="Y">
+  <value column="Name" original="Insurance">Bảo hiểm</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200030" trl="Y">
+  <value column="Name" original="Freight Terms">Điều khoản vận chuyển</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200031" trl="Y">
+  <value column="Name" original="DeliveryConfirmationType">Loại xác nhận giao hàng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200037" trl="Y">
+  <value column="Name" original="M_Shipper">M_Shipper</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200038" trl="Y">
+  <value column="Name" original="M_ShippingProcessor">M_ShippingProcessor</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200039" trl="Y">
+  <value column="Name" original="M_ShipperPackaging">M_ShipperPackaging</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200040" trl="Y">
+  <value column="Name" original="M_ShipperLabels">M_ShipperLabels</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200041" trl="Y">
+  <value column="Name" original="M_ShipperPickupTypes">M_ShipperPickupTypes</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200042" trl="Y">
+  <value column="Name" original="M_ShippingTransaction Action">Hành động M_ShippingTransaction</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200043" trl="Y">
+  <value column="Name" original="C_DunningLevel">C_DunningLevel</value>
+  <value column="Description" original="DunningLevel">Cấp độ nhắc nợ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200044" trl="Y">
+  <value column="Name" original="C_Dunning">C_Dunning</value>
+  <value column="Description" original="Dunning">Nhắc nợ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200045" trl="Y">
+  <value column="Name" original="C_BP_Group">C_BP_Group</value>
+  <value column="Description" original="Business Partner Group">Nhóm đối tác</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200046" trl="Y">
+  <value column="Name" original="C_InvoiceSchedule">C_InvoiceSchedule</value>
+  <value column="Description" original="InvoiceSchedule">Lịch lập hóa đơn</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200047" trl="Y">
+  <value column="Name" original="C_TaxGroup">C_TaxGroup</value>
+  <value column="Description" original="TaxGroup">Nhóm thuế</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200048" trl="Y">
+  <value column="Name" original="M_Promotion">M_Promotion</value>
+  <value column="Description" original="Promotion">Khuyến mãi</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200051" trl="Y">
+  <value column="Name" original="M_FreightCategory">M_FreightCategory</value>
+  <value column="Description" original="Freight Category">Nhóm phí vận chuyển</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200053" trl="Y">
+  <value column="Name" original="C_TaxCategory">C_TaxCategory</value>
+  <value column="Description" original="Tax Category">Nhóm thuế</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200055" trl="Y">
+  <value column="Name" original="M_AttributeSet">M_AttributeSet</value>
+  <value column="Description" original="Attribute Set">Bộ thuộc tính</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200056" trl="Y">
+  <value column="Name" original="C_ProjectPhase">C_ProjectPhase</value>
+  <value column="Description" original="Project Phase">Giai đoạn dự án</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200057" trl="Y">
+  <value column="Name" original="C_ProjectTask">C_ProjectTask</value>
+  <value column="Description" original="Project Task">Công việc dự án</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200058" trl="Y">
+  <value column="Name" original="C_Phase">C_Phase</value>
+  <value column="Description" original="Phase">Giai đoạn</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200059" trl="Y">
+  <value column="Name" original="C_ProjectType">C_ProjectType</value>
+  <value column="Description" original="Project Type">Loại dự án</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200060" trl="Y">
+  <value column="Name" original="C_ProjectIssue">C_ProjectIssue</value>
+  <value column="Description" original="Project Issue">Xuất dùng cho dự án</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200061" trl="Y">
+  <value column="Name" original="InfoQueryOperators">Toán tử truy vấn tra cứu</value>
+  <value column="Description" original="Operator list for info query criteria">Danh sách toán tử cho tiêu chí truy vấn tra cứu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200064" trl="Y">
+  <value column="Name" original="AD_CtxHelp CtxType">AD_CtxHelp Loại ngữ cảnh</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200065" trl="Y">
+  <value column="Name" original="ASU_1099Box">ASU_1099Box</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200068" trl="Y">
+  <value column="Name" original="C_DocType SubTypeInv">C_DocType Loại phụ kiểm kê</value>
+  <value column="Description" original="M_Inventory Types list">Danh sách các loại M_Inventory</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200069" trl="Y">
+  <value column="Name" original="AD_Language NOT System/Base">AD_Language KHÔNG phải Hệ thống/Gốc</value>
+  <value column="Description" original="Language not system neither base">Ngôn ngữ không phải hệ thống cũng không phải ngôn ngữ gốc</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200070" trl="Y">
+  <value column="Name" original="Database Data Type">Kiểu dữ liệu CSDL</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200071" trl="Y">
+  <value column="Name" original="AD_RelatedInfoWindow">AD_RelatedInfoWindow</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200072" trl="Y">
+  <value column="Name" original="AD_LinkInfowindow">AD_LinkInfowindow</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200074" trl="Y">
+  <value column="Name" original="TreeDisplayedOn">Cây hiển thị trên</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200075" trl="Y">
+  <value column="Name" original="Foreign Key Constraint Type">Loại ràng buộc khóa ngoại</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200076" trl="Y">
+  <value column="Name" original="C_ElementValue Account BPartner Type">C_ElementValue Loại đối tác tài khoản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200080" trl="Y">
+  <value column="Name" original="M_Production">M_Production</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200083" trl="Y">
+  <value column="Name" original="AD_InfoProcess LayoutType">AD_InfoProcess Loại bố cục</value>
+  <value column="Description" original="Define layout type of info process button">Định nghĩa loại bố cục của nút tiến trình tra cứu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200084" trl="Y">
+  <value column="Name" original="ParentPreferenceType">Loại tùy chọn cha</value>
+  <value column="Description" original="Type of preference WEditor lie on (process, info window, window)">Loại tùy chọn mà WEditor thuộc về (tiến trình, cửa sổ tra cứu, cửa sổ)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200085" trl="Y">
+  <value column="Name" original="DocSource Generate Shipments/Invoices (manual)">Nguồn chứng từ Tạo xuất kho/hóa đơn (thủ công)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200092" trl="Y">
+  <value column="Name" original="Country Group">Nhóm quốc gia</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200098" trl="Y">
+  <value column="Name" original="Import Mode">Chế độ nhập</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200099" trl="Y">
+  <value column="Name" original="IsToolbarButton">Là nút thanh công cụ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200115" trl="Y">
+  <value column="Name" original="AttributeSet Type">Loại bộ thuộc tính</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200117" trl="Y">
+  <value column="Name" original="TabTypeList">Danh sách loại thẻ</value>
+  <value column="Description" original="List of tab type">Danh sách loại thẻ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200121" trl="Y">
+  <value column="Name" original="AD_Style">AD_Style</value>
+  <value column="Description" original="CSS Style">Kiểu CSS</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200122" trl="Y">
+  <value column="Name" original="Dashboard Content">Nội dung bảng điều khiển</value>
+  <value column="Description" original="Dashboard Content">Nội dung bảng điều khiển</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200123" trl="Y">
+  <value column="Name" original="FieldSuggestionTargetList">Danh sách đích gợi ý trường</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200127" trl="Y">
+  <value column="Name" original="Single Selection Grid">Lưới chọn đơn</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200128" trl="Y">
+  <value column="Name" original="Multiple Selection Grid">Lưới chọn nhiều</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200133" trl="Y">
+  <value column="Name" original="Timestamp With Time Zone">Dấu thời gian kèm múi giờ</value>
+  <value column="Description" original="Date and time with time zone">Ngày và giờ kèm múi giờ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200135" trl="Y">
+  <value column="Name" original="Time Zone">Múi giờ</value>
+  <value column="Description" original="Time Zone">Múi giờ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200137" trl="Y">
+  <value column="Name" original="AD_Tree_Favorite_Node list">Danh sách AD_Tree_Favorite_Node</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200144" trl="Y">
+  <value column="Name" original="AD_Client All Tenants">AD_Client Tất cả doanh nghiệp</value>
+  <value column="Description" original="Tenant selection">Chọn doanh nghiệp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200145" trl="Y">
+  <value column="Name" original="AD_User Users from all Tenants">AD_User Người dùng từ mọi doanh nghiệp</value>
+  <value column="Description" original="Users from all tenants">Người dùng từ tất cả doanh nghiệp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200152" trl="Y">
+  <value column="Name" original="Radio Group List">Danh sách nhóm nút chọn (Radio)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200157" trl="Y">
+  <value column="Name" original="AD_Process Execution Type">AD_Process Loại thực thi</value>
+  <value column="Description" original="Report/Process Execution Type">Loại thực thi báo cáo/tiến trình</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200158" trl="Y">
+  <value column="Name" original="AD_Process Multiple Execution">AD_Process Thực thi nhiều lần</value>
+  <value column="Description" original="Multiple execution rule list">Danh sách quy tắc thực thi nhiều lần</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200160" trl="Y">
+  <value column="Name" original="C_Tax Posting Indicator">C_Tax Chỉ báo ghi sổ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200161" trl="Y">
+  <value column="Name" original="Chosen Multiple Selection List">Danh sách chọn nhiều (Chosen)</value>
+  <value column="Description" original="Chosen multiple selection box for reference list">Hộp chọn nhiều dạng thẻ (Chosen) cho danh sách tham chiếu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200162" trl="Y">
+  <value column="Name" original="Chosen Multiple Selection Table">Bảng chọn nhiều (Chosen)</value>
+  <value column="Description" original="Chosen multiple selection box for table list">Hộp chọn nhiều dạng thẻ (Chosen) cho danh sách bảng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200163" trl="Y">
+  <value column="Name" original="Chosen Multiple Selection Search">Tra cứu chọn nhiều (Chosen)</value>
+  <value column="Description" original="Chosen multiple selection box for search">Hộp chọn nhiều dạng thẻ (Chosen) cho tra cứu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200165" trl="Y">
+  <value column="Name" original="AD_Table with ID Column">AD_Table có cột ID</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200166" trl="Y">
+  <value column="Name" original="AD_Role RoleType">AD_Role Loại vai trò</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200167" trl="Y">
+  <value column="Name" original="Activate/Deactivate/Delete">Kích hoạt/Hủy kích hoạt/Xóa</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200169" trl="Y">
+  <value column="Name" original="ReportOutputType">Loại đầu ra báo cáo</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200170" trl="Y">
+  <value column="Name" original="ViewFindResult">Xem kết quả tìm kiếm</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200171" trl="Y">
+  <value column="Name" original="RelType C_Invoice -&gt; C_Invoice (CM)">Loại quan hệ C_Invoice -&gt; C_Invoice (Giấy báo có)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200173" trl="Y">
+  <value column="Name" original="Scheduler State">Trạng thái bộ lập lịch</value>
+  <value column="Description" original="View and change the state of a scheduler">Xem và thay đổi trạng thái của bộ lập lịch</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200174" trl="Y">
+  <value column="Name" original="PA_ReportLine Line Stroke Type">PA_ReportLine Loại nét kẻ dòng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200175" trl="Y">
+  <value column="Name" original="C_BPartner (all)">C_BPartner (tất cả)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200176" trl="Y">
+  <value column="Name" original="M_Product (all)">M_Product (tất cả)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200178" trl="Y">
+  <value column="Name" original="ImportOrExport">Nhập hoặc xuất</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200179" trl="Y">
+  <value column="Name" original="AD_Table Trl">AD_Table Bản dịch</value>
+  <value column="Description" original="Translated Tables">Các bảng đã được dịch</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200180" trl="Y">
+  <value column="Name" original="M_AttributeSetInstance">M_AttributeSetInstance</value>
+  <value column="Description" original="Attribute Set Instance">Bộ thuộc tính cụ thể</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200181" trl="Y">
+  <value column="Name" original="S_ResourceAssignment">S_ResourceAssignment</value>
+  <value column="Description" original="Resource Assignment">Phân công nguồn lực</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200182" trl="Y">
+  <value column="Name" original="AD_Image">AD_Image</value>
+  <value column="Description" original="Image">Hình ảnh</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200183" trl="Y">
+  <value column="Name" original="AD_Chart">AD_Chart</value>
+  <value column="Description" original="Chart">Biểu đồ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200184" trl="Y">
+  <value column="Name" original="AD_AuthorizationType">AD_AuthorizationType</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200185" trl="Y">
+  <value column="Name" original="AD_AuthorizationScope">AD_AuthorizationScope</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200186" trl="Y">
+  <value column="Name" original="HTML Attachment Type List">Danh sách loại tệp đính kèm HTML</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200187" trl="Y">
+  <value column="Name" original="MFA_Method">MFA_Method</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200188" trl="Y">
+  <value column="Name" original="MFAType">Loại MFA</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200189" trl="Y">
+  <value column="Name" original="MFATimeProvider">Nhà cung cấp thời gian MFA</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200190" trl="Y">
+  <value column="Name" original="AD_Element">AD_Element</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200191" trl="Y">
+  <value column="Name" original="MFA_Method - on tenant rule">MFA_Method - theo quy tắc doanh nghiệp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200194" trl="Y">
+  <value column="Name" original="M_WarehouseTo of Tenant">M_WarehouseTo của Doanh nghiệp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200198" trl="Y">
+  <value column="Name" original="FinReport ExcludeAdjustmentPeriods">FinReport Loại trừ kỳ điều chỉnh</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200202" trl="Y">
+  <value column="Name" original="Record ID">ID bản ghi</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200208" trl="Y">
+  <value column="Name" original="C_DocType S.Order + RMA">C_DocType Đơn bán hàng + RMA</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200213" trl="Y">
+  <value column="Name" original="SSO Provider List">Danh sách nhà cung cấp SSO</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200215" trl="Y">
+  <value column="Name" original="AD_Role RoleType - WebService">AD_Role Loại vai trò - WebService</value>
+  <value column="Description" original="Roles with RoleType NULL or WebService">Các vai trò có RoleType là NULL hoặc WebService</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200217" trl="Y">
+  <value column="Name" original="DateSelectionMode">Chế độ chọn ngày</value>
+  <value column="Description" original="Date Selection Mode">Chế độ chọn ngày</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200221" trl="Y">
+  <value column="Name" original="Months">Tháng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200222" trl="Y">
+  <value column="Name" original="Quarters">Quý</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200224" trl="Y">
+  <value column="Name" original="S_ResourceType">S_ResourceType</value>
+  <value column="Description" original="Resource Type">Loại nguồn lực</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200227" trl="Y">
+  <value column="Name" original="PrintFormatItemSync Source">Nguồn đồng bộ mục mẫu in</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200228" trl="Y">
+  <value column="Name" original="Date Range Option">Tùy chọn khoảng ngày</value>
+  <value column="Description" original="Options, how the date editor will be displayed.">Các tùy chọn hiển thị trình chọn ngày.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200230" trl="Y">
+  <value column="Name" original="AD_Reference Show Inactive">AD_Reference Hiện mục không hoạt động</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200231" trl="Y">
+  <value column="Name" original="UUID">UUID</value>
+  <value column="Description" original="Universally unique identifier">Mã định danh duy nhất toàn cục</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200232" trl="Y">
+  <value column="Name" original="AD_Table Name">Tên AD_Table</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200233" trl="Y">
+  <value column="Name" original="Table (UU)">Bảng (UU)</value>
+  <value column="Description" original="Table List based on UUID">Danh sách bảng dựa trên UUID</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200234" trl="Y">
+  <value column="Name" original="Table Direct (UU)">Bảng trực tiếp (UU)</value>
+  <value column="Description" original="Direct Table Access based on UUID">Truy cập bảng trực tiếp dựa trên UUID</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200235" trl="Y">
+  <value column="Name" original="Search (UU)">Tra cứu (UU)</value>
+  <value column="Description" original="Search Field based on UUID">Trường tra cứu dựa trên UUID</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200236" trl="Y">
+  <value column="Name" original="Test UU">Kiểm thử UU</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200237" trl="Y">
+  <value column="Name" original="AD_Table with ID or UU Column">AD_Table có cột ID hoặc UU</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200239" trl="Y">
+  <value column="Name" original="Authentication Type List">Danh sách loại xác thực</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200240" trl="Y">
+  <value column="Name" original="Record UUID">UUID bản ghi</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200241" trl="Y">
+  <value column="Name" original="GL_Category (all)">GL_Category (tất cả)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200242" trl="Y">
+  <value column="Name" original="AD_PInstance_Log PInstanceLogType">AD_PInstance_Log Loại nhật ký tiến trình</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200247" trl="Y">
+  <value column="Name" original="C_UOM Weight Type">C_UOM Loại trọng lượng</value>
+  <value column="Description" original="Unit of Measure selection for Weight UOM Type">Chọn đơn vị tính cho loại ĐVT trọng lượng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200248" trl="Y">
+  <value column="Name" original="C_UOM Length Type">C_UOM Loại chiều dài</value>
+  <value column="Description" original="Unit of Measure selection for Length UOM Type">Chọn đơn vị tính cho loại ĐVT chiều dài</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200261" trl="Y">
+  <value column="Name" original="AD_Column PartitioningMethod">AD_Column Phương pháp phân vùng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200262" trl="Y">
+  <value column="Name" original="AD_TablePartition">AD_TablePartition</value>
+  <value column="Description" original="Table Partition">Phân vùng bảng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200265" trl="Y">
+  <value column="Name" original="AD_WF_Responsible">AD_WF_Responsible</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200267" trl="Y">
+  <value column="Name" original="JSON">JSON</value>
+  <value column="Description" original="JSON format values">Các giá trị định dạng JSON</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200268" trl="Y">
+  <value column="Name" original="ImportTemplateType">Loại mẫu nhập dữ liệu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200271" trl="Y">
+  <value column="Name" original="Image URL">URL hình ảnh</value>
+  <value column="Description" original="Web URL of an image">URL web của hình ảnh</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200274" trl="Y">
+  <value column="Name" original="PluginExpectedState">Trạng thái mong đợi của plugin</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200275" trl="Y">
+  <value column="Name" original="AD_Attachment Title">Tiêu đề AD_Attachment</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200276" trl="Y">
+  <value column="Name" original="PasswordHashAlgorithm List">Danh sách thuật toán băm mật khẩu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200280" trl="Y">
+  <value column="Name" original="StatementType">Loại sao kê</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200284" trl="Y">
+  <value column="Name" original="AD_Extension ExtensionState List">AD_Extension Danh sách trạng thái mở rộng</value>
+  <value column="Description" original="List of valid states for an extension's lifecycle">Danh sách các trạng thái hợp lệ cho vòng đời của một tiện ích mở rộng</value>
+  <value column="Help" original="Defines the allowed deployment and operational states for records in the AD_Extension table">Định nghĩa các trạng thái triển khai và vận hành được phép cho các bản ghi trong bảng AD_Extension</value>
+ </row>
+ <row id="200286" trl="Y">
+  <value column="Name" original="2Pack Export Format">Định dạng xuất 2Pack</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200287" trl="Y">
+  <value column="Name" original="C_SalesStage - for C_Opportunity">C_SalesStage - cho C_Opportunity</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+</idempiereTrl>

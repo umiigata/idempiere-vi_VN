@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_FieldGroup">
+ <row id="101" trl="Y">
+  <value column="Name" original="Status">Trạng thái</value>
+ </row>
+ <row id="102" trl="Y">
+  <value column="Name" original="Quantities">Số lượng</value>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Name" original="Amounts">Số tiền</value>
+ </row>
+ <row id="104" trl="Y">
+  <value column="Name" original="Reference">Tham chiếu</value>
+ </row>
+ <row id="105" trl="Y">
+  <value column="Name" original="History">Lịch sử</value>
+ </row>
+ <row id="106" trl="Y">
+  <value column="Name" original="Product">Sản phẩm</value>
+ </row>
+ <row id="107" trl="Y">
+  <value column="Name" original="Business Partner">Đối tác</value>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="Warehouse">Kho</value>
+ </row>
+ <row id="109" trl="Y">
+  <value column="Name" original="Bank Accounts">Tài khoản ngân hàng</value>
+ </row>
+ <row id="110" trl="Y">
+  <value column="Name" original="Cash Book Accounts">Tài khoản sổ quỹ tiền mặt</value>
+ </row>
+ <row id="111" trl="Y">
+  <value column="Name" original="Tax Accounts">Tài khoản thuế</value>
+ </row>
+ <row id="112" trl="Y">
+  <value column="Name" original="Project Accounts">Tài khoản dự án</value>
+ </row>
+ <row id="113" trl="Y">
+  <value column="Name" original="General">Chung</value>
+ </row>
+ <row id="114" trl="Y">
+  <value column="Name" original="Action">Hành động</value>
+ </row>
+ <row id="115" trl="Y">
+  <value column="Name" original="Standard Cost">Giá thành định mức</value>
+ </row>
+ <row id="116" trl="Y">
+  <value column="Name" original="Actual Costs">Chi phí thực tế</value>
+ </row>
+ <row id="117" trl="Y">
+  <value column="Name" original="Statistics">Thống kê</value>
+ </row>
+ <row id="118" trl="Y">
+  <value column="Name" original="Defaults">Mặc định</value>
+ </row>
+ <row id="119" trl="Y">
+  <value column="Name" original="Request Management">Quản lý yêu cầu</value>
+ </row>
+ <row id="120" trl="Y">
+  <value column="Name" original="Web Store">Cửa hàng trực tuyến</value>
+ </row>
+ <row id="121" trl="Y">
+  <value column="Name" original="Internal">Nội bộ</value>
+ </row>
+ <row id="122" trl="Y">
+  <value column="Name" original="External">Bên ngoài</value>
+ </row>
+ <row id="123" trl="Y">
+  <value column="Name" original="Common">Phổ biến</value>
+ </row>
+ <row id="124" trl="Y">
+  <value column="Name" original="Shipment">Giao hàng</value>
+ </row>
+ <row id="125" trl="Y">
+  <value column="Name" original="Document">Chứng từ</value>
+ </row>
+ <row id="126" trl="Y">
+  <value column="Name" original="Line">Dòng</value>
+ </row>
+ <row id="127" trl="Y">
+  <value column="Name" original="Simulation">Mô phỏng</value>
+ </row>
+ <row id="128" trl="Y">
+  <value column="Name" original="Calculations">Tính toán</value>
+ </row>
+ <row id="129" trl="Y">
+  <value column="Name" original="Proxy">Proxy</value>
+ </row>
+ <row id="130" trl="Y">
+  <value column="Name" original="Delivery">Giao nhận</value>
+ </row>
+ <row id="131" trl="Y">
+  <value column="Name" original="Invoicing">Lập hóa đơn</value>
+ </row>
+ <row id="132" trl="Y">
+  <value column="Name" original="Only ..">Chỉ ..</value>
+ </row>
+ <row id="133" trl="Y">
+  <value column="Name" original="Selection">Lựa chọn</value>
+ </row>
+ <row id="134" trl="Y">
+  <value column="Name" original="Workflow">Quy trình</value>
+ </row>
+ <row id="135" trl="Y">
+  <value column="Name" original="Access">Quyền truy cập</value>
+ </row>
+ <row id="50000" trl="Y">
+  <value column="Name" original="Allow Info In Role">Cho phép cửa sổ tra cứu trong vai trò</value>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="Accounts">Tài khoản</value>
+ </row>
+ <row id="50002" trl="Y">
+  <value column="Name" original="Setup">Thiết lập</value>
+ </row>
+ <row id="50003" trl="Y">
+  <value column="Name" original="Dates">Ngày tháng</value>
+ </row>
+ <row id="50004" trl="Y">
+  <value column="Name" original="Revaluation Accounts">Tài khoản đánh giá lại</value>
+ </row>
+ <row id="50005" trl="Y">
+  <value column="Name" original="Contract">Hợp đồng</value>
+ </row>
+ <row id="50006" trl="Y">
+  <value column="Name" original="Options">Tùy chọn</value>
+ </row>
+ <row id="50007" trl="Y">
+  <value column="Name" original="General Ledger">Sổ cái</value>
+ </row>
+ <row id="50008" trl="Y">
+  <value column="Name" original="Machines">Máy móc</value>
+ </row>
+ <row id="50009" trl="Y">
+  <value column="Name" original="Database">Cơ sở dữ liệu</value>
+ </row>
+ <row id="50010" trl="Y">
+  <value column="Name" original="Manufacturing Accounts">Tài khoản sản xuất</value>
+ </row>
+ <row id="50012" trl="Y">
+  <value column="Name" original="Logo">Logo</value>
+ </row>
+ <row id="50016" trl="Y">
+  <value column="Name" original="Location">Địa điểm</value>
+ </row>
+ <row id="50017" trl="Y">
+  <value column="Name" original="Fixed Asset">Tài sản cố định</value>
+ </row>
+ <row id="50018" trl="Y">
+  <value column="Name" original="Maintenance">Bảo trì</value>
+ </row>
+ <row id="50019" trl="Y">
+  <value column="Name" original="Funding">Nguồn vốn</value>
+ </row>
+ <row id="50020" trl="Y">
+  <value column="Name" original="Depreciation">Khấu hao</value>
+ </row>
+ <row id="200000" trl="Y">
+  <value column="Name" original="Swing Position">Vị trí Swing</value>
+ </row>
+ <row id="200001" trl="Y">
+  <value column="Name" original="Web Position">Vị trí Web</value>
+ </row>
+ <row id="200003" trl="Y">
+  <value column="Name" original="User Locking">Khóa người dùng</value>
+ </row>
+ <row id="200004" trl="Y">
+  <value column="Name" original="Overwritten From Column">Ghi đè từ cột</value>
+ </row>
+ <row id="200005" trl="Y">
+  <value column="Name" original="Customer Information">Thông tin khách hàng</value>
+ </row>
+ <row id="200006" trl="Y">
+  <value column="Name" original="Vendor Information">Thông tin nhà cung cấp</value>
+ </row>
+ <row id="200007" trl="Y">
+  <value column="Name" original="Sales Information">Thông tin bán hàng</value>
+ </row>
+ <row id="200008" trl="Y">
+  <value column="Name" original="Document Preferences">Tùy chọn chứng từ</value>
+ </row>
+ <row id="200009" trl="Y">
+  <value column="Name" original="Charge Account">Tài khoản chi phí</value>
+ </row>
+ <row id="200010" trl="Y">
+  <value column="Name" original="Business Partner Accounts">Tài khoản đối tác</value>
+ </row>
+ <row id="200011" trl="Y">
+  <value column="Name" original="Product Accounts">Tài khoản sản phẩm</value>
+ </row>
+ <row id="200012" trl="Y">
+  <value column="Name" original="Warehouse Accounts">Tài khoản kho</value>
+ </row>
+ <row id="200013" trl="Y">
+  <value column="Name" original="Product Category Accounts">Tài khoản nhóm sản phẩm</value>
+ </row>
+ <row id="200014" trl="Y">
+  <value column="Name" original="Business Partner Group Accounts">Tài khoản nhóm đối tác</value>
+ </row>
+ <row id="200015" trl="Y">
+  <value column="Name" original="Technical">Kỹ thuật</value>
+ </row>
+ <row id="200016" trl="Y">
+  <value column="Name" original="Foreign Key">Khóa ngoại</value>
+ </row>
+ <row id="200018" trl="Y">
+  <value column="Name" original="Background Job">Tác vụ nền</value>
+ </row>
+ <row id="200022" trl="Y">
+  <value column="Name" original="Placeholders">Phần giữ chỗ</value>
+ </row>
+ <row id="200024" trl="Y">
+  <value column="Name" original="FROM BANK ACCOUNT">TỪ TÀI KHOẢN NGÂN HÀNG</value>
+ </row>
+ <row id="200025" trl="Y">
+  <value column="Name" original="TO BANK ACCOUNT">ĐẾN TÀI KHOẢN NGÂN HÀNG</value>
+ </row>
+ <row id="200027" trl="Y">
+  <value column="Name" original="EMail">Email</value>
+ </row>
+ <row id="200028" trl="Y">
+  <value column="Name" original="TOTP">TOTP</value>
+ </row>
+ <row id="200029" trl="Y">
+  <value column="Name" original="Source">Nguyên tệ</value>
+ </row>
+ <row id="200030" trl="Y">
+  <value column="Name" original="Printing">In ấn</value>
+ </row>
+ <row id="200031" trl="Y">
+  <value column="Name" original="( None )">( Không có )</value>
+ </row>
+ <row id="200032" trl="Y">
+  <value column="Name" original="Additional Dimensions">Chiều phân tích bổ sung</value>
+ </row>
+ <row id="200033" trl="Y">
+  <value column="Name" original="Security Checklist">Danh mục kiểm tra bảo mật</value>
+ </row>
+</idempiereTrl>

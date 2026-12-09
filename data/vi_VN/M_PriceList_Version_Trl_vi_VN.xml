@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="M_PriceList_Version">
+ <row id="102" trl="Y">
+  <value column="Name" original="Purchase 2001">Bảng giá mua 2001</value>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Name" original="Purchase 2003">Bảng giá mua 2003</value>
+ </row>
+ <row id="104" trl="Y">
+  <value column="Name" original="Standard 2003">Bảng giá chuẩn 2003</value>
+ </row>
+ <row id="105" trl="Y">
+  <value column="Name" original="Export 2003">Bảng giá xuất khẩu 2003</value>
+ </row>
+ <row id="200000" trl="Y">
+  <value column="Name" original="Import 2003">Bảng giá nhập khẩu 2003</value>
+ </row>
+</idempiereTrl>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="PA_ReportColumn">
+ <row id="100" trl="Y">
+  <value column="Name" original="Begin Year Balance">Số dư đầu năm</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="101" trl="Y">
+  <value column="Name" original="Period Activity">Phát sinh trong kỳ</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="102" trl="Y">
+  <value column="Name" original="End Year Balance">Số dư cuối năm</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Name" original="End Total Balance">Tổng số dư cuối kỳ</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="104" trl="Y">
+  <value column="Name" original="Begin Total Balance">Tổng số dư đầu kỳ</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="105" trl="Y">
+  <value column="Name" original="Period Quantity">Số lượng trong kỳ</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="106" trl="Y">
+  <value column="Name" original="Budget YTD">Ngân sách lũy kế năm</value>
+  <value column="Description" original="Budget Year to Date">Ngân sách lũy kế từ đầu năm đến hiện tại</value>
+ </row>
+ <row id="107" trl="Y">
+  <value column="Name" original="Actual YTD">Thực tế lũy kế năm</value>
+  <value column="Description" original="Actual Year To Date">Số liệu thực tế lũy kế từ đầu năm đến hiện tại</value>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="Commitment YTD">Cam kết chi lũy kế năm</value>
+  <value column="Description" original="Commitment Year to Date">Cam kết chi lũy kế từ đầu năm đến hiện tại</value>
+ </row>
+ <row id="109" trl="Y">
+  <value column="Name" original="Reservations YTD">Giữ chỗ ngân sách lũy kế năm</value>
+  <value column="Description" original="Reservations Year to Date">Giữ chỗ ngân sách lũy kế từ đầu năm đến hiện tại</value>
+ </row>
+ <row id="110" trl="Y">
+  <value column="Name" original="Budget Spent">Ngân sách đã chi</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="111" trl="Y">
+  <value column="Name" original="Budget Available">Ngân sách khả dụng</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="112" trl="Y">
+  <value column="Name" original="Beginning period ">Đầu kỳ </value>
+  <value column="Description" original="Beginning Period">Đầu kỳ</value>
+ </row>
+ <row id="113" trl="Y">
+  <value column="Name" original="End period">Cuối kỳ</value>
+  <value column="Description" original="End period">Cuối kỳ</value>
+ </row>
+ <row id="114" trl="Y">
+  <value column="Name" original="Net period">Phát sinh ròng trong kỳ</value>
+  <value column="Description" original="Net period">Phát sinh ròng trong kỳ</value>
+ </row>
+ <row id="115" trl="Y">
+  <value column="Name" original="Period debits">Phát sinh Nợ trong kỳ</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="116" trl="Y">
+  <value column="Name" original="Period credits only">Chỉ phát sinh Có trong kỳ</value>
+  <value column="Description" original="Period credits only">Chỉ phát sinh Có trong kỳ</value>
+ </row>
+</idempiereTrl>

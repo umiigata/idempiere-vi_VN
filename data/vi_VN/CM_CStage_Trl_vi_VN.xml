@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="CM_CStage">
+ <row id="100" trl="Y">
+  <value column="Meta_Description" original=""/>
+  <value column="Meta_Keywords" original=""/>
+  <value column="Name" original="Products">Sản phẩm</value>
+  <value column="ContainerXML" original=""/>
+  <value column="StructureXML" original=""/>
+  <value column="Title" original=""/>
+ </row>
+ <row id="101" trl="Y">
+  <value column="Meta_Description" original="This is the homesite of GardenWorld, it would be a good idea to place some real content in here">Đây là trang chủ của GardenWorld, bạn nên đưa nội dung thực tế vào đây</value>
+  <value column="Meta_Keywords" original="GardenWorld, Adempiere">GardenWorld, Adempiere</value>
+  <value column="Name" original="Home of Gardenworld">Trang chủ GardenWorld</value>
+  <value column="ContainerXML" original=""/>
+  <value column="StructureXML" original=""/>
+  <value column="Title" original="Home of Gardenworld">Trang chủ GardenWorld</value>
+ </row>
+ <row id="102" trl="Y">
+  <value column="Meta_Description" original="Our plum trees are the best in the world">Cây mận của chúng tôi là tốt nhất thế giới</value>
+  <value column="Meta_Keywords" original="plum tree gardenworld">cây mận gardenworld</value>
+  <value column="Name" original="Plum Tree">Cây mận</value>
+  <value column="ContainerXML" original=""/>
+  <value column="StructureXML" original=""/>
+  <value column="Title" original="Powerfull Plum Tree">Cây mận khỏe mạnh</value>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Meta_Description" original="This is  short summary of the advantages of our wonderfull oak tree">Đây là bản tóm tắt ngắn về những ưu điểm của cây sồi tuyệt vời của chúng tôi</value>
+  <value column="Meta_Keywords" original="oak tree gardenworld">cây sồi gardenworld</value>
+  <value column="Name" original="Oak Tree">Cây sồi</value>
+  <value column="ContainerXML" original=""/>
+  <value column="StructureXML" original=""/>
+  <value column="Title" original=""/>
+ </row>
+ <row id="104" trl="Y">
+  <value column="Meta_Description" original="Error 404">Lỗi 404</value>
+  <value column="Meta_Keywords" original="Gardenadmin, Error 404">Gardenadmin, Lỗi 404</value>
+  <value column="Name" original="Page not found">Không tìm thấy trang</value>
+  <value column="ContainerXML" original=""/>
+  <value column="StructureXML" original=""/>
+  <value column="Title" original=""/>
+ </row>
+</idempiereTrl>

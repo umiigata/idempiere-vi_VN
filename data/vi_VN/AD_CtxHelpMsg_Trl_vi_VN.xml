@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_CtxHelpMsg">
+ <row id="200000" trl="Y">
+  <value column="MsgText" original='&lt;p&gt;Welcome to iDempiere!&lt;/p&gt;&#10;&#10;&lt;p&gt;Start exploring your workspace, managing data, and customizing your experience.&lt;/p&gt;&#10;&#10;&lt;p&gt;Need help? Check out our &lt;a href="https://docs.idempiere.org/docs/getting-started" target="_blank"&gt;Getting Started Guide&lt;/a&gt;.&lt;/p&gt;&#10;'>&lt;p&gt;Chào mừng bạn đến với iDempiere!&lt;/p&gt;
+
+&lt;p&gt;Hãy bắt đầu khám phá không gian làm việc, quản lý dữ liệu và tùy chỉnh trải nghiệm của bạn.&lt;/p&gt;
+
+&lt;p&gt;Cần trợ giúp? Xem &lt;a href="https://docs.idempiere.org/docs/getting-started" target="_blank"&gt;Hướng dẫn bắt đầu&lt;/a&gt; của chúng tôi.&lt;/p&gt;
+</value>
+ </row>
+</idempiereTrl>

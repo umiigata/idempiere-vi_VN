@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="C_Charge">
+ <row id="100" trl="Y">
+  <value column="Name" original="Bank Charge">Phí ngân hàng</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="101" trl="Y">
+  <value column="Name" original="Commissions Paid">Hoa hồng đã trả</value>
+  <value column="Description" original=""/>
+ </row>
+ <row id="200000" trl="Y">
+  <value column="Name" original="Freight Charges">Khoản phí vận chuyển</value>
+  <value column="Description" original=""/>
+ </row>
+</idempiereTrl>

@@ -1,0 +1,1908 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_Window">
+ <row id="100" trl="Y">
+  <value column="Name" original="Table and Column">Bảng và cột</value>
+  <value column="Description" original="Maintain Tables and Columns">Quản lý bảng và cột</value>
+  <value column="Help" original="The Table and Column Window defines all tables with their columns">Cửa sổ Bảng và cột khai báo tất cả các bảng cùng các cột của chúng</value>
+ </row>
+ <row id="101" trl="Y">
+  <value column="Name" original="Reference">Tham chiếu</value>
+  <value column="Description" original="Maintain System References">Quản lý tham chiếu hệ thống</value>
+  <value column="Help" original="The Reference Window defines field/display types and validations. This window is for System Admin use only.">Cửa sổ Tham chiếu khai báo các kiểu trường/hiển thị và quy tắc kiểm tra hợp lệ. Cửa sổ này chỉ dành cho Quản trị hệ thống sử dụng.</value>
+ </row>
+ <row id="102" trl="Y">
+  <value column="Name" original="Window, Tab and Field">Cửa sổ, thẻ và trường</value>
+  <value column="Description" original="Maintain Windows, Tabs &amp; Fields">Quản lý cửa sổ, thẻ &amp; trường</value>
+  <value column="Help" original="The Window, Tab &amp; Field Window defines the presentation of tables and columns within each window.">Cửa sổ Cửa sổ, thẻ &amp; trường quy định cách trình bày các bảng và cột trong từng cửa sổ.</value>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Name" original="Validation Rules">Quy tắc xác thực</value>
+  <value column="Description" original="Maintain dynamic Validation Rules for columns and fields">Quản lý quy tắc kiểm tra hợp lệ động cho cột và trường</value>
+  <value column="Help" original="The Validation Rules Window defines all dynamic rules used when entering and maintaining columns and fields.  This window is for System Admin use only.">Cửa sổ Quy tắc kiểm tra hợp lệ khai báo tất cả các quy tắc động được sử dụng khi nhập và quản lý cột và trường. Cửa sổ này chỉ dành cho Quản trị hệ thống sử dụng.</value>
+ </row>
+ <row id="104" trl="Y">
+  <value column="Name" original="Message">Thông báo</value>
+  <value column="Description" original="Maintain Information and Error Messages">Quản lý thông báo thông tin và lỗi</value>
+  <value column="Help" original="The Message Window defines the Message Text and Message Tips for each system generated message.  It is for System Admin use only.">Cửa sổ Thông báo khai báo nội dung thông báo và gợi ý thông báo cho từng thông báo do hệ thống tạo ra. Cửa sổ này chỉ dành cho Quản trị hệ thống sử dụng.</value>
+ </row>
+ <row id="105" trl="Y">
+  <value column="Name" original="Menu">Menu</value>
+  <value column="Description" original="Maintain Menu">Bảo trì Menu</value>
+  <value column="Help" original="The Maintain Menu Window defines the Menu which will display.  It is for System Admin use only.  The menu items that each user will see depends upon the security defined.">Cửa sổ Quản lý Menu khai báo menu sẽ được hiển thị. Cửa sổ này chỉ dành cho Quản trị hệ thống sử dụng. Các mục menu mà mỗi người dùng nhìn thấy phụ thuộc vào phân quyền bảo mật đã thiết lập.</value>
+ </row>
+ <row id="106" trl="Y">
+  <value column="Name" original="Language">Ngôn ngữ</value>
+  <value column="Description" original="Maintain Languages">Quản lý ngôn ngữ</value>
+  <value column="Help" original="The Language Window allows you to define multiple parallel language for users. This allows users to access the same data but have the windows, tabs and fields appear in different languages.&#10;If a language is a System Language, you can change the User Interface to this language (after translation).  Otherwise the language is only used for printing documents.&#10;&#10;For the language code, we suggest using the Java convention of country and language (e.g. fr_CN - Canadian French).&#10;&#10;Verify the translation creates missing translation records. Start this process after creating a new language.">Cửa sổ Ngôn ngữ cho phép bạn khai báo nhiều ngôn ngữ song song cho người dùng. Điều này giúp người dùng truy cập cùng một dữ liệu nhưng các cửa sổ, thẻ và trường hiển thị bằng các ngôn ngữ khác nhau.
+Nếu một ngôn ngữ là Ngôn ngữ hệ thống, bạn có thể chuyển đổi giao diện người dùng sang ngôn ngữ này (sau khi dịch). Ngược lại, ngôn ngữ đó chỉ được dùng để in chứng từ.
+
+Đối với mã ngôn ngữ, chúng tôi khuyến nghị sử dụng quy ước Java gồm ngôn ngữ và quốc gia (ví dụ: fr_CN - tiếng Pháp Canada).
+
+Xác minh bản dịch sẽ tạo các bản ghi dịch còn thiếu. Hãy chạy tiến trình này sau khi tạo ngôn ngữ mới.</value>
+ </row>
+ <row id="107" trl="Y">
+  <value column="Name" original="Matched Invoices">Hóa đơn đã đối chiếu</value>
+  <value column="Description" original="View Matched Invoices">Xem hóa đơn đã đối chiếu</value>
+  <value column="Help" original="View detals of matched invoice lines to material receipt lines">Xem chi tiết các dòng hóa đơn đã đối chiếu với các dòng phiếu nhập kho</value>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="User">Người dùng</value>
+  <value column="Description" original="Maintain Users of the system">Quản lý người dùng hệ thống</value>
+  <value column="Help" original="The User Window allows you to maintain User of the system.  Users can log into the system and have access to functionality via one or more roles.  A user can also be a business partner contact.">Cửa sổ Người dùng cho phép bạn quản lý người dùng của hệ thống. Người dùng có thể đăng nhập vào hệ thống và truy cập các chức năng thông qua một hoặc nhiều vai trò. Người dùng cũng có thể là người liên hệ của đối tác.</value>
+ </row>
+ <row id="109" trl="Y">
+  <value column="Name" original="Tenant">Doanh nghiệp</value>
+  <value column="Description" original="Maintain Tenants">Quản lý doanh nghiệp</value>
+  <value column="Help" original="The Tenant is the highest level of an independent business entity.  Each Tenant will have one or more Organizations reporting to it.  Each Tenant defines the accounting parameters (Accounting Schema, Tree definition, Non Monetary UOM's). To create new Tenants, run the Initial Tenant Setup with the System Administrator Role.&#10;Do not create a new tenant in this window, but use &quot;Initial Tenant Setup&quot; to set up the required security and access rules. If you create a new tenant here, you will not be able to view it and also the required tenant infrastructure would not have been set up.">Doanh nghiệp là cấp cao nhất của một thực thể kinh doanh độc lập. Mỗi Doanh nghiệp có một hoặc nhiều Đơn vị trực thuộc. Mỗi Doanh nghiệp khai báo các tham số kế toán (Lược đồ kế toán, Khai báo cây, ĐVT phi tiền tệ). Để tạo Doanh nghiệp mới, hãy chạy tiến trình Thiết lập doanh nghiệp ban đầu với vai trò Quản trị hệ thống.
+Không tạo doanh nghiệp mới tại cửa sổ này, mà hãy sử dụng "Thiết lập doanh nghiệp ban đầu" để thiết lập đầy đủ các quy tắc bảo mật và quyền truy cập cần thiết. Nếu bạn tạo doanh nghiệp mới ở đây, bạn sẽ không thể xem được nó và hạ tầng doanh nghiệp bắt buộc cũng sẽ chưa được thiết lập.</value>
+ </row>
+ <row id="110" trl="Y">
+  <value column="Name" original="Organization">Đơn vị</value>
+  <value column="Description" original="Maintain Organizations">Quản lý đơn vị</value>
+  <value column="Help" original="The Organization Window allows you to define and maintain Organizational entities.  An Organization is often a legal entity or sub-unit for which documents and transactions are processed">Cửa sổ Đơn vị cho phép bạn khai báo và quản lý các đơn vị tổ chức. Đơn vị thường là một pháp nhân hoặc bộ phận trực thuộc nơi chứng từ và giao dịch được xử lý</value>
+ </row>
+ <row id="111" trl="Y">
+  <value column="Name" original="Role">Vai trò</value>
+  <value column="Description" original="Maintain User Responsibilities">Quản lý trách nhiệm người dùng</value>
+  <value column="Help" original="The Role Window allows you to define the different roles that users of this system will have.  Roles control access to windows, tasks, reports, etc. For a tenant an Administrator and User role are predefined. You may add additional roles to control access for specific functionality or data.&#10;You can add users to the role.&#10;Note that access information is cached and requires re-login or reset of cache.">Cửa sổ Vai trò cho phép bạn khai báo các vai trò khác nhau cho người dùng hệ thống. Vai trò kiểm soát quyền truy cập vào các cửa sổ, tác vụ, báo cáo, v.v. Đối với mỗi doanh nghiệp, vai trò Quản trị viên và Người dùng được định nghĩa sẵn. Bạn có thể thêm các vai trò khác để kiểm soát quyền truy cập vào chức năng hoặc dữ liệu cụ thể.
+Bạn có thể thêm người dùng vào vai trò.
+Lưu ý rằng thông tin phân quyền được lưu vào bộ nhớ đệm và cần đăng nhập lại hoặc xóa bộ nhớ đệm để áp dụng thay đổi.</value>
+ </row>
+ <row id="112" trl="Y">
+  <value column="Name" original="Document Sequence">Dãy số chứng từ</value>
+  <value column="Description" original="Maintain System and Document Sequences">Quản lý dãy số hệ thống và chứng từ</value>
+  <value column="Help" original="The Sequence Window defines how document numbers will be sequenced.&#10;Change the way document numbers are generated. You may add a prefix or a suffix or change the current number.">Cửa sổ Dãy số quy định cách đánh số thứ tự cho chứng từ.
+Thay đổi cách tạo số chứng từ. Bạn có thể thêm tiền tố, hậu tố hoặc thay đổi số hiện tại.</value>
+ </row>
+ <row id="113" trl="Y">
+  <value column="Name" original="Workflow">Quy trình</value>
+  <value column="Description" original="Maintain Workflow">Quản lý quy trình</value>
+  <value column="Help" original="The Workflow Window defines Workflows in the system, the access level for the Workflow and the Nodes or Steps within the Workflow.">Cửa sổ Quy trình khai báo các quy trình trong hệ thống, cấp độ truy cập cho quy trình và các nút hoặc bước trong quy trình.</value>
+ </row>
+ <row id="114" trl="Y">
+  <value column="Name" original="Task">Tác vụ</value>
+  <value column="Description" original="Maintain Tasks">Quản lý tác vụ</value>
+  <value column="Help" original="The Maintain Tasks window defines the different tasks used in workflows and the access level for those tasks.">Cửa sổ Quản lý tác vụ khai báo các tác vụ khác nhau được sử dụng trong quy trình và cấp độ truy cập cho các tác vụ đó.</value>
+ </row>
+ <row id="115" trl="Y">
+  <value column="Name" original="Currency">Tiền tệ</value>
+  <value column="Description" original="Maintain Currencies">Quản lý tiền tệ</value>
+  <value column="Help" original="The Currency Window defines any currency which will be used in documents or reporting. You would define used currencies on System level and add currencies on Tenant level only for statistical currencies (e.g. for instable currencies) ">Cửa sổ Tiền tệ khai báo mọi loại tiền tệ được sử dụng trong chứng từ hoặc báo cáo. Bạn nên khai báo các loại tiền tệ sử dụng ở cấp Hệ thống và chỉ thêm tiền tệ ở cấp Doanh nghiệp đối với các loại tiền tệ thống kê (ví dụ: tiền tệ không ổn định) </value>
+ </row>
+ <row id="116" trl="Y">
+  <value column="Name" original="Currency Rate">Tỷ giá tiền tệ</value>
+  <value column="Description" original="Maintain Currency Conversion Rates">Quản lý tỷ giá quy đổi tiền tệ</value>
+  <value column="Help" original="The Conversion Rates window is used to define the conversion rates that will be used when converting document amounts from one currency to another. Note that only the multiply rate is used; The divide rate is for visualization only.">Cửa sổ Tỷ giá dùng để khai báo tỷ giá quy đổi khi chuyển đổi số tiền trên chứng từ từ loại tiền tệ này sang loại tiền tệ khác. Lưu ý rằng chỉ tỷ giá nhân được sử dụng; tỷ giá chia chỉ mang tính hiển thị trực quan.</value>
+ </row>
+ <row id="117" trl="Y">
+  <value column="Name" original="Calendar Year and Period">Lịch, năm và kỳ</value>
+  <value column="Description" original="Maintain Calendars Years Periods">Quản lý lịch, năm và kỳ</value>
+  <value column="Help" original="The Calendar Year and Periods defines the calendars that will be used for period control and reporting. You can also define non-standard calendars (e.g. business year from July to June).">Cửa sổ Lịch, năm và kỳ khai báo các lịch được dùng để kiểm soát kỳ kế toán và lập báo cáo. Bạn cũng có thể khai báo các lịch không theo năm dương lịch (ví dụ: năm tài chính từ tháng 7 đến tháng 6).</value>
+ </row>
+ <row id="118" trl="Y">
+  <value column="Name" original="Account Element (Chart of Accounts)">Thành phần tài khoản (Hệ thống tài khoản)</value>
+  <value column="Description" original="Maintain Account Elements">Quản lý thành phần tài khoản</value>
+  <value column="Help" original="The Account Element Window is used to define and maintain the Accounting Element and User Defined Elements. &#10;One of the account segments is your natural account segment (Chart of Account). You may add a new account element for parallel reporting or for user defined accounting segments.">Cửa sổ Thành phần tài khoản dùng để khai báo và quản lý thành phần tài khoản và các thành phần do người dùng tự định nghĩa. 
+Một trong các phân đoạn tài khoản là phân đoạn tài khoản tự nhiên (Hệ thống tài khoản). Bạn có thể thêm thành phần tài khoản mới để báo cáo song song hoặc cho các phân đoạn kế toán tự định nghĩa.</value>
+ </row>
+ <row id="120" trl="Y">
+  <value column="Name" original="Unit of Measure">Đơn vị tính</value>
+  <value column="Description" original="Maintain Unit of Measure ">Quản lý đơn vị tính </value>
+  <value column="Help" original="The Unit of Measure Window is used to define non monetary units of measure.  It also defines if conversion between units of measure are allowed and how they are to be performed. The system provides some automatic conversions between units of measures (e.g. minute, hour, day, working day, etc.) if they are not explicitly defined here.&#10;Conversions need to be direct (i.e. if you have only a conversion between A-B and B-C, the system cannot convert A-C, you need to define it explicitly).">Cửa sổ Đơn vị tính dùng để khai báo các đơn vị tính phi tiền tệ, đồng thời quy định có cho phép quy đổi giữa các đơn vị tính hay không và cách thức thực hiện quy đổi. Hệ thống cung cấp sẵn một số quy đổi tự động giữa các đơn vị tính (ví dụ: phút, giờ, ngày, ngày làm việc, v.v.) nếu không được khai báo tường minh tại đây.
+Các quy đổi phải là trực tiếp (nghĩa là nếu bạn chỉ có quy đổi giữa A-B và B-C, hệ thống sẽ không tự quy đổi A-C mà bạn cần khai báo trực tiếp).</value>
+ </row>
+ <row id="121" trl="Y">
+  <value column="Name" original="Location">Địa điểm</value>
+  <value column="Description" original="Maintain Location Address">Quản lý địa chỉ địa điểm</value>
+  <value column="Help" original="The Location Window defines the address data within the system.  This window is for System Admin only.  Users would access location entries using the location button or tab on the appropriate window (i.e Order Entry or Business Partner)">Cửa sổ Địa điểm khai báo dữ liệu địa chỉ trong hệ thống. Cửa sổ này chỉ dành cho Quản trị hệ thống. Người dùng sẽ truy cập các bản ghi địa điểm thông qua nút hoặc thẻ địa điểm trên cửa sổ tương ứng (ví dụ: Nhập đơn hàng hoặc Đối tác)</value>
+ </row>
+ <row id="122" trl="Y">
+  <value column="Name" original="Country Region and City">Quốc gia, tỉnh/bang và thành phố</value>
+  <value column="Description" original="Maintain Countries Regions and Cities">Quản lý quốc gia, tỉnh/bang và thành phố</value>
+  <value column="Help" original="The Countries, Regions and Cities Window defines the different entities that can be used in any address field.  It defines the format of the address as well as associating Regions with Countries and Cities with Regions or Countries. &#10;&lt;p&gt;You would define Countries usually only on System level.">Cửa sổ Quốc gia, tỉnh/bang và thành phố khai báo các thực thể địa lý có thể sử dụng trong bất kỳ trường địa chỉ nào. Cửa sổ này quy định định dạng địa chỉ cũng như liên kết Tỉnh/Bang với Quốc gia và Thành phố với Tỉnh/Bang hoặc Quốc gia. 
+&lt;p&gt;Thông thường, bạn chỉ khai báo Quốc gia ở cấp Hệ thống.</value>
+ </row>
+ <row id="123" trl="Y">
+  <value column="Name" original="Business Partner">Đối tác</value>
+  <value column="Description" original="Maintain Business Partners">Quản lý đối tác</value>
+  <value column="Help" original="The Business Partner window allows you do define any party with whom you transact.  This includes customers, vendors and employees.  Prior to entering or importing products, you must define your vendors.  Prior to generating Orders you must define your customers.  This window holds all information about your business partner and the values entered will be used to generate all document transactions">Cửa sổ Đối tác cho phép bạn khai báo mọi bên có giao dịch với bạn, bao gồm khách hàng, nhà cung cấp và nhân viên. Trước khi nhập hoặc import sản phẩm, bạn phải khai báo nhà cung cấp. Trước khi tạo đơn hàng, bạn phải khai báo khách hàng. Cửa sổ này lưu giữ toàn bộ thông tin về đối tác và các giá trị đã nhập sẽ được dùng để tạo mọi giao dịch chứng từ</value>
+ </row>
+ <row id="125" trl="Y">
+  <value column="Name" original="Accounting Schema">Lược đồ kế toán</value>
+  <value column="Description" original="Maintain Accounting Schema - For changes to become effective you must re-login">Quản lý lược đồ kế toán - Bạn phải đăng nhập lại để các thay đổi có hiệu lực</value>
+  <value column="Help" original="The Accounting Schema Window defines an accounting method and the elements that will comprise an account structure. Create and activate elements for detailed accounting for Business Partners, Products, Locations, etc.&#10;Review and change the GL and Default accounts. The actual accounts used in transactions depend on the executing organization; Most of the information is derived from the context.">Cửa sổ Lược đồ kế toán khai báo phương pháp kế toán và các thành phần cấu thành hệ thống tài khoản. Tạo và kích hoạt các thành phần để hạch toán chi tiết theo Đối tác, Sản phẩm, Địa điểm, v.v.
+Kiểm tra và thay đổi các tài khoản sổ cái và tài khoản mặc định. Tài khoản thực tế được sử dụng trong giao dịch phụ thuộc vào đơn vị thực hiện; phần lớn thông tin được lấy từ ngữ cảnh.</value>
+ </row>
+ <row id="127" trl="Y">
+  <value column="Name" original="Test">Thử nghiệm</value>
+  <value column="Description" original="Test Screen">Màn hình kiểm thử</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="128" trl="Y">
+  <value column="Name" original="Attachment">Tệp đính kèm</value>
+  <value column="Description" original="Maintain Attachments">Quản lý tệp đính kèm</value>
+  <value column="Help" original="For System Maintenance Only.  The Maintain Attachments window is used for diagnostic purposes to display the attributes of an attachment.">Chỉ dành cho bảo trì hệ thống. Cửa sổ Quản lý tệp đính kèm được dùng cho mục đích chẩn đoán để hiển thị các thuộc tính của tệp đính kèm.</value>
+ </row>
+ <row id="129" trl="Y">
+  <value column="Name" original="Preference">Tùy chọn</value>
+  <value column="Description" original="Maintain System Tenant Org and User Preferences">Quản lý tùy chọn hệ thống, doanh nghiệp, đơn vị và người dùng</value>
+  <value column="Help" original="System Admin use only.">Chỉ dành cho Quản trị hệ thống sử dụng.</value>
+ </row>
+ <row id="130" trl="Y">
+  <value column="Name" original="Project">Dự án</value>
+  <value column="Description" original="Maintain Projects">Quản lý dự án</value>
+  <value column="Help" original="The Project Window is used to define the projects which will can be tracked by phases and tasks.">Cửa sổ Dự án dùng để khai báo các dự án có thể được theo dõi theo từng giai đoạn và công việc.</value>
+ </row>
+ <row id="131" trl="Y">
+  <value column="Name" original="GL Category">Nhóm sổ cái</value>
+  <value column="Description" original="Maintain General Ledger Categories">Quản lý nhóm sổ cái</value>
+  <value column="Help" original="The GL Category Window allows you to define categories to be used in journals.  These categories provide a method of optionally grouping and reporting on journals.">Cửa sổ Nhóm sổ cái cho phép bạn khai báo các nhóm dùng trong bút toán. Các nhóm này cung cấp phương thức tùy chọn để phân nhóm và lập báo cáo về bút toán.</value>
+ </row>
+ <row id="132" trl="Y">
+  <value column="Name" original="GL Journal Batch">Lô bút toán tổng hợp</value>
+  <value column="Description" original="Enter and change Manual Journal Entries">Nhập và sửa các bút toán tổng hợp thủ công</value>
+  <value column="Help" original="The GL Journal Window allows you to enter and modify manual journal entries">Cửa sổ Bút toán tổng hợp cho phép bạn nhập và chỉnh sửa các bút toán thủ công</value>
+ </row>
+ <row id="134" trl="Y">
+  <value column="Name" original="Activity (ABC)">Hoạt động (ABC)</value>
+  <value column="Description" original="Maintain Activities for Activity Based Costing">Quản lý các hoạt động cho kế toán chi phí dựa trên hoạt động (ABC)</value>
+  <value column="Help" original="The Activity Based Costing Window defines the different activities for which you want to capture costs.">Cửa sổ Kế toán chi phí dựa trên hoạt động khai báo các hoạt động khác nhau mà bạn muốn tập hợp chi phí.</value>
+ </row>
+ <row id="135" trl="Y">
+  <value column="Name" original="Document Type">Loại chứng từ</value>
+  <value column="Description" original="Maintain Document Types">Quản lý loại chứng từ</value>
+  <value column="Help" original="The Document Type Window defines any document to be used in the system.  Each document type provides the basis for processing of each document and controls the printed name and document sequence used.  ">Cửa sổ Loại chứng từ khai báo mọi loại chứng từ được sử dụng trong hệ thống. Mỗi loại chứng từ làm cơ sở để xử lý từng chứng từ và kiểm soát tên in cũng như dãy số chứng từ được sử dụng.  </value>
+ </row>
+ <row id="137" trl="Y">
+  <value column="Name" original="Tax Rate">Thuế suất</value>
+  <value column="Description" original="Maintain Taxes and their Rates">Quản lý thuế và thuế suất</value>
+  <value column="Help" original="The Tax Rate Window defines the different taxes used for each tax category.  For example Sales Tax must be defined for each State in which it applies.">Cửa sổ Thuế suất khai báo các loại thuế khác nhau áp dụng cho từng nhóm thuế. Ví dụ, thuế bán hàng cần được khai báo cho từng bang/tỉnh nơi áp dụng.</value>
+ </row>
+ <row id="138" trl="Y">
+  <value column="Name" original="Tax Category">Nhóm thuế</value>
+  <value column="Description" original="Maintain Tax Categories">Quản lý nhóm thuế</value>
+  <value column="Help" original="The Tax Category Window is used to enter and maintain Tax Categories.  Each product is associated with a tax category which facilitates reacting changing tax rates.">Cửa sổ Nhóm thuế dùng để nhập và quản lý các nhóm thuế. Mỗi sản phẩm được gắn với một nhóm thuế nhằm thuận tiện cho việc cập nhật khi thuế suất thay đổi.</value>
+ </row>
+ <row id="139" trl="Y">
+  <value column="Name" original="Warehouse and Locators">Kho và vị trí kho</value>
+  <value column="Description" original="Maintain Warehouses and Locators">Quản lý kho và vị trí kho</value>
+  <value column="Help" original="The Warehouse and Locators Window defines each Warehouse, any Locators for that Warehouse and the Accounting parameters to be used for inventory in that Warehouse.">Cửa sổ Kho và vị trí kho khai báo từng kho, các vị trí kho thuộc kho đó và các tham số kế toán áp dụng cho tồn kho tại kho đó.</value>
+ </row>
+ <row id="140" trl="Y">
+  <value column="Name" original="Product">Sản phẩm</value>
+  <value column="Description" original="Maintain Products">Quản lý sản phẩm</value>
+  <value column="Help" original="The Product Window defines all products used by an organization.  These products include those sold to customers, used in the manufacture of products sold to customers and products purchased by an organization.">Cửa sổ Sản phẩm khai báo tất cả sản phẩm được đơn vị sử dụng, bao gồm sản phẩm bán cho khách hàng, nguyên vật liệu dùng để sản xuất sản phẩm bán cho khách hàng và sản phẩm do đơn vị mua vào.</value>
+ </row>
+ <row id="141" trl="Y">
+  <value column="Name" original="Payment Term">Điều khoản thanh toán</value>
+  <value column="Description" original="Maintain Payment Terms">Quản lý điều khoản thanh toán</value>
+  <value column="Help" original="The Payment Terms Window defines the different payment terms that you offer your customers and that are offered to you by your vendors.  Each invoice must contain a Payment Term.  On the standard invoice, the Name and the Document Note of the Payment Term is printed.">Cửa sổ Điều khoản thanh toán khai báo các điều khoản thanh toán khác nhau mà bạn áp dụng cho khách hàng và do nhà cung cấp áp dụng cho bạn. Mỗi hóa đơn phải có một điều khoản thanh toán. Trên mẫu hóa đơn chuẩn, Tên và Ghi chú chứng từ của điều khoản thanh toán sẽ được in ra.</value>
+ </row>
+ <row id="142" trl="Y">
+  <value column="Name" original="Shipper">Đơn vị vận chuyển</value>
+  <value column="Description" original="Maintain Shippers">Quản lý đơn vị vận chuyển</value>
+  <value column="Help" original="The Shipper Window defines the different shipping provides used by an Organization.  When a delivery method of Shipper is used on an Order a predefined Shipper must be selected.">Cửa sổ Đơn vị vận chuyển khai báo các nhà cung cấp dịch vụ vận chuyển mà đơn vị sử dụng. Khi hình thức giao hàng là Đơn vị vận chuyển được chọn trên đơn hàng, bạn phải chọn một đơn vị vận chuyển đã khai báo sẵn.</value>
+ </row>
+ <row id="143" trl="Y">
+  <value column="Name" original="Sales Order">Đơn bán hàng</value>
+  <value column="Description" original="Enter and change sales orders">Nhập và sửa đơn bán hàng</value>
+  <value column="Help" original="The Order Window allows you to enter and modify Sales Orders.  ">Cửa sổ Đơn hàng cho phép bạn nhập và chỉnh sửa đơn bán hàng.  </value>
+ </row>
+ <row id="144" trl="Y">
+  <value column="Name" original="Product Category">Nhóm sản phẩm</value>
+  <value column="Description" original="Maintain Product Categories">Quản lý nhóm sản phẩm</value>
+  <value column="Help" original="The Product Category allows you to define different groups of products.  These groups can be used in generating Price Lists, defining margins and for easily assigning different accounting parameters for products.">Nhóm sản phẩm cho phép bạn khai báo các nhóm sản phẩm khác nhau. Các nhóm này có thể dùng để tạo bảng giá, thiết lập biên lợi nhuận và dễ dàng gán các tham số kế toán khác nhau cho sản phẩm.</value>
+ </row>
+ <row id="146" trl="Y">
+  <value column="Name" original="Price List">Bảng giá</value>
+  <value column="Description" original="Maintain Product Price Lists">Quản lý bảng giá sản phẩm</value>
+  <value column="Help" original="The Price List Window allows you to generate product price lists for your Business Partners.  Price lists determine currency and tax treatment.  Price list versions allow to maintain parallel lists for different date ranges.  The most current pricelist version is used based on the document date.&#10;&lt;BR&gt;&#10;All pricelists have three prices: List, Standard and Limit&#10;&lt;BR&gt;&#10;First step is to create a base price list.  You can manually add products and enter the prices or create them automatically.  The base price list is often the purchase price list with list price ('official' retail price), the standard price (your purchase price).  The limit price can be used to check your final purchase costs after discounts, rebates, etc.&#10;&lt;BR&gt; &#10;Pricelists can be calculated and copied.  To speed up the calculation, the parameters are stored an used when creating a new price list version.">Cửa sổ Bảng giá cho phép bạn tạo bảng giá sản phẩm cho đối tác. Bảng giá xác định loại tiền tệ và cách tính thuế. Phiên bản bảng giá cho phép duy trì các danh sách giá song song cho các khoảng thời gian khác nhau. Phiên bản bảng giá mới nhất sẽ được áp dụng dựa trên ngày chứng từ.
+&lt;BR&gt;
+Mọi bảng giá đều có ba mức giá: Giá niêm yết, Giá chuẩn và Giá sàn
+&lt;BR&gt;
+Bước đầu tiên là tạo một bảng giá gốc. Bạn có thể thêm sản phẩm và nhập giá thủ công hoặc tạo tự động. Bảng giá gốc thường là bảng giá mua với giá niêm yết (giá bán lẻ 'chính thức'), giá chuẩn (giá mua của bạn). Giá sàn có thể dùng để kiểm tra chi phí mua cuối cùng sau chiết khấu, giảm giá, v.v.
+&lt;BR&gt; 
+Bảng giá có thể được tính toán và sao chép. Để tăng tốc độ tính toán, các tham số sẽ được lưu lại và sử dụng khi tạo phiên bản bảng giá mới.</value>
+ </row>
+ <row id="147" trl="Y">
+  <value column="Name" original="Invoice Schedule">Lịch lập hóa đơn</value>
+  <value column="Description" original="Maintain Invoicing Schedule">Quản lý lịch xuất hóa đơn</value>
+  <value column="Help" original="The Invoice Schedule Window defines the frequency and cut off dates for generating summary invoices.  If a customer requires a single invoice for multiple shipments you would define the appropriate invoice schedule and associate it with the Customer.">Cửa sổ Lịch xuất hóa đơn quy định tần suất và ngày chốt để tạo hóa đơn tổng hợp. Nếu khách hàng yêu cầu gộp một hóa đơn cho nhiều phiếu xuất kho giao hàng, bạn cần khai báo lịch xuất hóa đơn phù hợp và gắn cho khách hàng đó.</value>
+ </row>
+ <row id="149" trl="Y">
+  <value column="Name" original="Marketing Campaign">Chiến dịch tiếp thị</value>
+  <value column="Description" original="Maintain Marketing Campaigns">Quản lý chiến dịch tiếp thị</value>
+  <value column="Help" original="The Marketing Campaign Window defines the start and end date for a campaign.  It also gives a running balance of the invoice amounts which referred to this campaign.">Cửa sổ Chiến dịch tiếp thị khai báo ngày bắt đầu và ngày kết thúc cho một chiến dịch, đồng thời cung cấp số dư lũy kế của tổng giá trị hóa đơn tham chiếu đến chiến dịch này.</value>
+ </row>
+ <row id="150" trl="Y">
+  <value column="Name" original="Marketing Channel">Kênh tiếp thị</value>
+  <value column="Description" original="Maintain Marketing  Channels">Quản lý kênh tiếp thị</value>
+  <value column="Help" original="The Marketing Channel Window defines the different channels used in Marketing Campaigns">Cửa sổ Kênh tiếp thị khai báo các kênh khác nhau được sử dụng trong các chiến dịch tiếp thị</value>
+ </row>
+ <row id="151" trl="Y">
+  <value column="Name" original="Element">Phần tử</value>
+  <value column="Description" original="Maintain System Elements">Quản lý phần tử hệ thống</value>
+  <value column="Help" original="The System Element Window is the Central Repository for Field Names Descriptions and Help/Comments">Cửa sổ Phần tử hệ thống là kho lưu trữ trung tâm cho tên trường, mô tả và trợ giúp/ghi chú</value>
+ </row>
+ <row id="152" trl="Y">
+  <value column="Name" original="Sales Region">Khu vực kinh doanh</value>
+  <value column="Description" original="Maintain Sales Regions">Quản lý khu vực kinh doanh</value>
+  <value column="Help" original="The Sales Region Window defines the different regions where you do business.  You can generate reports based on Sales Regions">Cửa sổ Khu vực kinh doanh khai báo các khu vực khác nhau nơi bạn hoạt động kinh doanh. Bạn có thể lập báo cáo theo khu vực kinh doanh</value>
+ </row>
+ <row id="153" trl="Y">
+  <value column="Name" original="Account Combination">Tổ hợp tài khoản</value>
+  <value column="Description" original="Maintain Valid Account Combinations ">Quản lý tổ hợp tài khoản hợp lệ </value>
+  <value column="Help" original="The Account Combination Window defines and displays valid account combinations. ">Cửa sổ Tổ hợp tài khoản khai báo và hiển thị các tổ hợp tài khoản hợp lệ. </value>
+ </row>
+ <row id="154" trl="Y">
+  <value column="Name" original="GL Budget">Ngân sách sổ cái</value>
+  <value column="Description" original="Maintain General Ledger Budgets">Quản lý ngân sách sổ cái</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="158" trl="Y">
+  <value column="Name" original="Bank/Cash">Ngân hàng/Tiền mặt</value>
+  <value column="Description" original="Maintain Bank/Cash">Quản lý ngân hàng/tiền mặt</value>
+  <value column="Help" original="The Bank/Cash Window is used to define the banks and accounts associated with an organization or business partner">Cửa sổ Ngân hàng/Tiền mặt dùng để khai báo các ngân hàng và tài khoản gắn với một đơn vị hoặc đối tác</value>
+ </row>
+ <row id="159" trl="Y">
+  <value column="Name" original="Dunning">Nhắc nợ</value>
+  <value column="Description" original="Maintain Dunning Levels">Quản lý các mức nhắc nợ</value>
+  <value column="Help" original="The Dunning Window defines the parameters that will be used when generating Dunning Letters.  Each customer can be associated with a Dunning Code.  ">Cửa sổ Nhắc nợ khai báo các tham số sẽ được sử dụng khi tạo thư nhắc nợ. Mỗi khách hàng có thể được gắn với một mã nhắc nợ.  </value>
+ </row>
+ <row id="161" trl="Y">
+  <value column="Name" original="Charge">Chi phí</value>
+  <value column="Description" original="Maintain Charges">Quản lý chi phí</value>
+  <value column="Help" original="The Charges Window defines the different charges that may be incurred.  These can include Bank Charges, Vendor Charges and Handling Charges.">Cửa sổ Chi phí khai báo các loại chi phí khác có thể phát sinh, bao gồm phí ngân hàng, chi phí từ nhà cung cấp và phí bốc xếp.</value>
+ </row>
+ <row id="162" trl="Y">
+  <value column="Name" original="Accounting Fact Details">Chi tiết bút toán kế toán</value>
+  <value column="Description" original="Query Accounting Facts">Truy vấn bút toán kế toán</value>
+  <value column="Help" original="Query the detail accounting transactions">Truy vấn chi tiết các giao dịch kế toán</value>
+ </row>
+ <row id="163" trl="Y">
+  <value column="Name" original="Tree">Cây phân cấp</value>
+  <value column="Description" original="Maintain Tree definition">Quản lý khai báo cây</value>
+  <value column="Help" original="The Tree Window defines the descriptors and images that will be used when a Tree is displayed.">Cửa sổ Cây khai báo các mô tả và hình ảnh được sử dụng khi hiển thị cấu trúc cây.</value>
+ </row>
+ <row id="165" trl="Y">
+  <value column="Name" original="Report and Process">Báo cáo và tiến trình</value>
+  <value column="Description" original="Maintain Reports &amp; Processes">Quản lý báo cáo &amp; tiến trình</value>
+  <value column="Help" original="The Report &amp; Process Window is used to define the parameters and access rules for every Report and Process within the system.  This window is for System Admin use only.">Cửa sổ Báo cáo &amp; tiến trình dùng để khai báo tham số và quy tắc truy cập cho mọi báo cáo và tiến trình trong hệ thống. Cửa sổ này chỉ dành cho Quản trị hệ thống sử dụng.</value>
+ </row>
+ <row id="167" trl="Y">
+  <value column="Name" original="Sales Invoice and Credit/Debit Note">Hóa đơn bán hàng và giấy báo có/nợ</value>
+  <value column="Description" original="Customer Sales Invoice and Credit/Debit Note">Hóa đơn bán hàng và giấy báo có/nợ cho khách hàng</value>
+  <value column="Help" original="The Customer Invoice Window allows you to display and enter invoices for a customer.  Invoices can also be generated from Sales Orders or Delivery documents.">Cửa sổ Hóa đơn bán hàng cho phép bạn hiển thị và nhập hóa đơn cho khách hàng. Hóa đơn cũng có thể được tạo từ đơn bán hàng hoặc chứng từ giao hàng.</value>
+ </row>
+ <row id="168" trl="Y">
+  <value column="Name" original="Physical Inventory">Kiểm kê</value>
+  <value column="Description" original="Enter Physical Inventory">Nhập phiếu kiểm kê tồn kho</value>
+  <value column="Help" original="The Physical Inventory Window allows you to generate inventory count lists.  These counts can then be processed which will update the actual inventory with the new counts. Normally you would create inventory count lines automaticelly. If you create them manually, make sure that the book value is correct.">Cửa sổ Kiểm kê cho phép bạn tạo danh sách kiểm đếm tồn kho. Các số liệu kiểm đếm này sau đó có thể được xử lý để cập nhật tồn kho thực tế theo số liệu mới. Thông thường bạn sẽ tạo các dòng kiểm đếm tồn kho tự động. Nếu bạn tạo thủ công, hãy đảm bảo rằng giá trị sổ sách là chính xác.</value>
+ </row>
+ <row id="169" trl="Y">
+  <value column="Name" original="Shipment (Customer)">Phiếu xuất kho giao hàng</value>
+  <value column="Description" original="Customer Inventory Shipments Customer Returns">Phiếu xuất kho giao hàng và hàng trả lại của khách hàng</value>
+  <value column="Help" original="The Shipment Window defines shipments made or to be made to a customer.  They are generated from an Customer Order.  The Shipment Document will generate the Customer Invoice.">Cửa sổ Phiếu xuất kho giao hàng định nghĩa các lô hàng đã giao hoặc sẽ giao cho khách hàng. Chúng được tạo từ đơn bán hàng. Chứng từ xuất kho sẽ tạo hóa đơn bán hàng.</value>
+ </row>
+ <row id="170" trl="Y">
+  <value column="Name" original="Inventory Move">Chuyển kho</value>
+  <value column="Description" original="Inventory Move">Chuyển kho</value>
+  <value column="Help" original="The Inventory Move Window allows you to move inventory from one location or warehouse to another.  After the appropriate lines are entered selecting the 'Process Movements' button will adjust the inventory.">Cửa sổ Chuyển kho cho phép bạn di chuyển hàng tồn kho từ một vị trí hoặc kho này sang vị trí hoặc kho khác. Sau khi nhập các dòng phù hợp, nhấn nút 'Xử lý chuyển kho' để điều chỉnh tồn kho.</value>
+ </row>
+ <row id="172" trl="Y">
+  <value column="Name" original="Import Business Partner">Nhập dữ liệu đối tác</value>
+  <value column="Description" original="Import Business Partner">Nhập dữ liệu đối tác</value>
+  <value column="Help" original="The Import Business Partner Window is an interim table which is used when importing external data into the system.  Selecting the 'Process' button will either add or modify the appropriate records.">Cửa sổ Nhập đối tác là bảng trung gian được sử dụng khi nhập dữ liệu bên ngoài vào hệ thống. Chọn nút 'Xử lý' sẽ thêm mới hoặc cập nhật các bản ghi tương ứng.</value>
+ </row>
+ <row id="174" trl="Y">
+  <value column="Name" original="Revenue Recognition">Ghi nhận doanh thu</value>
+  <value column="Description" original="Revenue Recognition Rules">Quy tắc ghi nhận doanh thu</value>
+  <value column="Help" original="The Revenue Recognition Window defines the intervals at which revenue will be recognized. Alternatively, the revenue recognition may be linked to service levels provided.">Cửa sổ Ghi nhận doanh thu định nghĩa các khoảng thời gian mà doanh thu sẽ được ghi nhận. Ngoài ra, việc ghi nhận doanh thu cũng có thể được liên kết với mức độ dịch vụ đã cung cấp.</value>
+ </row>
+ <row id="176" trl="Y">
+  <value column="Name" original="Vendor Details">Chi tiết nhà cung cấp</value>
+  <value column="Description" original="Maintain Vendor Details">Quản lý thông tin chi tiết nhà cung cấp</value>
+  <value column="Help" original="The Vendor Details Window allows you to display and maintain all products for a selected Vendor.">Cửa sổ Chi tiết nhà cung cấp cho phép bạn hiển thị và quản lý tất cả sản phẩm của một nhà cung cấp được chọn.</value>
+ </row>
+ <row id="178" trl="Y">
+  <value column="Name" original="Greeting">Lời chào</value>
+  <value column="Description" original="Maintain Greetings">Quản lý danh xưng</value>
+  <value column="Help" original="The Greeting Window defines a greeting that is then associated with a Business Partner or Business Partner Contact.">Cửa sổ Danh xưng định nghĩa danh xưng sẽ được gắn với Đối tác hoặc Người liên hệ của Đối tác.</value>
+ </row>
+ <row id="180" trl="Y">
+  <value column="Name" original="Report View">Khung nhìn báo cáo</value>
+  <value column="Description" original="Maintain Report Views">Quản lý khung nhìn báo cáo</value>
+  <value column="Help" original="The Report View Window defines the views used when generating reports.  This window is for System Admin use only.">Cửa sổ Khung nhìn báo cáo định nghĩa các khung nhìn được sử dụng khi tạo báo cáo. Cửa sổ này chỉ dành cho Quản trị hệ thống.</value>
+ </row>
+ <row id="181" trl="Y">
+  <value column="Name" original="Purchase Order">Đơn mua hàng</value>
+  <value column="Description" original="Manage Purchase Orders">Quản lý đơn mua hàng</value>
+  <value column="Help" original="The Purchase Order Window defines a purchase order for an organization.  When a Purchase Order has been entered you can generate a Shipment Document or Invoice from this Purchase Order">Cửa sổ Đơn mua hàng định nghĩa đơn mua hàng cho một đơn vị. Khi đơn mua hàng đã được nhập, bạn có thể tạo chứng từ nhập kho hoặc hóa đơn từ đơn mua hàng này</value>
+ </row>
+ <row id="183" trl="Y">
+  <value column="Name" original="Purchase Invoice and Credit/Debit Note">Hóa đơn mua hàng và Giấy báo có/nợ</value>
+  <value column="Description" original="Vendor Purchase Invoice and Credit/Debit Note">Hóa đơn mua hàng nhà cung cấp và Giấy báo có/nợ</value>
+  <value column="Help" original="The Vendor Invoice Window allows you to display and enter Invoices from a Vendor.  Vendor Invoices can also be generated from Purchase Orders or Delivery Receipts.">Cửa sổ Hóa đơn mua hàng cho phép bạn hiển thị và nhập hóa đơn từ nhà cung cấp. Hóa đơn mua hàng cũng có thể được tạo từ đơn mua hàng hoặc phiếu nhập kho.</value>
+ </row>
+ <row id="184" trl="Y">
+  <value column="Name" original="Material Receipt">Phiếu nhập kho</value>
+  <value column="Description" original="Vendor Shipments (Receipts)">Phiếu nhập kho từ nhà cung cấp</value>
+  <value column="Help" original="The Vendor Shipment Window defines the receipt of product or material from a Vendor.  The Shipment may be manually entered or may be generated from a Purchase Order or Vendor Invoice.">Cửa sổ Phiếu nhập kho từ nhà cung cấp định nghĩa việc nhận sản phẩm hoặc vật tư từ nhà cung cấp. Phiếu nhập kho có thể được nhập thủ công hoặc tạo từ đơn mua hàng hoặc hóa đơn mua hàng.</value>
+ </row>
+ <row id="187" trl="Y">
+  <value column="Name" original="Form">Biểu mẫu</value>
+  <value column="Description" original="Special Forms">Biểu mẫu đặc biệt</value>
+  <value column="Help" original="The Forms Window defines any window which is not automatically generated.  For System Admin use only.">Cửa sổ Biểu mẫu định nghĩa bất kỳ cửa sổ nào không được hệ thống tự động sinh. Chỉ dành cho Quản trị hệ thống.</value>
+ </row>
+ <row id="188" trl="Y">
+  <value column="Name" original="Error Message">Thông báo lỗi</value>
+  <value column="Description" original="Display Error Messages">Hiển thị thông báo lỗi</value>
+  <value column="Help" original="The Error Message Window displays all error messages generated.  This is for System Admin use only.  The records must be manually deleted.">Cửa sổ Thông báo lỗi hiển thị tất cả các thông báo lỗi đã phát sinh. Cửa sổ này chỉ dành cho Quản trị hệ thống. Các bản ghi phải được xóa thủ công.</value>
+ </row>
+ <row id="189" trl="Y">
+  <value column="Name" original="Import Loader Format">Định dạng nhập dữ liệu</value>
+  <value column="Description" original="Maintain Import Loader Formats">Quản lý định dạng nhập dữ liệu</value>
+  <value column="Help" original="The Import Loader Format Window is used for defining the file layout for product information which will be imported.">Cửa sổ Định dạng nhập dữ liệu được dùng để định nghĩa bố cục tệp cho thông tin sản phẩm sẽ được nhập vào hệ thống.</value>
+ </row>
+ <row id="192" trl="Y">
+  <value column="Name" original="Business Partner Group">Nhóm đối tác</value>
+  <value column="Description" original="Maintain Business Partner Groups">Quản lý nhóm đối tác</value>
+  <value column="Help" original="The Business Partner Group window allows you to define the accounting parameters at a group level.  If you define the accounting parameters for a group any Business Partner entered using this group will have these accounting parameters automatically populated.  You can then make any modifications necessary at the Business Partner level.">Cửa sổ Nhóm đối tác cho phép bạn định nghĩa các tham số kế toán ở cấp nhóm. Nếu bạn định nghĩa tham số kế toán cho một nhóm, bất kỳ đối tác nào được tạo thuộc nhóm này sẽ tự động được điền sẵn các tham số kế toán đó. Sau đó bạn có thể thực hiện các chỉnh sửa cần thiết ở cấp đối tác.</value>
+ </row>
+ <row id="193" trl="Y">
+  <value column="Name" original="Notice">Thông báo</value>
+  <value column="Description" original="View System Notices">Xem thông báo hệ thống</value>
+  <value column="Help" original="The system creates messages while performing processes. In this window you can view them.">Hệ thống tạo ra các thông báo trong quá trình thực hiện các tiến trình. Trong cửa sổ này bạn có thể xem chúng.</value>
+ </row>
+ <row id="194" trl="Y">
+  <value column="Name" original="Bank/Cash Statement">Sổ phụ ngân hàng / Sổ quỹ</value>
+  <value column="Description" original="Process Bank Statements">Xử lý sổ phụ ngân hàng</value>
+  <value column="Help" original="The Process Bank Statements window allows you to reconcile your Bank Statements.  You can either enter the line items from the statement in the Statement Line tab or select the 'Create From' button to automatically generate the statement from all unreconciled payments to this bank account.  Once you have completed reconciling, select the 'Process Statement' button to mark the payments as reconciled and update the appropriate GL accounts.">Cửa sổ Xử lý sổ phụ ngân hàng cho phép bạn đối chiếu sổ phụ ngân hàng. Bạn có thể nhập từng dòng giao dịch từ sổ phụ trong thẻ Dòng sổ phụ hoặc chọn nút 'Tạo từ' để tự động tạo sổ phụ từ tất cả các khoản thanh toán chưa đối chiếu của tài khoản ngân hàng này. Sau khi hoàn tất đối chiếu, chọn nút 'Xử lý sổ phụ' để đánh dấu các khoản thanh toán là đã đối chiếu và cập nhật các tài khoản sổ cái tương ứng.</value>
+ </row>
+ <row id="195" trl="Y">
+  <value column="Name" original="Payment and Receipt">Thanh toán và Phiếu thu</value>
+  <value column="Description" original="Process Payments and Receipts">Xử lý thanh toán và phiếu thu</value>
+  <value column="Help" original="The Process Payments Window allows you to enter payments and reaipts for invoices.  If the payment is for a single invoice then it can be processed here.  If it is for multiple invoices or is a partial payment then it should be processed in the Payment Allocation Window.">Cửa sổ Xử lý thanh toán cho phép bạn nhập các khoản thanh toán và phiếu thu cho hóa đơn. Nếu khoản thanh toán dành cho một hóa đơn duy nhất thì có thể xử lý ngay tại đây. Nếu dành cho nhiều hóa đơn hoặc là thanh toán một phần thì nên được xử lý tại cửa sổ Phân bổ thanh toán.</value>
+ </row>
+ <row id="200" trl="Y">
+  <value column="Name" original="Field Group">Nhóm trường</value>
+  <value column="Description" original="Define Field Group">Định nghĩa nhóm trường</value>
+  <value column="Help" original="The Field Group Window allows you to define subsections in a tab.  For System Admin use only.">Cửa sổ Nhóm trường cho phép bạn định nghĩa các phân mục trong một thẻ. Chỉ dành cho Quản trị hệ thống.</value>
+ </row>
+ <row id="201" trl="Y">
+  <value column="Name" original="Request">Yêu cầu</value>
+  <value column="Description" original="Work on your requests">Xử lý các yêu cầu của bạn</value>
+  <value column="Help" original="The Request Window is used to define and track any request assigned to you.">Cửa sổ Yêu cầu được sử dụng để định nghĩa và theo dõi mọi yêu cầu được giao cho bạn.</value>
+ </row>
+ <row id="203" trl="Y">
+  <value column="Name" original="Request Processor">Trình xử lý yêu cầu</value>
+  <value column="Description" original="Define Request Processors">Định nghĩa bộ xử lý yêu cầu</value>
+  <value column="Help" original="The Request Processor Window allows you to define different processes that you want to occur and the frequency and timing of these processes  A Request Processor can be just for a specific Request Type or for all.">Cửa sổ Bộ xử lý yêu cầu cho phép bạn định nghĩa các tiến trình khác nhau mà bạn muốn thực hiện cùng tần suất và thời điểm chạy của các tiến trình đó. Bộ xử lý yêu cầu có thể áp dụng cho một Loại yêu cầu cụ thể hoặc cho tất cả.</value>
+ </row>
+ <row id="204" trl="Y">
+  <value column="Name" original="Mail Template">Mẫu thư</value>
+  <value column="Description" original="Maintain Mail Template">Quản lý mẫu thư</value>
+  <value column="Help" original="Mail templates can contain variables of the user, business partner or a general object.  The priority of parsing is User/Contact, Business Partner and then the underlying business object (like Request, Dunning, Workflow object).&lt;br&gt;&#10;So, @Name@ would resolve into the User name (if user is defined defined), then Business Partner name (if business partner is defined) and then the Name of the business object if it has a Name.&lt;br&gt;&#10;For Multi-Lingual systems, the template is translated based on the Business Partner's language selection.">Mẫu email có thể chứa các biến của người dùng, đối tác hoặc một đối tượng chung. Thứ tự ưu tiên phân giải là Người dùng/Người liên hệ, Đối tác và sau đó là đối tượng nghiệp vụ bên dưới (như Yêu cầu, Nhắc nợ, đối tượng Quy trình).&lt;br&gt;
+Do đó, @Name@ sẽ được phân giải thành tên Người dùng (nếu người dùng được xác định), sau đó là tên Đối tác (nếu đối tác được xác định), và cuối cùng là Tên của đối tượng nghiệp vụ nếu đối tượng đó có Tên.&lt;br&gt;
+Đối với hệ thống đa ngôn ngữ, mẫu sẽ được dịch dựa trên ngôn ngữ được chọn của Đối tác.</value>
+ </row>
+ <row id="205" trl="Y">
+  <value column="Name" original="View Allocation">Xem phân bổ</value>
+  <value column="Description" original="View and Reverse Allocations ">Xem và đảo phân bổ </value>
+  <value column="Help" original="The Reverse Allocation Window allows you to view and reverse a payment allocation">Cửa sổ Đảo phân bổ cho phép bạn xem và đảo một phân bổ thanh toán</value>
+ </row>
+ <row id="206" trl="Y">
+  <value column="Name" original="Payment Selection">Lựa chọn thanh toán</value>
+  <value column="Description" original="Select Invoices for Payment">Chọn hóa đơn để thanh toán</value>
+  <value column="Help" original="The Payment Selection Window allows you to select and process the invoices you want to pay.&#10;(a) You can create a Payment Selection and select the invoices manually or generate the suggestions based on criteria.  You can change the amount to be paid or delete invoices, you do not want to pay.&#10;&#10;(b) If you are happy with the Payment Selection, you create the payments.&#10;&#10;(c) You print or export your payments in the Window Payment Print/Export">Cửa sổ Chọn thanh toán cho phép bạn chọn và xử lý các hóa đơn muốn thanh toán.
+(a) Bạn có thể tạo một Đợt chọn thanh toán và chọn hóa đơn thủ công hoặc tạo gợi ý theo tiêu chí. Bạn có thể thay đổi số tiền cần trả hoặc xóa các hóa đơn không muốn thanh toán.
+
+(b) Nếu hài lòng với Đợt chọn thanh toán, bạn tiến hành tạo các khoản thanh toán.
+
+(c) Bạn in hoặc xuất các khoản thanh toán trong cửa sổ In/Xuất thanh toán</value>
+ </row>
+ <row id="207" trl="Y">
+  <value column="Name" original="Commission">Hoa hồng</value>
+  <value column="Description" original="Maintain Commissions and Royalties">Quản lý hoa hồng và tiền bản quyền</value>
+  <value column="Help" original="Define how and when you want the commissions to be calculated and to whom to pay it.&#10;The Commissions Window allows you define how commissions and royalties will be paid. You can pay multiple commissions for the same order or invoice (e.g. to the person entering the transaction, to the person responsible for sale of the product (category) and or business partner (group).">Định nghĩa cách thức, thời điểm tính hoa hồng và người được nhận hoa hồng.
+Cửa sổ Hoa hồng cho phép bạn định nghĩa cách chi trả hoa hồng và tiền bản quyền. Bạn có thể trả nhiều khoản hoa hồng cho cùng một đơn hàng hoặc hóa đơn (ví dụ: cho người nhập giao dịch, cho người phụ trách bán sản phẩm (nhóm sản phẩm) và/hoặc đối tác (nhóm đối tác)).</value>
+ </row>
+ <row id="208" trl="Y">
+  <value column="Name" original="Project Reporting">Báo cáo dự án</value>
+  <value column="Description" original="Maintain Project Reporting Cycles">Quản lý chu kỳ báo cáo dự án</value>
+  <value column="Help" original="The Project Cycle Window defines the steps associated with a specific Project.&#10;You may want to define several Project cycles to differentiate the different types of projects. Project cycles may use all or a subset of the used Project Status (e.g. Your opportunity project cycle may include the steps from prospect to contract - the service cycle may include steps from installation to customer acceptance.">Cửa sổ Chu kỳ dự án định nghĩa các bước gắn với một dự án cụ thể.
+Bạn có thể định nghĩa nhiều chu kỳ dự án để phân biệt các loại dự án khác nhau. Chu kỳ dự án có thể sử dụng toàn bộ hoặc một phần các Trạng thái dự án đang dùng (ví dụ: chu kỳ dự án cơ hội có thể gồm các bước từ khách hàng tiềm năng đến hợp đồng - chu kỳ dịch vụ có thể gồm các bước từ lắp đặt đến nghiệm thu của khách hàng).</value>
+ </row>
+ <row id="210" trl="Y">
+  <value column="Name" original="Commission Run">Lần chạy hoa hồng</value>
+  <value column="Description" original="Check and modify Commissions">Kiểm tra và chỉnh sửa hoa hồng</value>
+  <value column="Help" original="The Commission Run Window displays the results of processing commissions.  When the Generate Commission process is selected from the Commissions Window, the results are displayed here. If the result is satisfactory, generate an AP invoice to pay the commission.">Cửa sổ Chạy hoa hồng hiển thị kết quả xử lý hoa hồng. Khi tiến trình Tạo hoa hồng được chọn từ cửa sổ Hoa hồng, kết quả sẽ hiển thị tại đây. Nếu kết quả đạt yêu cầu, hãy tạo hóa đơn mua hàng (AP) để thanh toán hoa hồng.</value>
+ </row>
+ <row id="212" trl="Y">
+  <value column="Name" original="Performance Goal">Mục tiêu hiệu suất</value>
+  <value column="Description" original="Define Performance Goals">Định nghĩa mục tiêu hiệu suất</value>
+  <value column="Help" original="The Performance Goal Window allows you to define performance goals or all, a role or a user">Cửa sổ Mục tiêu hiệu suất cho phép bạn định nghĩa mục tiêu hiệu suất cho tất cả, một vai trò hoặc một người dùng</value>
+ </row>
+ <row id="213" trl="Y">
+  <value column="Name" original="Performance Measure Calculation">Tính toán chỉ số hiệu suất</value>
+  <value column="Description" original="Define how you calculate your performance measures">Định nghĩa cách tính các chỉ số hiệu suất</value>
+  <value column="Help" original="The Performance Measure Calculation defines how performance measures will be calculated.&#10;The sql needs to return a single value.  Please check examples.&lt;br&gt;&#10;The date restriction is defined in the Goal.&#10;Any restrictions for Organizations, Business Partners, Products, etc. are as Performance Goal Restrictions.">Phép tính chỉ số hiệu suất định nghĩa cách các chỉ số hiệu suất sẽ được tính toán.
+Câu lệnh SQL cần trả về một giá trị duy nhất. Vui lòng xem các ví dụ.&lt;br&gt;
+Giới hạn ngày được định nghĩa trong Mục tiêu.
+Mọi giới hạn đối với Đơn vị, Đối tác, Sản phẩm, v.v. được thiết lập dưới dạng Giới hạn mục tiêu hiệu suất.</value>
+ </row>
+ <row id="215" trl="Y">
+  <value column="Name" original="Performance Measure">Đo lường hiệu suất</value>
+  <value column="Description" original="Define your Performance Measures">Định nghĩa các chỉ số hiệu suất của bạn</value>
+  <value column="Help" original="The Performance Measure Window allows you to define the rules and restrictions for performance measurement.  You can, for example, restrict performance measurement to sales for a certain product category for a defined time frame.">Cửa sổ Chỉ số hiệu suất cho phép bạn định nghĩa các quy tắc và giới hạn cho việc đo lường hiệu suất. Ví dụ, bạn có thể giới hạn việc đo lường hiệu suất theo doanh số của một nhóm sản phẩm nhất định trong một khoảng thời gian xác định.</value>
+ </row>
+ <row id="216" trl="Y">
+  <value column="Name" original="Financial Report">Báo cáo tài chính</value>
+  <value column="Description" original="Maintain Financial Reports">Quản lý báo cáo tài chính</value>
+  <value column="Help" original="Financial Reports are the combination of a Report Column Set and Line Set.">Báo cáo tài chính là sự kết hợp giữa Bộ cột báo cáo và Bộ dòng báo cáo.</value>
+ </row>
+ <row id="217" trl="Y">
+  <value column="Name" original="Report Column Set">Bộ cột báo cáo</value>
+  <value column="Description" original="Maintain Financial Report Column Sets">Quản lý bộ cột báo cáo tài chính</value>
+  <value column="Help" original="The Report Column Set defines what data is printed in the columns of a report.">Bộ cột báo cáo định nghĩa dữ liệu nào sẽ được in trong các cột của báo cáo.</value>
+ </row>
+ <row id="218" trl="Y">
+  <value column="Name" original="Report Line Set">Bộ dòng báo cáo</value>
+  <value column="Description" original="Maintain Financial Report Line Sets">Quản lý bộ dòng báo cáo tài chính</value>
+  <value column="Help" original="The Line Set determines, which lines are printed in a Financial Report">Bộ dòng xác định những dòng nào được in trong một Báo cáo tài chính</value>
+ </row>
+ <row id="221" trl="Y">
+  <value column="Name" original="Find (indirect use)">Tìm kiếm (dùng gián tiếp)</value>
+  <value column="Description" original="Find Dialog (indirect use)">Hộp thoại tìm kiếm (dùng gián tiếp)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="223" trl="Y">
+  <value column="Name" original="Material Transactions (indirect use)">Giao dịch vật tư (dùng gián tiếp)</value>
+  <value column="Description" original="Material Transactions (indirect use)">Giao dịch vật tư (dùng gián tiếp)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="224" trl="Y">
+  <value column="Name" original="Print Form">Biểu mẫu in</value>
+  <value column="Description" original="Maintain Print Forms (Invoices, Checks, ..) used">Quản lý các mẫu biểu in (Hóa đơn, Séc, ..) được sử dụng</value>
+  <value column="Help" original="Define the documents you use for this Tenant/Organization.  Note that the check format is defined in the Bank (Account) Window.&lt;p&gt;&#10;The highest priority has the Print Format you define on a Document Type (example specific Export Invoice format). The next level is the set of Print Formats you defined for the organization of the document printed. The default is the set of Print Formats defines for all organizations of the Tenant (Organization=*).">Định nghĩa các chứng từ bạn sử dụng cho Doanh nghiệp/Đơn vị này. Lưu ý rằng định dạng séc được định nghĩa trong cửa sổ Tài khoản ngân hàng.&lt;p&gt;
+Mức ưu tiên cao nhất là Mẫu in bạn định nghĩa trên Loại chứng từ (ví dụ mẫu Hóa đơn xuất khẩu riêng). Mức tiếp theo là tập hợp các Mẫu in bạn định nghĩa cho đơn vị của chứng từ được in. Mặc định là tập hợp các Mẫu in được định nghĩa cho tất cả đơn vị của Doanh nghiệp (Organization=*).</value>
+ </row>
+ <row id="227" trl="Y">
+  <value column="Name" original="System Image">Hình ảnh hệ thống</value>
+  <value column="Description" original="Maintain Images and Icons">Quản lý hình ảnh và biểu tượng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="228" trl="Y">
+  <value column="Name" original="Matched Purchase Orders">Đơn mua hàng đã đối chiếu</value>
+  <value column="Description" original="View Matched Purchase Orders">Xem đơn mua hàng đã đối chiếu</value>
+  <value column="Help" original="View detals of matched purchase order lines to invoice lines and material receipt lines">Xem chi tiết các dòng đơn mua hàng đã đối chiếu với dòng hóa đơn và dòng phiếu nhập kho</value>
+ </row>
+ <row id="229" trl="Y">
+  <value column="Name" original="Window Customization">Tùy chỉnh cửa sổ</value>
+  <value column="Description" original="Define Window Customization for Role/User">Định nghĩa tùy chỉnh cửa sổ cho Vai trò/Người dùng</value>
+  <value column="Help" original="The customization values defined here overwrite/replace the default system definition if defined.">Các giá trị tùy chỉnh được định nghĩa tại đây sẽ ghi đè/thay thế định nghĩa hệ thống mặc định nếu được thiết lập.</value>
+ </row>
+ <row id="232" trl="Y">
+  <value column="Name" original="Request (all)">Yêu cầu (tất cả)</value>
+  <value column="Description" original="View and work on all requests">Xem và xử lý tất cả yêu cầu</value>
+  <value column="Help" original="This Request window is used to view all available requests">Cửa sổ Yêu cầu này được dùng để xem tất cả các yêu cầu hiện có</value>
+ </row>
+ <row id="233" trl="Y">
+  <value column="Name" original="Discount Schema">Lược đồ chiết khấu</value>
+  <value column="Description" original="Maintain Trade Discount Schema">Quản lý lược đồ chiết khấu thương mại</value>
+  <value column="Help" original="Trade discount schema calculates the trade discount percentage">Lược đồ chiết khấu thương mại tính toán tỷ lệ phần trăm chiết khấu thương mại</value>
+ </row>
+ <row id="234" trl="Y">
+  <value column="Name" original="Expense Type">Loại chi phí</value>
+  <value column="Description" original="Maintain Expense Report Types">Quản lý loại báo cáo chi phí</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="235" trl="Y">
+  <value column="Name" original="Expense Report">Báo cáo chi phí</value>
+  <value column="Description" original="Time and Expense Report">Báo cáo thời gian và chi phí</value>
+  <value column="Help" original="The time and expense report allows you to capture time spent on a project, billable time and to claim expenses.">Báo cáo thời gian và chi phí cho phép bạn ghi nhận thời gian dành cho một dự án, thời gian tính phí và đề nghị thanh toán chi phí.</value>
+ </row>
+ <row id="236" trl="Y">
+  <value column="Name" original="Resource">Nguồn lực</value>
+  <value column="Description" original="Maintain Resources">Quản lý nguồn lực</value>
+  <value column="Help" original="Maintain your Resources. The product for the resource is automatically created and synchronized. Update Name, Unit of Measure, etc. in the Resource and don't change it in the product.">Quản lý nguồn lực của bạn. Sản phẩm tương ứng với nguồn lực được tạo và đồng bộ tự động. Hãy cập nhật Tên, Đơn vị tính (ĐVT), v.v. trong Nguồn lực và không thay đổi chúng trong Sản phẩm.</value>
+ </row>
+ <row id="237" trl="Y">
+  <value column="Name" original="Resource Type">Loại nguồn lực</value>
+  <value column="Description" original="Maintain Resource Types">Quản lý loại nguồn lực</value>
+  <value column="Help" original="Maintain Resource types and their principal availability. it is used to calculate the available time in a resource. It allows input of starting time and end time for the slot according to the working days.">Quản lý các loại nguồn lực và mức độ sẵn sàng chính của chúng. Thông tin này được dùng để tính thời gian khả dụng của một nguồn lực, cho phép nhập giờ bắt đầu và giờ kết thúc cho khung giờ theo các ngày làm việc.</value>
+ </row>
+ <row id="238" trl="Y">
+  <value column="Name" original="Print Color">Màu in</value>
+  <value column="Description" original="Maintain Print Color">Quản lý màu in</value>
+  <value column="Help" original="Colors used for printing">Màu sắc được sử dụng khi in</value>
+ </row>
+ <row id="239" trl="Y">
+  <value column="Name" original="Print Font">Phông chữ in</value>
+  <value column="Description" original="Maintain Print Font">Quản lý phông chữ in</value>
+  <value column="Help" original="Font used for printing">Phông chữ dùng để in</value>
+ </row>
+ <row id="240" trl="Y">
+  <value column="Name" original="Print Format">Mẫu in</value>
+  <value column="Description" original="Maintain Print Format">Quản lý mẫu in</value>
+  <value column="Help" original="The print format determines how data is rendered for print.">Mẫu in xác định cách dữ liệu được kết xuất để in.</value>
+ </row>
+ <row id="241" trl="Y">
+  <value column="Name" original="Print Paper">Khổ giấy in</value>
+  <value column="Description" original="Maintain Print Paper">Quản lý khổ giấy in</value>
+  <value column="Help" original="Printer Paper Size, Orientation and Margins">Kích thước giấy in, hướng giấy và lề</value>
+ </row>
+ <row id="242" trl="Y">
+  <value column="Name" original="Expenses (to be invoiced)">Chi phí (chờ lập hóa đơn)</value>
+  <value column="Description" original="View expenses and charges not invoiced to customers">Xem các khoản chi phí và phụ phí chưa lập hóa đơn cho khách hàng</value>
+  <value column="Help" original="Before invoicing to customers, check the expense lines to be invoiced">Trước khi lập hóa đơn cho khách hàng, hãy kiểm tra các dòng chi phí cần lập hóa đơn</value>
+ </row>
+ <row id="243" trl="Y">
+  <value column="Name" original="Print Table Format">Định dạng bảng in</value>
+  <value column="Description" original="Define Report Table Format">Định nghĩa định dạng bảng báo cáo</value>
+  <value column="Help" original="The Print Table Format lets you define how table header, etc. is printed. Please note that the Report Table FOrmat is cached to improve performance.">Định dạng bảng in cho phép bạn định nghĩa cách in tiêu đề bảng, v.v. Lưu ý rằng Định dạng bảng báo cáo được lưu trong bộ nhớ đệm để cải thiện hiệu năng.</value>
+ </row>
+ <row id="244" trl="Y">
+  <value column="Name" original="Request Type">Loại yêu cầu</value>
+  <value column="Description" original="Maintain Request Types">Quản lý loại yêu cầu</value>
+  <value column="Help" original="Request Types are used for processing and categorizing requests. Options are Account Inquiry, Warranty Issue, etc.">Loại yêu cầu được dùng để xử lý và phân loại các yêu cầu, như Tra cứu tài khoản, Vấn đề bảo hành, v.v.</value>
+ </row>
+ <row id="245" trl="Y">
+  <value column="Name" original="Interest Area">Lĩnh vực quan tâm</value>
+  <value column="Description" original="Interest Area or Topic">Lĩnh vực quan tâm hoặc chủ đề</value>
+  <value column="Help" original="Interest Areas reflect interest in a topic by a contact. Interest areas can be used for marketing campaigns.">Lĩnh vực quan tâm phản ánh sự quan tâm của người liên hệ đối với một chủ đề và có thể dùng cho các chiến dịch tiếp thị.</value>
+ </row>
+ <row id="246" trl="Y">
+  <value column="Name" original="System">Hệ thống</value>
+  <value column="Description" original="System Definition">Định nghĩa hệ thống</value>
+  <value column="Help" original="Common System Definition - Only one Record - Do not add additional records.">Định nghĩa hệ thống chung - Chỉ có một bản ghi - Không thêm bản ghi mới.</value>
+ </row>
+ <row id="247" trl="Y">
+  <value column="Name" original="Import Product">Nhập dữ liệu sản phẩm</value>
+  <value column="Description" original="Import Products">Nhập dữ liệu sản phẩm</value>
+  <value column="Help" original="The Import Products Window is an interim table which is used when importing external data into the system.  Selecting the 'Process' button will either add or modify the appropriate records.">Cửa sổ Nhập sản phẩm là bảng trung gian được sử dụng khi nhập dữ liệu bên ngoài vào hệ thống. Chọn nút 'Xử lý' sẽ thêm mới hoặc cập nhật các bản ghi tương ứng.</value>
+ </row>
+ <row id="248" trl="Y">
+  <value column="Name" original="Import Account">Nhập dữ liệu tài khoản</value>
+  <value column="Description" original="Import Natural Account Values">Nhập giá trị tài khoản tự nhiên</value>
+  <value column="Help" original="The Import Natural Account Window is an interim table which is used when importing external data into the system.  Selecting the 'Process' button will either add or modify the appropriate records.">Cửa sổ Nhập tài khoản tự nhiên là bảng trung gian được sử dụng khi nhập dữ liệu bên ngoài vào hệ thống. Chọn nút 'Xử lý' sẽ thêm mới hoặc cập nhật các bản ghi tương ứng.</value>
+ </row>
+ <row id="249" trl="Y">
+  <value column="Name" original="Import Report Line Set">Nhập bộ dòng báo cáo</value>
+  <value column="Description" original="Import Report Line Sets">Nhập bộ dòng báo cáo</value>
+  <value column="Help" original="The Import Report Line Set Window is an interim table which is used when importing external data into the system.  Selecting the 'Process' button will either add or modify the appropriate records.">Cửa sổ Nhập bộ dòng báo cáo là bảng trung gian được sử dụng khi nhập dữ liệu bên ngoài vào hệ thống. Chọn nút 'Xử lý' sẽ thêm mới hoặc cập nhật các bản ghi tương ứng.</value>
+ </row>
+ <row id="250" trl="Y">
+  <value column="Name" original="System Translation Check">Kiểm tra bản dịch hệ thống</value>
+  <value column="Description" original="Check System Language Translations">Kiểm tra bản dịch ngôn ngữ hệ thống</value>
+  <value column="Help" original="Verify your language translations for selected entities. You should use Translation Export / Import for effective translation. This window allows you to check the translation of the main translation entities.">Xác minh bản dịch ngôn ngữ cho các đối tượng đã chọn. Bạn nên sử dụng Xuất / Nhập bản dịch để dịch hiệu quả. Cửa sổ này cho phép bạn kiểm tra bản dịch của các đối tượng dịch chính.</value>
+ </row>
+ <row id="251" trl="Y">
+  <value column="Name" original="Asset">Tài sản</value>
+  <value column="Description" original="Asset used internally or by customers">Tài sản dùng nội bộ hoặc cho khách hàng sử dụng</value>
+  <value column="Help" original="An asset is either created by purchasing or by delivering a product.  An asset can be used internally or be a customer asset.">Tài sản được tạo ra khi mua hàng hoặc khi giao một sản phẩm. Tài sản có thể được sử dụng nội bộ hoặc là tài sản của khách hàng.</value>
+ </row>
+ <row id="252" trl="Y">
+  <value column="Name" original="Asset Group">Nhóm tài sản</value>
+  <value column="Description" original="Group of Assets">Nhóm các tài sản</value>
+  <value column="Help" original="The group of assets determines default accounts.  If a asset group is selected in the product category, assets are created when delivering the asset.">Nhóm tài sản xác định các tài khoản mặc định. Nếu một nhóm tài sản được chọn trong nhóm sản phẩm, tài sản sẽ được tạo khi giao tài sản đó.</value>
+ </row>
+ <row id="254" trl="Y">
+  <value column="Name" original="Expenses (not reimbursed)">Chi phí (chưa hoàn ứng)</value>
+  <value column="Description" original="View expenses and charges not reimbursed">Xem các khoản chi phí và phụ phí chưa hoàn ứng</value>
+  <value column="Help" original="Before reimbursing expenses, check the open expense items">Trước khi hoàn ứng chi phí, hãy kiểm tra các khoản chi phí đang mở</value>
+ </row>
+ <row id="255" trl="Y">
+  <value column="Name" original="Accounting Fact Balances">Số dư bút toán kế toán</value>
+  <value column="Description" original="Query Accounting Daily Balances">Truy vấn số dư kế toán hằng ngày</value>
+  <value column="Help" original="Query daily account balances">Truy vấn số dư tài khoản hằng ngày</value>
+ </row>
+ <row id="256" trl="Y">
+  <value column="Name" original="Attribute Set">Bộ thuộc tính</value>
+  <value column="Description" original="Maintain Product Attribute Set">Quản lý bộ thuộc tính sản phẩm</value>
+  <value column="Help" original="Define Product Attribute Sets to add additional attributes and values to the product. You need to define a Attribute Set if you want to enable Serial and Lot Number tracking.">Thiết lập bộ thuộc tính sản phẩm để bổ sung các thuộc tính và giá trị cho sản phẩm. Bạn cần tạo một bộ thuộc tính nếu muốn bật theo dõi theo số sê-ri và số lô.</value>
+ </row>
+ <row id="257" trl="Y">
+  <value column="Name" original="Lot">Lô</value>
+  <value column="Description" original="Product Lot Definition">Định nghĩa lô sản phẩm</value>
+  <value column="Help" original="Maintain the individual Lot of a Product">Quản lý từng Lô riêng lẻ của Sản phẩm</value>
+ </row>
+ <row id="258" trl="Y">
+  <value column="Name" original="Lot Control">Kiểm soát lô</value>
+  <value column="Description" original="Product Lot Control">Kiểm soát lô sản phẩm</value>
+  <value column="Help" original="Definition to create Lot numbers for Products">Quy tắc tạo số lô cho sản phẩm</value>
+ </row>
+ <row id="259" trl="Y">
+  <value column="Name" original="Serial No Control">Kiểm soát số sê-ri</value>
+  <value column="Description" original="Product Serial Number Control">Kiểm soát số sê-ri sản phẩm</value>
+  <value column="Help" original="Definition to create Serial numbers for Products">Quy tắc tạo số sê-ri cho sản phẩm</value>
+ </row>
+ <row id="260" trl="Y">
+  <value column="Name" original="Attribute">Thuộc tính</value>
+  <value column="Description" original="Product Attribute">Thuộc tính sản phẩm</value>
+  <value column="Help" original="Product Attribute like Color, Size, etc.">Thuộc tính sản phẩm như Màu sắc, Kích cỡ, v.v.</value>
+ </row>
+ <row id="263" trl="Y">
+  <value column="Name" original="Print Label">Nhãn in</value>
+  <value column="Description" original="Print Label Format">Định dạng in nhãn</value>
+  <value column="Help" original="Maintain Format to print Labels">Quản lý định dạng để in nhãn</value>
+ </row>
+ <row id="264" trl="Y">
+  <value column="Name" original="Session Audit">Kiểm toán phiên</value>
+  <value column="Description" original="Audit of User Sessions">Kiểm toán phiên người dùng</value>
+  <value column="Help" original="History of Online or Web Sessions">Lịch sử các phiên trực tuyến hoặc phiên web</value>
+ </row>
+ <row id="265" trl="Y">
+  <value column="Name" original="Project Type">Loại dự án</value>
+  <value column="Description" original="Maintain Project Type and Phase">Quản lý loại dự án và giai đoạn</value>
+  <value column="Help" original="Maintain Project Types and their Phases with standard performance information">Quản lý loại dự án và các giai đoạn với thông tin hiệu suất tiêu chuẩn</value>
+ </row>
+ <row id="266" trl="Y">
+  <value column="Name" original="Recurring">Định kỳ</value>
+  <value column="Description" original="Recurring Document">Chứng từ định kỳ</value>
+  <value column="Help" original="Create new documents based on existing one">Tạo chứng từ mới dựa trên chứng từ hiện có</value>
+ </row>
+ <row id="267" trl="Y">
+  <value column="Name" original="Import Inventory">Nhập dữ liệu tồn kho</value>
+  <value column="Description" original="Import Inventory Transactions">Nhập dữ liệu giao dịch tồn kho</value>
+  <value column="Help" original="Validate and Import Inventory Transactions">Xác thực và nhập giao dịch tồn kho</value>
+ </row>
+ <row id="268" trl="Y">
+  <value column="Name" original="Role Data Access">Quyền truy cập dữ liệu theo vai trò</value>
+  <value column="Description" original="Maintain Data Access Rules">Quản lý quy tắc truy cập dữ liệu</value>
+  <value column="Help" original="Maintain Data Access Roles of Roles/Responsibilties.&#10;Note that access information is cached and requires re-login or reset of cache.">Quản lý quy tắc truy cập dữ liệu của các Vai trò/Trách nhiệm.
+Lưu ý rằng thông tin quyền truy cập được lưu trong bộ nhớ đệm và yêu cầu đăng nhập lại hoặc xóa bộ nhớ đệm.</value>
+ </row>
+ <row id="270" trl="Y">
+  <value column="Name" original="Change Audit">Kiểm toán thay đổi</value>
+  <value column="Description" original="Audit of data changes">Kiểm toán thay đổi dữ liệu</value>
+  <value column="Help" original="Log of data changes">Nhật ký thay đổi dữ liệu</value>
+ </row>
+ <row id="271" trl="Y">
+  <value column="Name" original="Cost Type">Loại giá vốn</value>
+  <value column="Description" original="Maintain Cost Types">Quản lý loại chi phí</value>
+  <value column="Help" original="You can define multiple cost types. A cost type selected in an Accounting Schema is used for accounting.">Bạn có thể định nghĩa nhiều loại giá vốn. Loại giá vốn được chọn trong Lược đồ kế toán sẽ được dùng để hạch toán.</value>
+ </row>
+ <row id="272" trl="Y">
+  <value column="Name" original="Time Type">Loại thời gian</value>
+  <value column="Description" original="Maintain Time Recording Type">Quản lý loại ghi nhận thời gian</value>
+  <value column="Help" original="Maintain different types of time for reporting">Quản lý các loại thời gian khác nhau phục vụ báo cáo</value>
+ </row>
+ <row id="275" trl="Y">
+  <value column="Name" original="Invoice Payment Schedule">Lịch thanh toán hóa đơn</value>
+  <value column="Description" original="Maintain Invoice Payment Schedule">Quản lý lịch thanh toán hóa đơn</value>
+  <value column="Help" original="Maintain Payment Schedule of unpaid invoices">Quản lý lịch thanh toán của các hóa đơn chưa thanh toán</value>
+ </row>
+ <row id="276" trl="Y">
+  <value column="Name" original="Alert">Cảnh báo</value>
+  <value column="Description" original="iDempiere Alert">Cảnh báo iDempiere</value>
+  <value column="Help" original="iDempiere Alerts allow you define system conditions you want to be alerted of">Cảnh báo iDempiere cho phép bạn định nghĩa các điều kiện hệ thống mà bạn muốn được cảnh báo</value>
+ </row>
+ <row id="277" trl="Y">
+  <value column="Name" original="Import Bank Statement">Nhập sổ phụ ngân hàng</value>
+  <value column="Description" original="Import Bank Statements">Nhập sổ phụ ngân hàng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="278" trl="Y">
+  <value column="Name" original="Import GL Journal">Nhập bút toán tổng hợp</value>
+  <value column="Description" original="Import General Ledger Journals">Nhập bút toán tổng hợp sổ cái</value>
+  <value column="Help" original='You way want to check the balance of the import with "Validate Only" before importing. &#10;Unbalanced Journals are imported; the handling is based on your settings for the posting process. The optional balance check checks the entire import, not individual batches and journals.'>Bạn có thể kiểm tra cân đối của dữ liệu nhập bằng tùy chọn "Chỉ xác thực" trước khi nhập.
+Các bút toán không cân đối vẫn được nhập; việc xử lý sẽ dựa trên thiết lập của bạn cho tiến trình ghi sổ. Tùy chọn kiểm tra cân đối sẽ kiểm tra toàn bộ lần nhập, không kiểm tra riêng lẻ từng lô bút toán và bút toán.</value>
+ </row>
+ <row id="279" trl="Y">
+  <value column="Name" original="Import Invoice">Nhập hóa đơn</value>
+  <value column="Description" original="Import Invoices">Nhập hóa đơn</value>
+  <value column="Help" original="Import invoiced loaded">Nhập các hóa đơn đã tải</value>
+ </row>
+ <row id="280" trl="Y">
+  <value column="Name" original="Import Payment">Nhập thanh toán</value>
+  <value column="Description" original="Import Payments">Nhập thanh toán</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="281" trl="Y">
+  <value column="Name" original="Import Order">Nhập đơn hàng</value>
+  <value column="Description" original="Import Orders">Nhập các đơn hàng</value>
+  <value column="Help" original="Please set Y/N selections in the import loader format explicitly (e.g. as constants) and no not leave them NULL. A NULL value stands for &quot;don't know&quot;.&#10;In general, selection boxes are not selected if the value is not &quot;Y&quot; (i.e. could be null or any other value). All tests are made on &quot;Y&quot; or &quot;not Y&quot; - i.e. NULL values are not &quot;not Y&quot;, but NULL (don't know) - see SQL Language introductions.">Vui lòng thiết lập rõ các lựa chọn Y/N trong định dạng nhập dữ liệu (ví dụ dưới dạng hằng số) và không để giá trị NULL. Giá trị NULL có nghĩa là "không xác định".
+Nói chung, các hộp chọn sẽ không được chọn nếu giá trị không phải là "Y" (tức là có thể là NULL hoặc bất kỳ giá trị nào khác). Mọi phép kiểm tra đều dựa trên "Y" hoặc "không phải Y" - nghĩa là giá trị NULL không phải là "không phải Y", mà là NULL (không xác định) - xem tài liệu giới thiệu ngôn ngữ SQL.</value>
+ </row>
+ <row id="282" trl="Y">
+  <value column="Name" original="Freight Category">Nhóm phí vận chuyển</value>
+  <value column="Description" original="Maintain Freight Categories">Quản lý nhóm phí vận chuyển</value>
+  <value column="Help" original="Freight Categories are used to calculate the Freight for the Shipper selected">Nhóm phí vận chuyển được dùng để tính phí vận chuyển cho đơn vị vận chuyển đã chọn</value>
+ </row>
+ <row id="283" trl="Y">
+  <value column="Name" original="Accounting Dimensions">Chiều phân tích kế toán</value>
+  <value column="Description" original="Maintain Non-Account Dimension Trees">Quản lý cây chiều phân tích ngoài tài khoản</value>
+  <value column="Help" original="Maintain Trees of non account segment trees.  Account segment trees (as well as user defined dimensions) are mainatained in the Account Element window. Please note that you will not be able to create new entities in this window if you have not default set for all manfatory values!">Quản lý các cây phân đoạn không phải tài khoản. Cây phân đoạn tài khoản (cũng như các chiều do người dùng định nghĩa) được quản lý trong cửa sổ Thành phần tài khoản. Lưu ý rằng bạn sẽ không thể tạo đối tượng mới trong cửa sổ này nếu chưa thiết lập giá trị mặc định cho tất cả các trường bắt buộc!</value>
+ </row>
+ <row id="284" trl="Y">
+  <value column="Name" original="Replication">Nhân bản dữ liệu</value>
+  <value column="Description" original="Maintain Data Replication Targets">Quản lý đích nhân bản dữ liệu</value>
+  <value column="Help" original="Data Replication Target Details. Set up your system completely on the central system, before setting up the replication. Define the Replication target here and export the database and import it on the remote system.&lt;p&gt;&#10;Before(!) entering transactions, Start the Replication Run to set up the remote system.">Chi tiết đích nhân bản dữ liệu. Hãy thiết lập hoàn chỉnh hệ thống trên hệ thống trung tâm trước khi thiết lập nhân bản. Định nghĩa đích nhân bản tại đây, sau đó xuất cơ sở dữ liệu và nhập vào hệ thống từ xa.&lt;p&gt;
+Trước khi (!) nhập giao dịch, hãy chạy Tiến trình nhân bản để thiết lập hệ thống từ xa.</value>
+ </row>
+ <row id="285" trl="Y">
+  <value column="Name" original="Replication Strategy">Chiến lược nhân bản</value>
+  <value column="Description" original="Maintain Data Replication Strategy">Quản lý chiến lược nhân bản dữ liệu</value>
+  <value column="Help" original="The Data Replication Strategy determines which tables and how they are replicated. Note that the migration does not synchronize Application Dictionary items.">Chiến lược sao chép dữ liệu xác định các bảng nào được sao chép và cách thức sao chép. Lưu ý rằng quá trình di chuyển không đồng bộ hóa các mục Từ điển ứng dụng.</value>
+ </row>
+ <row id="286" trl="Y">
+  <value column="Name" original="Project (Lines/Issues)">Dự án (Dòng/Vấn đề)</value>
+  <value column="Description" original="Maintain Sales Order and Work Order Details">Quản lý chi tiết đơn bán hàng và lệnh công việc</value>
+  <value column="Help" original="The Project Window is used to maintain details of Projects Lines and Issues across Phases/Tasks">Cửa sổ Dự án được dùng để quản lý chi tiết Dòng dự án và Vấn đề theo từng Giai đoạn/Công việc</value>
+ </row>
+ <row id="291" trl="Y">
+  <value column="Name" original="Business Partner Info">Thông tin đối tác</value>
+  <value column="Description" original="Document Information of Business Partners">Thông tin chứng từ của đối tác</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="292" trl="Y">
+  <value column="Name" original="Label Printer">Máy in nhãn</value>
+  <value column="Description" original="Maintain Label Printer Definition">Quản lý định nghĩa máy in nhãn</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="293" trl="Y">
+  <value column="Name" original="Sales Rep Info">Thông tin nhân viên kinh doanh</value>
+  <value column="Description" original="Company Agent (Sales Rep) Information">Thông tin đại diện công ty (Nhân viên kinh doanh)</value>
+  <value column="Help" original="This window allows you to view Company agent related information">Cửa sổ này cho phép bạn xem thông tin liên quan đến đại diện công ty</value>
+ </row>
+ <row id="294" trl="Y">
+  <value column="Name" original="UnPosted Documents">Chứng từ chưa ghi sổ</value>
+  <value column="Description" original="Unposted Documents">Chứng từ chưa ghi sổ</value>
+  <value column="Help" original="View unposted documents">Xem các chứng từ chưa ghi sổ</value>
+ </row>
+ <row id="295" trl="Y">
+  <value column="Name" original="Currency Type">Loại tiền tệ</value>
+  <value column="Description" original="Maintain Currency Conversion Rate Types">Quản lý loại tỷ giá quy đổi tiền tệ</value>
+  <value column="Help" original="The Currency Conversion Rate Type lets you define different type of rates, e.g. Spot, Corporate and/or Sell/Buy rates.">Loại tỷ giá quy đổi tiền tệ cho phép bạn định nghĩa các loại tỷ giá khác nhau, VD: Tỷ giá giao ngay, Tỷ giá doanh nghiệp và/hoặc Tỷ giá mua/bán.</value>
+ </row>
+ <row id="296" trl="Y">
+  <value column="Name" original="Import Currency Rate">Nhập tỷ giá tiền tệ</value>
+  <value column="Description" original="Import Currency Conversion Rates">Nhập tỷ giá quy đổi tiền tệ</value>
+  <value column="Help" original="The rates are imported after validation of currencies and conversion rate type as well as rates. The multiply rate is used. If a reciprocal rate is to be created, the divide rate is used. ">Tỷ giá được nhập sau khi xác thực tiền tệ, loại tỷ giá và mức tỷ giá. Tỷ giá nhân được sử dụng. Nếu cần tạo tỷ giá nghịch đảo, tỷ giá chia sẽ được sử dụng. </value>
+ </row>
+ <row id="297" trl="Y">
+  <value column="Name" original="Workflow Process">Tiến trình quy trình</value>
+  <value column="Description" original="Monitor workflow processes">Giám sát các tiến trình quy trình</value>
+  <value column="Help" original="View and Maintain Workflow Process Instance Information">Xem và quản lý thông tin phiên bản tiến trình quy trình</value>
+ </row>
+ <row id="298" trl="Y">
+  <value column="Name" original="Workflow Activities (all)">Hoạt động quy trình (tất cả)</value>
+  <value column="Description" original="Monitor all Workflow activities">Giám sát tất cả hoạt động quy trình</value>
+  <value column="Help" original="Maintain all Workflow activities">Quản lý tất cả hoạt động quy trình</value>
+ </row>
+ <row id="299" trl="Y">
+  <value column="Name" original="Workflow Responsible">Người phụ trách quy trình</value>
+  <value column="Description" original="Responsible for Workflow Execution">Người chịu trách nhiệm thực thi quy trình</value>
+  <value column="Help" original="The ultimate responsibility for a workflow is with an actual user. The Workflow Responsible allows to define ways to find that actual User.">Trách nhiệm cuối cùng đối với một quy trình thuộc về một người dùng thực tế. Người phụ trách quy trình cho phép định nghĩa các cách để tìm người dùng thực tế đó.</value>
+ </row>
+ <row id="300" trl="Y">
+  <value column="Name" original="Registration Attributes">Thuộc tính đăng ký</value>
+  <value column="Description" original="Asset Registration Attributes">Thuộc tính đăng ký tài sản</value>
+  <value column="Help" original="Define the individual values for the Asset Registration">Định nghĩa các giá trị riêng lẻ cho đăng ký tài sản</value>
+ </row>
+ <row id="301" trl="Y">
+  <value column="Name" original="Registration">Đăng ký</value>
+  <value column="Description" original="User Asset Registration">Đăng ký tài sản của người dùng</value>
+  <value column="Help" original="User Registration of an Asset">Đăng ký tài sản của một người dùng</value>
+ </row>
+ <row id="302" trl="Y">
+  <value column="Name" original="Bank Statement Matcher">Trình đối chiếu sổ phụ ngân hàng</value>
+  <value column="Description" original="Algorithm to match Bank Statement Info to Business Partners, Invoices and Payments">Thuật toán đối chiếu thông tin sổ phụ ngân hàng với đối tác, hóa đơn và thanh toán</value>
+  <value column="Help" original="An algorithm to find Business Partners, Invoices, Payments in imported Bank Statements">Thuật toán tìm Đối tác, Hóa đơn, Thanh toán trong sổ phụ ngân hàng đã nhập</value>
+ </row>
+ <row id="303" trl="Y">
+  <value column="Name" original="Payment Batch">Lô thanh toán</value>
+  <value column="Description" original="Process Payment Patches for EFT">Xử lý lô thanh toán cho EFT</value>
+  <value column="Help" original="Electronic Fund Transfer Payment Batch.">Lô thanh toán chuyển tiền điện tử (EFT).</value>
+ </row>
+ <row id="304" trl="Y">
+  <value column="Name" original="Organization Type">Loại đơn vị</value>
+  <value column="Description" original="Maintain Organization Types">Quản lý loại đơn vị</value>
+  <value column="Help" original="Organization Type allows you to categorize your organizations for reporting purposes">Loại đơn vị cho phép bạn phân loại các đơn vị của mình phục vụ mục đích báo cáo</value>
+ </row>
+ <row id="305" trl="Y">
+  <value column="Name" original="Scheduler">Trình lập lịch</value>
+  <value column="Description" original="Maintain Schedule Processes and Logs">Quản lý tiến trình theo lịch và nhật ký</value>
+  <value column="Help" original="Schedule processes to be executed asynchronously">Lập lịch để các tiến trình được thực thi bất đồng bộ</value>
+ </row>
+ <row id="306" trl="Y">
+  <value column="Name" original="Workflow Processor">Trình xử lý quy trình</value>
+  <value column="Description" original="Maintain Workflow Processor and Logs">Quản lý bộ xử lý quy trình và nhật ký</value>
+  <value column="Help" original="Workflow Processor Server Parameters">Tham số máy chủ bộ xử lý quy trình</value>
+ </row>
+ <row id="311" trl="Y">
+  <value column="Name" original="Accounting Processor">Trình xử lý kế toán</value>
+  <value column="Description" original="Maintain Accounting Processor and Logs">Quản lý bộ xử lý kế toán và nhật ký</value>
+  <value column="Help" original="Accounting Processor/Server Parameters and Logs">Tham số và nhật ký của máy chủ/bộ xử lý kế toán</value>
+ </row>
+ <row id="312" trl="Y">
+  <value column="Name" original="Alert Processor">Trình xử lý cảnh báo</value>
+  <value column="Description" original="Maintain Alert Processor/Server Parameter and Logs">Quản lý tham số và nhật ký của máy chủ/bộ xử lý cảnh báo</value>
+  <value column="Help" original="Alert Processor/Server Parameter">Tham số trình xử lý/máy chủ cảnh báo</value>
+ </row>
+ <row id="313" trl="Y">
+  <value column="Name" original="Partner Relation">Quan hệ đối tác</value>
+  <value column="Description" original="Maintain Business Partner Relations">Quản lý quan hệ đối tác</value>
+  <value column="Help" original="Business Partner Relation allow to maintain Third Party Relationship rules: who receives invoices for shipments or pays for invoices.">Quan hệ đối tác cho phép thiết lập các quy tắc quan hệ bên thứ ba: ai nhận hóa đơn cho phiếu xuất kho giao hàng hoặc ai thanh toán hóa đơn.</value>
+ </row>
+ <row id="314" trl="Y">
+  <value column="Name" original="RfQ Topic">Chủ đề RfQ</value>
+  <value column="Description" original="Maintain RfQ Topics and Subscribers">Quản lý chủ đề yêu cầu báo giá (RfQ) và người đăng ký</value>
+  <value column="Help" original="A Request for Quotation Topic allows you to maintain a subscriber list of potential Vendors to respond to RfQs">Chủ đề yêu cầu báo giá cho phép bạn quản lý danh sách nhà cung cấp tiềm năng đăng ký phản hồi các RfQ</value>
+ </row>
+ <row id="315" trl="Y">
+  <value column="Name" original="RfQ">Yêu cầu báo giá (RfQ)</value>
+  <value column="Description" original="Manage Request for Quotations">Quản lý yêu cầu báo giá</value>
+  <value column="Help" original="Request for Quotation to be sent out to vendors of a RfQ Topic. After Vendor selection, optionally create Sales Order or Quote for Customer as well as Purchase Order  for Vendor(s)">Yêu cầu báo giá gửi tới các nhà cung cấp thuộc một chủ đề RfQ. Sau khi chọn nhà cung cấp, có thể tùy chọn tạo đơn bán hàng hoặc báo giá cho khách hàng cũng như đơn mua hàng cho nhà cung cấp</value>
+ </row>
+ <row id="318" trl="Y">
+  <value column="Name" original="Distribution List">Danh sách phân phối</value>
+  <value column="Description" original="Maintain Distribution Lists">Quản lý danh sách phân phối</value>
+  <value column="Help" original="Distribution list contain business partners and a distribution quantity or ratio for creating Orders">Danh sách phân phối chứa các đối tác cùng số lượng hoặc tỷ lệ phân phối để tạo đơn hàng</value>
+ </row>
+ <row id="320" trl="Y">
+  <value column="Name" original="Customer RMA">Phiếu trả hàng của khách hàng (RMA)</value>
+  <value column="Description" original="Manage Return Material Authorization">Quản lý phiếu trả hàng (RMA)</value>
+  <value column="Help" original="A Return Material Authorization may be required to accept returns and to create Credit Memos">Phiếu trả hàng (RMA) có thể được yêu cầu để chấp nhận hàng trả lại và tạo giấy báo có</value>
+ </row>
+ <row id="321" trl="Y">
+  <value column="Name" original="Dunning Run">Đợt nhắc nợ</value>
+  <value column="Description" original="Manage Dunning Runs">Quản lý các đợt nhắc nợ</value>
+  <value column="Help" original="Manage Dunning Runs">Quản lý các đợt nhắc nợ</value>
+ </row>
+ <row id="322" trl="Y">
+  <value column="Name" original="Requisition">Yêu cầu mua hàng</value>
+  <value column="Description" original="Material Requisition">Phiếu yêu cầu mua vật tư</value>
+  <value column="Help" original="Enter and maintain Material Requisitions. Material Requisition can be created automatically via Replenishment.  You create generate optionally consolidated Purchase Orders.">Nhập và quản lý yêu cầu mua hàng. Yêu cầu mua hàng có thể được tạo tự động thông qua bổ sung hàng. Bạn có thể tùy chọn tạo đơn mua hàng gộp.</value>
+ </row>
+ <row id="323" trl="Y">
+  <value column="Name" original="GL Distribution">Phân bổ sổ cái (GL)</value>
+  <value column="Description" original="General Ledger Distribution">Phân bổ sổ cái</value>
+  <value column="Help" original="If the account combination criteria of the Distribution is met, the posting to the account combination is replaced by the account combinations of the distribution lines.  The distribution is a one-step operation based on the percentage of the lines.">Nếu tiêu chí tổ hợp tài khoản của phân bổ được đáp ứng, việc ghi sổ vào tổ hợp tài khoản đó sẽ được thay thế bằng các tổ hợp tài khoản của các dòng phân bổ. Phân bổ là một thao tác một bước dựa trên tỷ lệ phần trăm của các dòng.</value>
+ </row>
+ <row id="324" trl="Y">
+  <value column="Name" original="RfQ Response">Phản hồi yêu cầu báo giá</value>
+  <value column="Description" original="Manage RfQ Responses">Quản lý phản hồi yêu cầu báo giá (RfQ)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="325" trl="Y">
+  <value column="Name" original="Distribution Run">Đợt phân phối</value>
+  <value column="Description" original="Distribution Run create Orders to distribute products to a selected list of partners">Đợt phân phối tạo các đơn hàng để phân phối sản phẩm đến danh sách đối tác đã chọn</value>
+  <value column="Help" original="Distribution Run defines how Orders are created based on Distribution Lists">Đợt phân phối xác định cách tạo đơn hàng dựa trên các danh sách phân phối</value>
+ </row>
+ <row id="327" trl="Y">
+  <value column="Name" original="Counter Document">Chứng từ đối ứng</value>
+  <value column="Description" original="Maintain Counter Document Types">Quản lý các loại chứng từ đối ứng</value>
+  <value column="Help" original='When using explicit documents for inter-org transaction (after linking a Business Partner to an Organization), you can determine what document type the counter document is based on the document type of the original transaction.  Example: a "Standard Order" creates a "Standard PO". &#10;If you define a relationship here, you overwrite the default counter document type in the Document Type definition. This allows you to define a specific mapping.&#10;If not defined, the first matching document type is used (e.g. AR Invoice - first AP Invoice document type)'>Khi sử dụng chứng từ tường minh cho giao dịch liên đơn vị (sau khi liên kết đối tác với một đơn vị), bạn có thể xác định loại chứng từ của chứng từ đối ứng dựa trên loại chứng từ của giao dịch gốc. Ví dụ: "Đơn hàng chuẩn" tạo ra "Đơn mua hàng chuẩn".
+Nếu bạn định nghĩa mối quan hệ tại đây, bạn sẽ ghi đè loại chứng từ đối ứng mặc định trong phần định nghĩa Loại chứng từ. Điều này cho phép bạn thiết lập ánh xạ cụ thể.
+Nếu không được định nghĩa, loại chứng từ khớp đầu tiên sẽ được sử dụng (VD: Hóa đơn bán hàng - loại chứng từ Hóa đơn mua hàng đầu tiên)</value>
+ </row>
+ <row id="328" trl="Y">
+  <value column="Name" original="Forecast">Dự báo</value>
+  <value column="Description" original="Maintain Material Forecast">Quản lý dự báo nguyên vật liệu</value>
+  <value column="Help" original="Material Forecast">Dự báo vật tư</value>
+ </row>
+ <row id="330" trl="Y">
+  <value column="Name" original="Ship/Receipt Confirm">XN xuất/nhập kho</value>
+  <value column="Description" original="Material Shipment or Receipt Confirmation">Xác nhận xuất kho hoặc nhập kho vật tư</value>
+  <value column="Help" original="Confirmation of Shipment or Receipt - Created from the Shipment/Receipt">Xác nhận xuất kho hoặc nhập kho - Được tạo từ Phiếu xuất/nhập kho</value>
+ </row>
+ <row id="331" trl="Y">
+  <value column="Name" original="RMA Type">Loại phiếu trả hàng (RMA)</value>
+  <value column="Description" original="Return Material Authorization Type">Loại phiếu trả hàng (RMA)</value>
+  <value column="Help" original="Maintain the types of RMA">Quản lý các loại phiếu trả hàng (RMA)</value>
+ </row>
+ <row id="332" trl="Y">
+  <value column="Name" original="Process Audit">Kiểm tra tiến trình</value>
+  <value column="Description" original="Audit process use">Kiểm tra việc sử dụng tiến trình</value>
+  <value column="Help" original="Process Instance Information">Thông tin thực thi tiến trình</value>
+ </row>
+ <row id="333" trl="Y">
+  <value column="Name" original="Move Confirmation">Xác nhận chuyển kho</value>
+  <value column="Description" original="Confirm Inventory Moves">Xác nhận chuyển kho</value>
+  <value column="Help" original="The document is automatically created when the document type of the movement indicates In Transit.. If there is a difference quantity, a Physical Inventory is created for the source (from) warehouse. If there is a scrapped quantity, a Physical Inventory is created for the target (to) warehouse.">Chứng từ này được tạo tự động khi loại chứng từ của lệnh chuyển kho chỉ định là Đang vận chuyển (In Transit). Nếu có số lượng chênh lệch, một phiếu kiểm kê sẽ được tạo cho kho nguồn (kho xuất). Nếu có số lượng hư hỏng/phế phẩm, một phiếu kiểm kê sẽ được tạo cho kho đích (kho nhận).</value>
+ </row>
+ <row id="334" trl="Y">
+  <value column="Name" original="Import Confirmations">Nhập xác nhận</value>
+  <value column="Description" original="Import Receipt/Shipment Confirmation Lines">Nhập các dòng xác nhận phiếu nhập/xuất kho</value>
+  <value column="Help" original="Import Confirmation data of existing Receipt/Shipment Confirmations">Nhập dữ liệu xác nhận cho các phiếu xác nhận nhập/xuất kho hiện có</value>
+ </row>
+ <row id="337" trl="Y">
+  <value column="Name" original="Price List Schema">Lược đồ bảng giá</value>
+  <value column="Description" original="Maintain Price List Schema">Quản lý lược đồ bảng giá</value>
+  <value column="Help" original="Price List schema defines calculation rules for price lists">Lược đồ bảng giá định nghĩa các quy tắc tính toán cho bảng giá</value>
+ </row>
+ <row id="338" trl="Y">
+  <value column="Name" original="POS Terminal">Thiết bị POS</value>
+  <value column="Description" original="Maintain your Point of Sales Terminal">Quản lý thiết bị đầu cuối bán hàng tại quầy (POS)</value>
+  <value column="Help" original="The POS Terminal defines the defaults and functions available for the POS Form">Thiết bị POS xác định các giá trị mặc định và chức năng khả dụng cho Biểu mẫu POS</value>
+ </row>
+ <row id="339" trl="Y">
+  <value column="Name" original="POS Key Layout">Bố cục phím POS</value>
+  <value column="Description" original="POS Function Key Layout">Bố cục phím chức năng POS</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="341" trl="Y">
+  <value column="Name" original="Inventory Decrease/Increase">Tăng/Giảm tồn kho</value>
+  <value column="Description" original="Enter Inventory Decrease/Increase (for example Internal Use of Inventory)">Nhập tăng/giảm tồn kho (ví dụ: xuất dùng nội bộ hàng tồn kho)</value>
+  <value column="Help" original="The Internal Use of Inventory Window allows enter the quantity of used products.">Cửa sổ Xuất dùng nội bộ cho phép nhập số lượng sản phẩm đã sử dụng.</value>
+ </row>
+ <row id="342" trl="Y">
+  <value column="Name" original="Invoice Batch">Lô hóa đơn</value>
+  <value column="Description" original="Expense Invoice Batch">Lô hóa đơn chi phí</value>
+  <value column="Help" original="Enter expense invoices in batch.  After creating the lines, the actual invoices are created when processing the batch">Nhập hóa đơn chi phí theo lô. Sau khi tạo các dòng, hóa đơn thực tế sẽ được tạo khi xử lý lô</value>
+ </row>
+ <row id="343" trl="Y">
+  <value column="Name" original="Cost Element">Yếu tố chi phí</value>
+  <value column="Description" original="Maintain Product Cost Element">Quản lý yếu tố chi phí sản phẩm</value>
+  <value column="Help" original="You can define your own product cost elements.">Bạn có thể định nghĩa các yếu tố chi phí sản phẩm của riêng mình.</value>
+ </row>
+ <row id="344" trl="Y">
+  <value column="Name" original="Product Costs">Giá vốn sản phẩm</value>
+  <value column="Description" original="Maintain Product Costs">Quản lý giá vốn sản phẩm</value>
+  <value column="Help" original="Maintain Product Cost Elements">Quản lý các yếu tố chi phí sản phẩm</value>
+ </row>
+ <row id="345" trl="Y">
+  <value column="Name" original="Request Category">Danh mục yêu cầu</value>
+  <value column="Description" original="Maintain Request Category">Quản lý danh mục yêu cầu</value>
+  <value column="Help" original="Category or Topic of the Request ">Danh mục hoặc chủ đề của yêu cầu </value>
+ </row>
+ <row id="346" trl="Y">
+  <value column="Name" original="Request Group">Nhóm yêu cầu</value>
+  <value column="Description" original="Maintain Request Group">Quản lý nhóm yêu cầu</value>
+  <value column="Help" original="Group of requests (e.g. version numbers, responsibility, ...)">Nhóm các yêu cầu (VD: số phiên bản, trách nhiệm, ...)</value>
+ </row>
+ <row id="347" trl="Y">
+  <value column="Name" original="Request Resolution">Hướng giải quyết yêu cầu</value>
+  <value column="Description" original="Maintain Request Resolutions">Quản lý hướng giải quyết yêu cầu</value>
+  <value column="Help" original="Resolution status (e.g. Fixed, Rejected, ..)">Trạng thái giải quyết (VD: Đã sửa, Từ chối, ...)</value>
+ </row>
+ <row id="348" trl="Y">
+  <value column="Name" original="Request Standard Response">Phản hồi chuẩn cho yêu cầu</value>
+  <value column="Description" original="Maintain Request Standard Response ">Quản lý phản hồi chuẩn cho yêu cầu </value>
+  <value column="Help" original="Text blocks to be copied into request response text">Các đoạn văn bản để sao chép vào nội dung phản hồi yêu cầu</value>
+ </row>
+ <row id="349" trl="Y">
+  <value column="Name" original="Request Status">Trạng thái yêu cầu</value>
+  <value column="Description" original="Maintain Request Status">Quản lý trạng thái yêu cầu</value>
+  <value column="Help" original="Status if the request (open, closed, investigating, ..)">Trạng thái của yêu cầu (mở, đã đóng, đang điều tra, ...)</value>
+ </row>
+ <row id="350" trl="Y">
+  <value column="Name" original="Web Store">Cửa hàng trực tuyến</value>
+  <value column="Description" original="Define Web Store">Thiết lập cửa hàng web</value>
+  <value column="Help" original="Define the web store setup.  ">Thiết lập cấu hình cửa hàng trực tuyến.  </value>
+ </row>
+ <row id="351" trl="Y">
+  <value column="Name" original="Position">Vị trí công việc</value>
+  <value column="Description" original="Maintain Job Positions">Quản lý vị trí công việc</value>
+  <value column="Help" original="Maintain internal (employee) or external positions">Quản lý các vị trí nội bộ (nhân viên) hoặc bên ngoài</value>
+ </row>
+ <row id="352" trl="Y">
+  <value column="Name" original="Position Category">Nhóm vị trí công việc</value>
+  <value column="Description" original="Maintain Job Position Categories">Quản lý nhóm vị trí công việc</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="353" trl="Y">
+  <value column="Name" original="Remuneration">Thù lao</value>
+  <value column="Description" original="Maintain Remuneration">Quản lý thù lao</value>
+  <value column="Help" original="Wages and Salaries">Tiền công và tiền lương</value>
+ </row>
+ <row id="355" trl="Y">
+  <value column="Name" original="BOM Change Notice">Thông báo thay đổi BOM</value>
+  <value column="Description" original="Maintain Bill of Materials (Engineering) Change Notice (Version)">Quản lý thông báo thay đổi (kỹ thuật) định mức nguyên vật liệu (BOM) (Phiên bản)</value>
+  <value column="Help" original="Change notices can be linked to BOMs or be stand alone.">Thông báo thay đổi có thể được liên kết với BOM hoặc đứng độc lập.</value>
+ </row>
+ <row id="356" trl="Y">
+  <value column="Name" original="Change Notice">Thông báo thay đổi</value>
+  <value column="Description" original="Maintain (Engineering) Change Notice (Version)">Quản lý thông báo thay đổi (kỹ thuật) (Phiên bản)</value>
+  <value column="Help" original="Stand-alone change notice - Change notices could also be directly linked to BOMs">Thông báo thay đổi độc lập - Thông báo thay đổi cũng có thể được liên kết trực tiếp với BOM</value>
+ </row>
+ <row id="358" trl="Y">
+  <value column="Name" original="Attribute Set Instance">Bộ thuộc tính cụ thể</value>
+  <value column="Description" original="View Attribute Set Instance detail and use">Xem chi tiết và việc sử dụng bộ thuộc tính cụ thể</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="360" trl="Y">
+  <value column="Name" original="Reporting Hierarchy">Cây phân cấp báo cáo</value>
+  <value column="Description" original="Define Reporting Hierarchy">Định nghĩa phân cấp báo cáo</value>
+  <value column="Help" original="Reporting Hierarchy allows you to select different Hierarchies/Trees for the report.&#10;Accounting Segments like Organization, Account, Product may have several hierarchies to accommodate different views on the business">Phân cấp báo cáo cho phép bạn chọn các phân cấp/cây khác nhau cho báo cáo.
+Các phân đoạn kế toán như Đơn vị, Tài khoản, Sản phẩm có thể có nhiều phân cấp để đáp ứng các góc nhìn khác nhau về doanh nghiệp</value>
+ </row>
+ <row id="363" trl="Y">
+  <value column="Name" original="System Issue Report">Báo cáo lỗi hệ thống</value>
+  <value column="Description" original="Automatically created or manually entered System Issue Reports">Báo cáo lỗi hệ thống được tạo tự động hoặc nhập thủ công</value>
+  <value column="Help" original="System Issues are created to speed up the resolution of any system related issues (potential bugs).  If enabled, they are automatically reported to iDempiere.  No data or confidential information is transferred.">Sự cố hệ thống được tạo để đẩy nhanh việc xử lý các vấn đề liên quan đến hệ thống (lỗi tiềm ẩn). Nếu được bật, chúng sẽ tự động được báo cáo về iDempiere. Không có dữ liệu hay thông tin bảo mật nào được truyền đi.</value>
+ </row>
+ <row id="364" trl="Y">
+  <value column="Name" original="Performance Color Schema">Lược đồ màu hiệu suất</value>
+  <value column="Description" original="Maintain Performance Color Schema">Quản lý lược đồ màu hiệu suất</value>
+  <value column="Help" original="Visual representation of performance by color.  The Schema has often three levels (e.g. red-yellow-green).  iDempiere supports two levels (e.g. red-green) or four levels (e.g. gray-bronce-silver-gold).  Note that Measures without a goal are represented white.  The percentages could be between 0 and unlimited (i.e. above 100%).">Biểu diễn trực quan hiệu suất bằng màu sắc. Lược đồ thường có ba mức (VD: đỏ-vàng-xanh lá). iDempiere hỗ trợ hai mức (VD: đỏ-xanh lá) hoặc bốn mức (VD: xám-đồng-bạc-vàng). Lưu ý rằng các chỉ số đo lường không có mục tiêu sẽ hiển thị màu trắng. Tỷ lệ phần trăm có thể từ 0 đến không giới hạn (tức là trên 100%).</value>
+ </row>
+ <row id="365" trl="Y">
+  <value column="Name" original="Performance Benchmark">Chuẩn so sánh hiệu suất</value>
+  <value column="Description" original="Performance Benchmark">Chuẩn so sánh hiệu suất</value>
+  <value column="Help" original="Data Series to compare internal performance with (e.g. stock price, ...)">Chuỗi dữ liệu để so sánh với hiệu suất nội bộ (VD: giá cổ phiếu, ...)</value>
+ </row>
+ <row id="366" trl="Y">
+  <value column="Name" original="Performance Ratio">Tỷ lệ hiệu suất</value>
+  <value column="Description" original="Maintain Performance Ratios">Quản lý chỉ số hiệu suất</value>
+  <value column="Help" original="Calculation instruction for a ratio">Hướng dẫn tính toán cho một chỉ số</value>
+ </row>
+ <row id="377" trl="Y">
+  <value column="Name" original="View Chat">Xem trao đổi</value>
+  <value column="Description" original="View discussions / chats">Xem thảo luận / trao đổi</value>
+  <value column="Help" original="View chat / discussion threads">Xem các luồng trao đổi / thảo luận</value>
+ </row>
+ <row id="380" trl="Y">
+  <value column="Name" original="Chat Type">Loại trò chuyện</value>
+  <value column="Description" original="Maintain Chat Types">Quản lý loại trao đổi</value>
+  <value column="Help" original="Chat Types">Loại trao đổi</value>
+ </row>
+ <row id="381" trl="Y">
+  <value column="Name" original="Entity Type">Loại thực thể</value>
+  <value column="Description" original="Maintain System Entity Type">Quản lý loại thực thể hệ thống</value>
+  <value column="Help" original='The entity type determines the ownership of Application Dictionary entries.  The types "Dictionary" and "iDempiere" should not be used and are maintainted by iDempiere (i.e. all changes are reversed during migration to the current definition).'>Loại thực thể xác định quyền sở hữu của các mục trong Từ điển ứng dụng. Không nên sử dụng các loại "Dictionary" và "iDempiere" vì chúng do iDempiere duy trì (tức là mọi thay đổi sẽ bị hoàn nguyên về định nghĩa hiện tại khi nâng cấp).</value>
+ </row>
+ <row id="385" trl="Y">
+  <value column="Name" original="Info Window">Cửa sổ tra cứu</value>
+  <value column="Description" original="Define Info and search/select Window">Định nghĩa cửa sổ tra cứu và tìm kiếm/chọn</value>
+  <value column="Help" original="The Info window is used to search and select records as well as display information relevant to the selection.">Cửa sổ tra cứu được dùng để tìm kiếm và chọn bản ghi cũng như hiển thị thông tin liên quan đến lựa chọn.</value>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="Packages Installed">Các gói đã cài đặt</value>
+  <value column="Description" original="List of packages installed">Danh sách các gói đã cài đặt</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50002" trl="Y">
+  <value column="Name" original="Package Maintenance">Quản lý gói</value>
+  <value column="Description" original="Package installation history and maintenance">Lịch sử cài đặt và bảo trì gói</value>
+  <value column="Help" original="Review package installation.  Also perform package rollback if required">Xem lại việc cài đặt gói. Cũng có thể khôi phục gói về trạng thái trước nếu cần</value>
+ </row>
+ <row id="50003" trl="Y">
+  <value column="Name" original="Pack Out">Đóng gói (Pack Out)</value>
+  <value column="Description" original="Create 2pack package">Tạo gói 2Pack</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50005" trl="Y">
+  <value column="Name" original="Pack In">Nạp gói (Pack In)</value>
+  <value column="Description" original="Imports a package">Nhập một gói</value>
+  <value column="Help" original="Imports a package previously created by PackOut">Nhập gói đã được tạo trước đó bằng PackOut</value>
+ </row>
+ <row id="50006" trl="Y">
+  <value column="Name" original="System Configurator">Cấu hình hệ thống</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="50007" trl="Y">
+  <value column="Name" original="Dashboard Content">Nội dung bảng điều khiển</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53003" trl="Y">
+  <value column="Name" original="Model Validator">Trình kiểm tra mô hình</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53004" trl="Y">
+  <value column="Name" original="Manufacturing Resource">Nguồn lực sản xuất</value>
+  <value column="Description" original="Manufacturing Resource">Nguồn lực sản xuất</value>
+  <value column="Help" original="A Manufacturing Resource is defined as anything required for production and its unavailability can affect the Production Plan. Manufacturing Resources can be: Plants, Production lines, Work Centers and Work Stations.&#10;&#10;It mainly answers the question: Where is the product made?&#10;&#10;A Specific production facility consisting of one or more people and/or machines which can be considered as one unit for purposes of capacity requiremets planning and detailed scheduling.">Nguồn lực sản xuất được định nghĩa là bất kỳ thứ gì cần thiết cho quá trình sản xuất và việc thiếu hụt nó có thể ảnh hưởng đến Kế hoạch sản xuất. Nguồn lực sản xuất có thể là: Nhà máy, Dây chuyền sản xuất, Trung tâm sản xuất và Trạm làm việc.
+
+Nó chủ yếu trả lời câu hỏi: Sản phẩm được tạo ra ở đâu?
+
+Một cơ sở sản xuất cụ thể bao gồm một hoặc nhiều người và/hoặc máy móc có thể được coi là một đơn vị cho mục đích hoạch định nhu cầu năng lực và lập lịch chi tiết.</value>
+ </row>
+ <row id="53005" trl="Y">
+  <value column="Name" original="Manufacturing Workflows">Quy trình sản xuất</value>
+  <value column="Description" original="Maintain Manufacturing Workflows (Routing)">Quản lý quy trình sản xuất (Định tuyến)</value>
+  <value column="Help" original="Manufacturing Workflows (Routing) is a set of information detailing the method of manufacture of a particular item .It includes the operations to be performed their sequence the various work centers to be involved and the standards for setup and run. In some companies routing also includes information on tooling operator skill levels inspection operationstesting requirements etc.">Quy trình sản xuất (Định tuyến) là tập hợp thông tin chi tiết về phương pháp sản xuất một mặt hàng cụ thể. Nó bao gồm các công đoạn cần thực hiện, trình tự của chúng, các trung tâm sản xuất liên quan và các định mức thiết lập cũng như vận hành. Ở một số công ty, định tuyến còn bao gồm thông tin về dụng cụ, trình độ tay nghề người vận hành, công đoạn kiểm tra, yêu cầu thử nghiệm, v.v.</value>
+ </row>
+ <row id="53006" trl="Y">
+  <value column="Name" original="Bill of Materials and Formula">Định mức nguyên vật liệu và Công thức</value>
+  <value column="Description" original="Maintain Product Bill of Materials &amp; Formula">Quản lý định mức nguyên vật liệu &amp; công thức sản phẩm</value>
+  <value column="Help" original='It is a list of all the subassemblies, intermediates, parts and raw material that go into a parent assembly showing the quantity of each required to make an assembly. There are a variety of display formats of bill of material, including single level bill of material, indented bill of material, modular (planning), costed bill of material, etc. May also be called "formula", "recipe", "ingredients list" in certain industries.&#10;It answers the question, what are the components of the product?'>Đây là danh sách tất cả các bán thành phẩm, cụm trung gian, linh kiện và nguyên vật liệu cấu thành nên một cụm thành phẩm cha, hiển thị số lượng của từng loại cần thiết để tạo ra một cụm. Có nhiều định dạng hiển thị định mức nguyên vật liệu khác nhau, bao gồm định mức một cấp, định mức thụt lề, định mức mô-đun (lập kế hoạch), định mức có tính giá thành, v.v. Trong một số ngành còn có thể gọi là "công thức", "công thức pha chế", "danh sách thành phần".
+Nó trả lời câu hỏi: các thành phần của sản phẩm là gì?</value>
+ </row>
+ <row id="53007" trl="Y">
+  <value column="Name" original="Product Planning Data">Dữ liệu hoạch định sản phẩm</value>
+  <value column="Description" original="Maintain Product Planning Data">Quản lý dữ liệu hoạch định sản phẩm</value>
+  <value column="Help" original="in the Window Product Planning Data you enter the product information which will serve as a base to execute the algorithms of Material Requirement Planning, along with MPS, open orders and inventories">Trong cửa sổ Dữ liệu hoạch định sản phẩm, bạn nhập thông tin sản phẩm làm cơ sở để thực thi các thuật toán Hoạch định nhu cầu nguyên vật liệu (MRP), cùng với MPS, các đơn hàng đang mở và tồn kho</value>
+ </row>
+ <row id="53008" trl="Y">
+  <value column="Name" original="MRP Notice">Thông báo MRP</value>
+  <value column="Description" original="View MRP Notices">Xem thông báo MRP</value>
+  <value column="Help" original="The system creates messages while performing processes. In this window you can view them.&#10;&#10;MRP Notice&#10;It is a group of messages generated for the MRP process. It indicates to the scheduler the actions he needs to do to reach the Master Production Schedule. The action messages are set as notices for the planner when he sign up the Compiere session.&#10;&#10;The possible action messages are:&#10;&#10;MRP Code&#9; Action Message&#10;MRP - 001&#9; Beginning Quantity Less Than Zero.&#10;MRP - 020&#9; Create - A Supply Order should be created to satisfy a negative projected on hand balance.&#10;This message is only generate if Create Plan is No or if a new requirement appears the time fence.&#10;&#10;MRP - 030&#9; De Expedite - Indicates that a scheduled supply order is due before it is needed&#10;and should be delayed, or demand rescheduled to an earlier date.&#10;&#10;MRP - 040&#9; Expedite - Indicates that a scheduled supply order is due after is needed&#10;and should be rescheduled to an earlier date, or demand rescheduled to a later date.&#10;&#10;MRP - 050&#9; Cancel - Indicate that a scheduled supply order is no longer needed and should be deleted.&#10;MRP - 060&#9; Release Due For - Indicate that a schedule order should be released.&#10;MRP - 070&#9; Release Past Due For - Indicate that a supply order was not released when it was due,&#10;and should be either released or expedited now, or the demand rescheduled for a later date.&#10;&#10;MRP - 080&#9; Quantity Less than Minimum - Indicates that a supply order was created for&#10;a quantity less than the minimum quantity set in the product planning&#10;&#10;MRP - 090&#9; Quantity Less than Maximum - Indicates that a supply order was created for a quantity&#10;for a quantity greater than than maximum quantity set in the product planning&#10;&#10;MRP - 100&#9; Past Due Time Fence - Indicates that there is an unsatisfied material requirement inside&#10;the planning time fence for this item. You should either manually schedule and expedite orders to&#10;&#10;fill this demand or delay fulfillment of the requirement that created the demand.&#10;&#10;MRP - 110&#9; No exists Dem">Hệ thống tạo các thông điệp trong quá trình thực hiện tiến trình. Trong cửa sổ này bạn có thể xem chúng.
+
+Thông báo MRP
+Đây là nhóm các thông điệp được tạo cho tiến trình MRP. Nó chỉ ra cho người lập lịch các hành động cần thực hiện để đạt được Kế hoạch sản xuất tổng thể (MPS). Các thông điệp hành động được thiết lập làm thông báo cho người lập kế hoạch khi đăng nhập phiên làm việc Compiere.
+
+Các thông điệp hành động có thể có là:
+
+Mã MRP	 Thông điệp hành động
+MRP - 001	 Số lượng đầu kỳ nhỏ hơn không.
+MRP - 020	 Tạo mới (Create) - Cần tạo một lệnh cung ứng để bù đắp số dư tồn kho dự kiến bị âm.
+Thông báo này chỉ được tạo nếu Tạo kế hoạch (Create Plan) là Không hoặc có nhu cầu mới xuất hiện trong hàng rào thời gian.
+
+MRP - 030	 Giãn tiến độ (De Expedite) - Cho biết một lệnh cung ứng đã lên lịch sẽ đến hạn trước khi cần
+và nên được lùi lại, hoặc dời nhu cầu sang ngày sớm hơn.
+
+MRP - 040	 Đẩy nhanh (Expedite) - Cho biết một lệnh cung ứng đã lên lịch đến hạn sau thời điểm cần
+và nên được dời lịch sang ngày sớm hơn, hoặc dời nhu cầu sang ngày muộn hơn.
+
+MRP - 050	 Hủy (Cancel) - Cho biết một lệnh cung ứng đã lên lịch không còn cần thiết và nên bị xóa.
+MRP - 060	 Phát hành đến hạn (Release Due For) - Cho biết một lệnh đã lên lịch cần được phát hành.
+MRP - 070	 Phát hành quá hạn (Release Past Due For) - Cho biết một lệnh cung ứng đã không được phát hành khi đến hạn,
+và cần được phát hành hoặc đẩy nhanh ngay bây giờ, hoặc dời nhu cầu sang ngày muộn hơn.
+
+MRP - 080	 Số lượng nhỏ hơn tối thiểu (Quantity Less than Minimum) - Cho biết một lệnh cung ứng đã được tạo với
+số lượng nhỏ hơn số lượng tối thiểu được thiết lập trong dữ liệu hoạch định sản phẩm
+
+MRP - 090	 Số lượng lớn hơn tối đa (Quantity Less than Maximum) - Cho biết một lệnh cung ứng đã được tạo với số lượng
+lớn hơn số lượng tối đa được thiết lập trong dữ liệu hoạch định sản phẩm
+
+MRP - 100	 Quá hạn hàng rào thời gian (Past Due Time Fence) - Cho biết có một nhu cầu nguyên vật liệu chưa được đáp ứng nằm trong
+hàng rào thời gian hoạch định cho mặt hàng này. Bạn nên tự lập lịch và đẩy nhanh các lệnh để
+
+đáp ứng nhu cầu này hoặc trì hoãn việc thực hiện yêu cầu đã tạo ra nhu cầu đó.
+
+MRP - 110	 Không tồn tại nhu cầu (No exists Dem)</value>
+ </row>
+ <row id="53009" trl="Y">
+  <value column="Name" original="Manufacturing Order">Lệnh sản xuất</value>
+  <value column="Description" original="Maintain Manufacturing Order">Quản lý lệnh sản xuất</value>
+  <value column="Help" original="Manufacturing Schedule is a document group of documents or schedule identity  conveying authority for the manufacture of specified parts or products in specified quantities.">Lịch trình sản xuất là một nhóm chứng từ hoặc định danh lịch trình thể hiện lệnh sản xuất các bộ phận hoặc sản phẩm cụ thể với số lượng xác định.</value>
+ </row>
+ <row id="53010" trl="Y">
+  <value column="Name" original="Spare parts">Phụ tùng thay thế</value>
+  <value column="Description" original="Spare parts">Phụ tùng thay thế</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53011" trl="Y">
+  <value column="Name" original="Activity Control Report">Báo cáo kiểm soát hoạt động</value>
+  <value column="Description" original="Activity Control">Kiểm soát hoạt động</value>
+  <value column="Help" original="This window is reported the real issue the shop floor">Cửa sổ này dùng để báo cáo tình hình xuất dùng thực tế tại phân xưởng</value>
+ </row>
+ <row id="53013" trl="Y">
+  <value column="Name" original="Quality Specifications">Thông số chất lượng</value>
+  <value column="Description" original="Maintain Quality Specifications">Quản lý tiêu chuẩn chất lượng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53014" trl="Y">
+  <value column="Name" original="Cost Collector">Tập hợp chi phí</value>
+  <value column="Description" original="The cost collector is a repository of all the MO transactions.">Tập hợp chi phí là nơi lưu trữ tất cả các giao dịch của lệnh sản xuất (MO).</value>
+  <value column="Help" original="The cost collector is a repository of all the MO transactions. This real transactions relation allows to compare it with the standard transactions in order to be able to calculate variations by cost element.">Tập hợp chi phí là nơi lưu trữ tất cả các giao dịch của lệnh sản xuất (MO). Mối liên kết các giao dịch thực tế này cho phép so sánh với các giao dịch định mức để tính toán chênh lệch theo từng yếu tố chi phí.</value>
+ </row>
+ <row id="53015" trl="Y">
+  <value column="Name" original="ASP Modules">Mô-đun ASP</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53016" trl="Y">
+  <value column="Name" original="ASP Subscribed Modules">Mô-đun ASP đã đăng ký</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53017" trl="Y">
+  <value column="Name" original="Rule">Quy tắc</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53018" trl="Y">
+  <value column="Name" original="Distribution Network">Mạng lưới phân phối</value>
+  <value column="Description" original="Distribution Network define the supply relationships">Mạng lưới phân phối định nghĩa các mối quan hệ cung ứng</value>
+  <value column="Help" original="Each realtionship in the network contains a receiving warehouse and a warehouse source and a supply percentage. A relationship is one-way, warehouse to warehouse relationship.">Mỗi quan hệ trong mạng lưới bao gồm một kho nhận, một kho nguồn và tỷ lệ cung ứng. Đây là quan hệ một chiều từ kho đến kho.</value>
+ </row>
+ <row id="53019" trl="Y">
+  <value column="Name" original="Migration Scripts">Tập lệnh di chuyển</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53025" trl="Y">
+  <value column="Name" original="Export Format">Định dạng xuất dữ liệu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53026" trl="Y">
+  <value column="Name" original="Export Processor">Trình xử lý xuất dữ liệu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53027" trl="Y">
+  <value column="Name" original="Export Processor Type">Loại trình xử lý xuất dữ liệu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53028" trl="Y">
+  <value column="Name" original="Import Processor">Trình xử lý nhập dữ liệu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53029" trl="Y">
+  <value column="Name" original="Import Processor Type">Loại trình xử lý nhập dữ liệu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53044" trl="Y">
+  <value column="Name" original="Asset Revaluation Processing">Xử lý đánh giá lại tài sản</value>
+  <value column="Description" original="Process Revaluation of Assets">Thực hiện đánh giá lại tài sản</value>
+  <value column="Help" original="This window allows you to select and process what assets are revalued">Cửa sổ này cho phép bạn chọn và xử lý các tài sản được đánh giá lại</value>
+ </row>
+ <row id="53045" trl="Y">
+  <value column="Name" original="Asset Revaluation Index">Chỉ số đánh giá lại tài sản</value>
+  <value column="Description" original="Set the Revaluate Assets Index or Factors">Thiết lập chỉ số hoặc hệ số đánh giá lại tài sản</value>
+  <value column="Help" original="The Asset Revaluation Index window allow you to setup the values of indexes or factors to be used in revaluation of assets">Cửa sổ Chỉ số đánh giá lại tài sản cho phép bạn thiết lập giá trị các chỉ số hoặc hệ số dùng để đánh giá lại tài sản</value>
+ </row>
+ <row id="53046" trl="Y">
+  <value column="Name" original="Transfer Asset Entry">Bút toán điều chuyển tài sản</value>
+  <value column="Description" original="Create Transfer Asset Entry">Tạo bút toán điều chuyển tài sản</value>
+  <value column="Help" original="The Transfer Asset Entry window allows you to create and post asset transfers to the GL">Cửa sổ Bút toán điều chuyển tài sản cho phép bạn tạo và ghi sổ các giao dịch điều chuyển tài sản vào Sổ cái (GL)</value>
+ </row>
+ <row id="53047" trl="Y">
+  <value column="Name" original="Disposed Asset Entry">Bút toán thanh lý tài sản</value>
+  <value column="Description" original="Create Disposed Asset Entry">Tạo bút toán thanh lý tài sản</value>
+  <value column="Help" original="The Disposed Asset Entry window allows you to create and post assets that have been disposed to the GL">Cửa sổ Bút toán thanh lý tài sản cho phép bạn tạo và ghi sổ các tài sản đã thanh lý vào Sổ cái (GL)</value>
+ </row>
+ <row id="53048" trl="Y">
+  <value column="Name" original="Asset Split">Tách tài sản</value>
+  <value column="Description" original="Split Assets Process">Tiến trình tách tài sản</value>
+  <value column="Help" original="The Asset Split window allows you to process asset splits">Cửa sổ Tách tài sản cho phép bạn xử lý việc tách tài sản</value>
+ </row>
+ <row id="53050" trl="Y">
+  <value column="Name" original="Asset Transfers">Điều chuyển tài sản</value>
+  <value column="Description" original="Process transfers of assets">Xử lý điều chuyển tài sản</value>
+  <value column="Help" original="The Asset Transfer window allows you to transfer assets">Cửa sổ Điều chuyển tài sản cho phép bạn thực hiện điều chuyển tài sản</value>
+ </row>
+ <row id="53051" trl="Y">
+  <value column="Name" original="Split Asset Entry">Bút toán tách tài sản</value>
+  <value column="Description" original="Create Split Asset Entries">Tạo các bút toán tách tài sản</value>
+  <value column="Help" original="The Split Asset Entry window allows you to create and post assets that have been split to the GL">Cửa sổ Bút toán tách tài sản cho phép bạn tạo và ghi sổ các tài sản đã được tách vào Sổ cái (GL)</value>
+ </row>
+ <row id="53052" trl="Y">
+  <value column="Name" original="Build Depreciation Workfile">Tạo tệp xử lý khấu hao</value>
+  <value column="Description" original="Build Depreciation Expense File">Tạo tệp chi phí khấu hao</value>
+  <value column="Help" original="The Deprecaiton Build Workfile window allow you to build current depreciation expense for various posting types including actual budget and tax as defined by the user">Cửa sổ Tạo bảng tính khấu hao cho phép bạn tính toán chi phí khấu hao hiện tại cho nhiều loại ghi sổ khác nhau bao gồm thực tế, ngân sách và thuế theo định nghĩa của người dùng</value>
+ </row>
+ <row id="53053" trl="Y">
+  <value column="Name" original="Post Depreciation Entry">Ghi sổ bút toán khấu hao</value>
+  <value column="Description" original="Create Depreciation Entry">Tạo bút toán khấu hao</value>
+  <value column="Help" original="The Depreciation Entry window allows you to create and post the depreciation expense entry to the GL">Cửa sổ Bút toán khấu hao cho phép bạn tạo và ghi sổ bút toán chi phí khấu hao vào Sổ cái (GL)</value>
+ </row>
+ <row id="53054" trl="Y">
+  <value column="Name" original="Build Depreciation Forecast">Tạo dự báo khấu hao</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53058" trl="Y">
+  <value column="Name" original="Depreciation Methods">Phương pháp khấu hao</value>
+  <value column="Description" original="Depreciation Methods">Phương pháp khấu hao</value>
+  <value column="Help" original="The Depreciation method windows allows the user to review the depreciation calculations available in Adempiere">Cửa sổ Phương pháp khấu hao cho phép người dùng xem lại các cách tính khấu hao hiện có trong Adempiere</value>
+ </row>
+ <row id="53059" trl="Y">
+  <value column="Name" original="Depreciation Tables">Bảng khấu hao</value>
+  <value column="Description" original="Allows users to create multiple depreciation schedules">Cho phép người dùng tạo nhiều lịch khấu hao</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53060" trl="Y">
+  <value column="Name" original="Depreciation First Year Conventions ">Quy ước khấu hao năm đầu tiên </value>
+  <value column="Description" original="Setup for depreciation Setups">Thiết lập cho các cấu hình khấu hao</value>
+  <value column="Help" original="Allows user to define what depreciation conventions are available in Adempiere">Cho phép người dùng định nghĩa các quy ước khấu hao khả dụng trong Adempiere</value>
+ </row>
+ <row id="53061" trl="Y">
+  <value column="Name" original="Depreciation Calculation Method">Phương pháp tính khấu hao</value>
+  <value column="Description" original="Define Calculation Methods used in depreciation expense calculation">Định nghĩa các phương pháp tính toán dùng trong tính chi phí khấu hao</value>
+  <value column="Help" original="The Depreciation Calculation Method window allows the user to define how adjustments to the fixed asset depreciation expense are handled">Cửa sổ Phương pháp tính khấu hao cho phép người dùng định nghĩa cách xử lý các điều chỉnh đối với chi phí khấu hao tài sản cố định</value>
+ </row>
+ <row id="53062" trl="Y">
+  <value column="Name" original="Charge Type">Loại chi phí</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53063" trl="Y">
+  <value column="Name" original="House Keeping">Dọn dẹp hệ thống</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53064" trl="Y">
+  <value column="Name" original="View MRP Records">Xem bản ghi MRP</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53069" trl="Y">
+  <value column="Name" original="Search Definition">Định nghĩa tìm kiếm</value>
+  <value column="Description" original="Define transactioncodes for the QuickSearch bar">Định nghĩa mã giao dịch cho thanh tìm kiếm nhanh</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53071" trl="Y">
+  <value column="Name" original="Import Price List">Nhập bảng giá</value>
+  <value column="Description" original="Import Price Lists">Nhập bảng giá</value>
+  <value column="Help" original="The Import Price List Window is an interim table which is used when importing external data into the system.  Selecting the 'Process' button will either add or modify the appropriate records.">Cửa sổ Nhập bảng giá là một bảng trung gian được sử dụng khi nhập dữ liệu từ bên ngoài vào hệ thống. Chọn nút 'Xử lý' sẽ thêm mới hoặc sửa đổi các bản ghi tương ứng.</value>
+ </row>
+ <row id="53078" trl="Y">
+  <value column="Name" original="Report Cube">Khối dữ liệu báo cáo</value>
+  <value column="Description" original="Define reporting cube for pre-calculation of summary accounting data.">Định nghĩa khối dữ liệu báo cáo để tính trước dữ liệu kế toán tổng hợp.</value>
+  <value column="Help" original="Summary data will be generated for each period of the selected calendar, grouped by the selected dimensions..">Dữ liệu tổng hợp sẽ được tạo cho từng kỳ của lịch đã chọn, được nhóm theo các chiều đã chọn..</value>
+ </row>
+ <row id="53085" trl="Y">
+  <value column="Name" original="MRP Notice (all)">Thông báo MRP (tất cả)</value>
+  <value column="Description" original="View all MRP Notices">Xem tất cả thông báo MRP</value>
+  <value column="Help" original="The system creates notices will running MRP process. In this window you can view them.&#10;">Hệ thống tạo các thông báo trong khi chạy tiến trình MRP. Trong cửa sổ này bạn có thể xem chúng.
+</value>
+ </row>
+ <row id="53086" trl="Y">
+  <value column="Name" original="My Unprocessed Documents">Chứng từ chưa xử lý của tôi</value>
+  <value column="Description" original="My Unprocessed Documents">Chứng từ chưa xử lý của tôi</value>
+  <value column="Help" original="View my unprocessed documents">Xem các chứng từ chưa xử lý của tôi</value>
+ </row>
+ <row id="53087" trl="Y">
+  <value column="Name" original="Unprocessed Documents (All)">Chứng từ chưa xử lý (Tất cả)</value>
+  <value column="Description" original="Unprocessed Documents (All)">Chứng từ chưa xử lý (Tất cả)</value>
+  <value column="Help" original="View all unprocessed documents">Xem tất cả các chứng từ chưa xử lý</value>
+ </row>
+ <row id="53097" trl="Y">
+  <value column="Name" original="Customer Return">Khách hàng trả hàng</value>
+  <value column="Description" original="Customer Return (Receipts)">Khách hàng trả hàng (Phiếu nhập)</value>
+  <value column="Help" original="The Customer Return Window defines the receipt of product or material from a Customer Return.">Cửa sổ Khách hàng trả hàng định nghĩa việc nhập kho sản phẩm hoặc nguyên vật liệu từ việc khách hàng trả hàng.</value>
+ </row>
+ <row id="53098" trl="Y">
+  <value column="Name" original="Return to Vendor">Trả hàng cho nhà cung cấp</value>
+  <value column="Description" original="Vendor Returns">Trả hàng nhà cung cấp</value>
+  <value column="Help" original="The Return to Vendor Window defines shipments made or to be made to a vendor as part of a return.">Cửa sổ Trả hàng cho nhà cung cấp định nghĩa các đợt xuất kho đã hoặc sẽ thực hiện cho nhà cung cấp như một phần của việc trả hàng.</value>
+ </row>
+ <row id="53099" trl="Y">
+  <value column="Name" original="Vendor RMA">Phiếu trả hàng nhà cung cấp (RMA)</value>
+  <value column="Description" original="Manage Return Material Authorization">Quản lý phiếu trả hàng (RMA)</value>
+  <value column="Help" original="A Return Material Authorization may be required to accept returns and to create Credit Memos">Phiếu trả hàng (RMA) có thể được yêu cầu để chấp nhận hàng trả lại và tạo giấy báo có</value>
+ </row>
+ <row id="53100" trl="Y">
+  <value column="Name" original="My Profile">Hồ sơ của tôi</value>
+  <value column="Description" original="My user information">Thông tin người dùng của tôi</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53101" trl="Y">
+  <value column="Name" original="Order Source">Nguồn đơn hàng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53102" trl="Y">
+  <value column="Name" original="Relation Type">Loại quan hệ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53113" trl="Y">
+  <value column="Name" original="Asset Addition">Ghi tăng tài sản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53114" trl="Y">
+  <value column="Name" original="Asset Disposal">Thanh lý tài sản</value>
+  <value column="Description" original="Dispose of Assets">Thanh lý tài sản</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53115" trl="Y">
+  <value column="Name" original="Asset Change Account">Thay đổi tài khoản tài sản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53117" trl="Y">
+  <value column="Name" original="Asset Funding Mode">Phương thức tài trợ tài sản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53118" trl="Y">
+  <value column="Name" original="Revaluation Asset">Đánh giá lại tài sản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53120" trl="Y">
+  <value column="Name" original="Imported Fixed Asset">Tài sản cố định đã nhập</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53121" trl="Y">
+  <value column="Name" original="Import Inventory Move">Nhập phiếu chuyển kho</value>
+  <value column="Description" original="This window allow import Inventory Move transaction">Cửa sổ này cho phép nhập giao dịch chuyển kho</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53124" trl="Y">
+  <value column="Name" original="Chart">Biểu đồ</value>
+  <value column="Description" original="Chart Definition">Định nghĩa biểu đồ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53125" trl="Y">
+  <value column="Name" original="Fact Reconciliation">Đối chiếu bút toán kế toán</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53127" trl="Y">
+  <value column="Name" original="Production (Single Product)">Sản xuất (Một sản phẩm)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53128" trl="Y">
+  <value column="Name" original="Parts and BOMs">Linh kiện và BOM</value>
+  <value column="Description" original="Maintain Bill of Materials">Quản lý định mức nguyên vật liệu (BOM)</value>
+  <value column="Help" original="The Bill of Materials Window defines all product bills of materials used by an organization for light manufacturing.">Cửa sổ Định mức nguyên vật liệu định nghĩa tất cả các định mức nguyên vật liệu sản phẩm được đơn vị sử dụng cho sản xuất nhẹ.</value>
+ </row>
+ <row id="53134" trl="Y">
+  <value column="Name" original="Cash Plan">Kế hoạch dòng tiền</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53149" trl="Y">
+  <value column="Name" original="Quality Test">Kiểm tra chất lượng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53150" trl="Y">
+  <value column="Name" original="Part Type">Loại bộ phận</value>
+  <value column="Description" original="Manufacturing Part Types">Loại linh kiện sản xuất</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53152" trl="Y">
+  <value column="Name" original="Contact">Liên hệ</value>
+  <value column="Description" original="Maintain Contacts">Quản lý người liên hệ</value>
+  <value column="Help" original="The Contact Window allows you to maintain Contacts who are individuals you deal with.  Contacts may also be internal or external users who can log into the system and have access to functionality via one or more roles.  A contact can also be a business partner contact.">Cửa sổ Người liên hệ cho phép bạn quản lý những người liên hệ là các cá nhân mà bạn giao dịch cùng. Người liên hệ cũng có thể là người dùng nội bộ hoặc bên ngoài có thể đăng nhập vào hệ thống và truy cập các chức năng thông qua một hoặc nhiều vai trò. Một người liên hệ cũng có thể là người liên hệ của đối tác.</value>
+ </row>
+ <row id="53153" trl="Y">
+  <value column="Name" original="Lead">Khách hàng tiềm năng</value>
+  <value column="Description" original="Maintain Leads">Quản lý đầu mối (Lead)</value>
+  <value column="Help" original="The Lead Window allows you to maintain Leads (can be Sales or Purchase). These are unqualified contacts to who you wish to recruit or market to. ">Cửa sổ Đầu mối (Lead) cho phép bạn quản lý các đầu mối (có thể là Bán hàng hoặc Mua hàng). Đây là những liên hệ chưa qua sàng lọc mà bạn muốn tiếp cận hoặc tiếp thị. </value>
+ </row>
+ <row id="53154" trl="Y">
+  <value column="Name" original="Sales Stage">Giai đoạn bán hàng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53155" trl="Y">
+  <value column="Name" original="Sales Opportunity">Cơ hội bán hàng</value>
+  <value column="Description" original="A potential sale">Một cơ hội bán hàng tiềm năng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53156" trl="Y">
+  <value column="Name" original="Sales Rep Dashboard">Bảng điều khiển nhân viên kinh doanh</value>
+  <value column="Description" original="The Sales Rep Dashboard provides a single location for managing sales opportunities">Bảng điều khiển nhân viên kinh doanh cung cấp một nơi tập trung để quản lý các cơ hội bán hàng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="53165" trl="Y">
+  <value column="Name" original="Customer">Khách hàng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200000" trl="Y">
+  <value column="Name" original="Toolbar Button">Nút thanh công cụ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200001" trl="Y">
+  <value column="Name" original="Role Toolbar Button Access">Quyền nút thanh công cụ theo vai trò</value>
+  <value column="Description" original="Maintain toolbar button access rule">Quản lý quy tắc truy cập nút trên thanh công cụ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200002" trl="Y">
+  <value column="Name" original="Password Rule">Quy tắc mật khẩu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200005" trl="Y">
+  <value column="Name" original="GL Journal">Bút toán tổng hợp</value>
+  <value column="Description" original="Enter and change Manual Journal Entries">Nhập và sửa các bút toán tổng hợp thủ công</value>
+  <value column="Help" original="The GL Journal Window allows you to enter and modify manual journal entries">Cửa sổ Bút toán tổng hợp cho phép bạn nhập và chỉnh sửa các bút toán thủ công</value>
+ </row>
+ <row id="200006" trl="Y">
+  <value column="Name" original="Dashboard Preference">Tùy chọn bảng điều khiển</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200008" trl="Y">
+  <value column="Name" original="POS Payment">Thanh toán POS</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200009" trl="Y">
+  <value column="Name" original="POS Tender Type">Loại thanh toán POS</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200012" trl="Y">
+  <value column="Name" original="Schedule">Lịch trình</value>
+  <value column="Description" original="Times for the scheduler">Thời gian cho bộ lập lịch</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200013" trl="Y">
+  <value column="Name" original="GL Journal Generator">Trình tạo bút toán tổng hợp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200015" trl="Y">
+  <value column="Name" original="Payment Processor">Cổng xử lý thanh toán</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200016" trl="Y">
+  <value column="Name" original="Active Session">Phiên đang hoạt động</value>
+  <value column="Description" original="List of Current Logged in user">Danh sách người dùng đang đăng nhập hiện tại</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200017" trl="Y">
+  <value column="Name" original="Payment Transaction">Giao dịch thanh toán</value>
+  <value column="Description" original="Payment Transactions">Giao dịch thanh toán</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200018" trl="Y">
+  <value column="Name" original="Online Transaction History">Lịch sử giao dịch trực tuyến</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200020" trl="Y">
+  <value column="Name" original="Setup Wizard Maintenance">Quản lý trình hướng dẫn thiết lập</value>
+  <value column="Description" original="Maintenance Setup Wizard window">Cửa sổ quản lý trình hướng dẫn thiết lập</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200022" trl="Y">
+  <value column="Name" original="Storage Provider">Nhà cung cấp lưu trữ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200023" trl="Y">
+  <value column="Name" original="Broadcast Message">Thông báo quảng bá</value>
+  <value column="Description" original="Broadcast Message">Thông báo quảng bá</value>
+  <value column="Help" original="Window allows to enter broadcast messages">Cửa sổ cho phép nhập thông báo chung (broadcast)</value>
+ </row>
+ <row id="200024" trl="Y">
+  <value column="Name" original="Shipping Processor">Trình xử lý vận chuyển</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200025" trl="Y">
+  <value column="Name" original="Shipment Package">Kiện hàng xuất giao</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200026" trl="Y">
+  <value column="Name" original="Commodity Shipment">Hàng hóa xuất giao</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200028" trl="Y">
+  <value column="Name" original="Shipping Processor Configuration">Cấu hình bộ xử lý vận chuyển</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200029" trl="Y">
+  <value column="Name" original="Shipper Configuration">Cấu hình đơn vị vận chuyển</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200030" trl="Y">
+  <value column="Name" original="Shipping Transaction">Giao dịch vận chuyển</value>
+  <value column="Description" original="Shipping Transactions">Giao dịch vận chuyển</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200031" trl="Y">
+  <value column="Name" original="Payments into Batch">Gom thanh toán vào lô</value>
+  <value column="Description" original="Process Payments">Xử lý thanh toán</value>
+  <value column="Help" original="The Process Payments Window allows you to enter payments for invoices.  If the payment is for a single invoice then it can be processed here.">Cửa sổ Xử lý thanh toán cho phép bạn nhập các khoản thanh toán cho hóa đơn. Nếu thanh toán cho một hóa đơn đơn lẻ thì có thể xử lý tại đây.</value>
+ </row>
+ <row id="200034" trl="Y">
+  <value column="Name" original="Context Help">Trợ giúp theo ngữ cảnh</value>
+  <value column="Description" original="Maintain Context Helps">Quản lý trợ giúp theo ngữ cảnh</value>
+  <value column="Help" original="The Context Help window defines the context help message text to display in the help pane. It is for Web UI only.">Cửa sổ Trợ giúp theo ngữ cảnh định nghĩa nội dung thông báo trợ giúp để hiển thị trong khung trợ giúp. Chức năng này chỉ dành cho giao diện Web.</value>
+ </row>
+ <row id="200036" trl="Y">
+  <value column="Name" original="1099 Box">Mục 1099</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200043" trl="Y">
+  <value column="Name" original="Cost Adjustment">Điều chỉnh giá vốn</value>
+  <value column="Description" original="Enter Inventory Cost Adjustment">Nhập điều chỉnh giá vốn tồn kho</value>
+  <value column="Help" original="The Cost Adjustment Window allow user to enter cost adjustment for products">Cửa sổ Điều chỉnh giá vốn cho phép người dùng nhập điều chỉnh giá vốn cho sản phẩm</value>
+ </row>
+ <row id="200044" trl="Y">
+  <value column="Name" original="Tax Provider Configuration">Cấu hình nhà cung cấp thuế</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200045" trl="Y">
+  <value column="Name" original="Tax Provider">Nhà cung cấp thuế</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200046" trl="Y">
+  <value column="Name" original="Address Validation Configuration">Cấu hình xác thực địa chỉ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200047" trl="Y">
+  <value column="Name" original="Address Validation">Xác thực địa chỉ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200048" trl="Y">
+  <value column="Name" original="Address Transaction">Giao dịch xác thực địa chỉ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200049" trl="Y">
+  <value column="Name" original="Status Line">Dòng trạng thái</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200054" trl="Y">
+  <value column="Name" original="Dummy">Tạm (Dummy)</value>
+  <value column="Description" original="This window if for save preference for process parameter panel and info window in case open from menu (stand alone window)">Cửa sổ này dùng để lưu tùy chọn cho bảng tham số tiến trình và cửa sổ tra cứu trong trường hợp mở từ menu (cửa sổ độc lập)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200059" trl="Y">
+  <value column="Name" original="Recurring Group">Nhóm định kỳ</value>
+  <value column="Description" original="Recurring Group">Nhóm định kỳ</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200061" trl="Y">
+  <value column="Name" original="Country Group">Nhóm quốc gia</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200063" trl="Y">
+  <value column="Name" original="Import Template">Mẫu nhập dữ liệu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200073" trl="Y">
+  <value column="Name" original="User Preference">Tùy chọn người dùng</value>
+  <value column="Description" original="This window is use to set up the preferences entries for each user.">Cửa sổ này dùng để thiết lập các mục tùy chọn cho từng người dùng.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200074" trl="Y">
+  <value column="Name" original="Locator Type">Loại vị trí kho</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200086" trl="Y">
+  <value column="Name" original="CSS Style">Kiểu CSS</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200087" trl="Y">
+  <value column="Name" original="Field Suggestions">Gợi ý trường</value>
+  <value column="Description" original="Suggestions for field name, description and help.">Đề xuất cho tên trường, mô tả và trợ giúp.</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200088" trl="Y">
+  <value column="Name" original="Context Help Suggestion">Gợi ý trợ giúp ngữ cảnh</value>
+  <value column="Description" original="Review context help suggestion from tenant">Xem xét đề xuất trợ giúp theo ngữ cảnh từ doanh nghiệp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200089" trl="Y">
+  <value column="Name" original="Post-it">Ghi chú dán (Post-it)</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200090" trl="Y">
+  <value column="Name" original="Document Status">Trạng thái chứng từ</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200092" trl="Y">
+  <value column="Name" original="All Tenants">Tất cả doanh nghiệp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200093" trl="Y">
+  <value column="Name" original="All Users">Tất cả người dùng</value>
+  <value column="Description" original="Users from All Tenants">Người dùng từ tất cả doanh nghiệp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200095" trl="Y">
+  <value column="Name" original="Process Customization">Tùy biến tiến trình</value>
+  <value column="Description" original="Define Process Customization for Role/User">Định nghĩa tùy chỉnh tiến trình cho Vai trò/Người dùng</value>
+  <value column="Help" original="The customization values defined here overwrite/replace the default system definition if defined.">Các giá trị tùy chỉnh được định nghĩa tại đây sẽ ghi đè/thay thế định nghĩa hệ thống mặc định nếu được thiết lập.</value>
+ </row>
+ <row id="200100" trl="Y">
+  <value column="Name" original="Print Header/Footer">In đầu trang/chân trang</value>
+  <value column="Description" original="Maintain Print Header/Footer">Quản lý đầu trang/chân trang bản in</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200105" trl="Y">
+  <value column="Name" original="Bank/Cash Transfer">Chuyển khoản ngân hàng/tiền mặt</value>
+  <value column="Description" original="Manage Bank Transfer">Quản lý chuyển khoản ngân hàng</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200107" trl="Y">
+  <value column="Name" original="All User Roles">Tất cả vai trò người dùng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200108" trl="Y">
+  <value column="Name" original="All Roles">Tất cả vai trò</value>
+  <value column="Description" original="Roles from All Tenants">Vai trò từ tất cả doanh nghiệp</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200109" trl="Y">
+  <value column="Name" original="User Queries">Truy vấn người dùng</value>
+  <value column="Description" original="View and maintain saved queries">Xem và quản lý các truy vấn đã lưu</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200110" trl="Y">
+  <value column="Name" original="Info Window Customization">Tùy biến cửa sổ tra cứu</value>
+  <value column="Description" original="Define Info Window Customization for Role/User">Định nghĩa tùy chỉnh cửa sổ tra cứu cho Vai trò/Người dùng</value>
+  <value column="Help" original="The customization values defined here overwrite/replace the default system definition if defined.">Các giá trị tùy chỉnh được định nghĩa tại đây sẽ ghi đè/thay thế định nghĩa hệ thống mặc định nếu được thiết lập.</value>
+ </row>
+ <row id="200111" trl="Y">
+  <value column="Name" original="Menu user favourites">Menu yêu thích của người dùng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200112" trl="Y">
+  <value column="Name" original="Authorization Provider">Nhà cung cấp ủy quyền</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200113" trl="Y">
+  <value column="Name" original="Authorization Credential">Thông tin xác thực ủy quyền</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200114" trl="Y">
+  <value column="Name" original="MFA Method">Phương thức MFA</value>
+  <value column="Description" original="Multi-factor Authentication Method">Phương thức xác thực đa yếu tố (MFA)</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200115" trl="Y">
+  <value column="Name" original="MFA Registered Device">Thiết bị MFA đã đăng ký</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200116" trl="Y">
+  <value column="Name" original="MFA Registration">Đăng ký MFA</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200117" trl="Y">
+  <value column="Name" original="MFA Rule">Quy tắc MFA</value>
+  <value column="Description" original="Multi-factor Authentication Rule">Quy tắc xác thực đa yếu tố</value>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200118" trl="Y">
+  <value column="Name" original="SMTP Server">Máy chủ SMTP</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200119" trl="Y">
+  <value column="Name" original="Customization of the Wlistbox">Tùy chỉnh Wlistbox</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200120" trl="Y">
+  <value column="Name" original="Tenant level messages">Thông báo cấp doanh nghiệp</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200123" trl="Y">
+  <value column="Name" original="Drill Rule">Quy tắc truy xuất</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200128" trl="Y">
+  <value column="Name" original="Label Category">Nhóm nhãn</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200129" trl="Y">
+  <value column="Name" original="Label">Nhãn</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200130" trl="Y">
+  <value column="Name" original="Label Assignment">Gán nhãn</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200132" trl="Y">
+  <value column="Name" original="SSO Configuration">Cấu hình SSO</value>
+  <value column="Description" original="Single sign-on Configuration">Cấu hình đăng nhập một lần (SSO)</value>
+  <value column="Help" original="Single sign-on is an authentication scheme that allows a user to log in with a single ID to any of several related, yet independent, software systems.">Đăng nhập một lần (Single sign-on) là cơ chế xác thực cho phép người dùng đăng nhập bằng một ID duy nhất vào bất kỳ hệ thống phần mềm nào trong nhiều hệ thống liên quan nhưng độc lập.</value>
+ </row>
+ <row id="200137" trl="Y">
+  <value column="Name" original="Verify Migration">Kiểm tra di trú dữ liệu</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200138" trl="Y">
+  <value column="Name" original="Test UU Based Table">Bảng kiểm thử dựa trên UU</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200139" trl="Y">
+  <value column="Name" original="Test UU Detail">Chi tiết kiểm thử UU</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200140" trl="Y">
+  <value column="Name" original="Document Base Type Group">Nhóm loại chứng từ cơ bản</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200141" trl="Y">
+  <value column="Name" original="Model Generator Template">Mẫu trình sinh mô hình</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200147" trl="Y">
+  <value column="Name" original="Private Access">Quyền truy cập riêng tư</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200148" trl="Y">
+  <value column="Name" original="Department">Phòng ban</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200149" trl="Y">
+  <value column="Name" original="Cost Center">Trung tâm chi phí</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200150" trl="Y">
+  <value column="Name" original="Dynamic Validation per Table">Xác thực động theo bảng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200151" trl="Y">
+  <value column="Name" original="Theme Customization">Tùy chỉnh giao diện</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200155" trl="Y">
+  <value column="Name" original="Required Plugin">Plugin bắt buộc</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200157" trl="Y">
+  <value column="Name" original="Table Attribute Instance">Thể hiện thuộc tính bảng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200158" trl="Y">
+  <value column="Name" original="Role Template">Mẫu vai trò</value>
+  <value column="Description" original="Maintain role templates">Quản lý mẫu vai trò</value>
+  <value column="Help" original="The Role Template Window allows you to define role templates for inclusion by role.  &#10;Note that access information is cached and requires re-login or reset of cache.">Cửa sổ Mẫu vai trò cho phép bạn định nghĩa các mẫu vai trò để gộp vào vai trò.
+Lưu ý rằng thông tin quyền truy cập được lưu vào bộ nhớ đệm và cần đăng nhập lại hoặc xóa bộ nhớ đệm.</value>
+ </row>
+ <row id="200159" trl="Y">
+  <value column="Name" original="User defined Form">Biểu mẫu người dùng tự định nghĩa</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+ <row id="200160" trl="Y">
+  <value column="Name" original="Extension Registry">Danh bạ phần mở rộng</value>
+  <value column="Description" original="Manages the registry of bundled and external extensions">Quản lý danh bạ các phần mở rộng tích hợp sẵn và bên ngoài</value>
+  <value column="Help" original="Maintains a record of all extensions installed in the system, whether bundled or external. It stores the JSON manifest , tracks the current deployment state (e.g., Installing, Installed, Disabled) , and helps validate dependencies before deployment.">Lưu giữ bản ghi của tất cả phần mở rộng đã cài đặt trong hệ thống, dù được tích hợp sẵn hay từ bên ngoài. Cửa sổ này lưu tệp kê khai JSON, theo dõi trạng thái triển khai hiện tại (ví dụ: Đang cài đặt, Đã cài đặt, Đã vô hiệu hóa) và giúp kiểm tra các phần phụ thuộc trước khi triển khai.</value>
+ </row>
+ <row id="200164" trl="Y">
+  <value column="Name" original="Sales Pipeline">Phễu bán hàng</value>
+  <value column="Description" original=""/>
+  <value column="Help" original=""/>
+ </row>
+</idempiereTrl>

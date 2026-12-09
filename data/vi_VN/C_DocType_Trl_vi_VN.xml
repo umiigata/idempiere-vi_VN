@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="C_DocType">
+ <row id="0" trl="Y">
+  <value column="Name" original="** New **">** Mới **</value>
+  <value column="PrintName" original="** New **">** Mới **</value>
+  <value column="DocumentNote" original="** NO INVOICE **">** KHÔNG HÓA ĐƠN **</value>
+ </row>
+ <row id="115" trl="Y">
+  <value column="Name" original="GL Journal">Bút toán tổng hợp</value>
+  <value column="PrintName" original="Journal">Bút toán</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="116" trl="Y">
+  <value column="Name" original="AR Invoice">Hóa đơn bán hàng</value>
+  <value column="PrintName" original="Invoice">Hóa đơn</value>
+  <value column="DocumentNote" original="Document Type Note for general and promotional text.">Ghi chú loại chứng từ cho nội dung chung và khuyến mãi.</value>
+ </row>
+ <row id="117" trl="Y">
+  <value column="Name" original="AR Invoice Indirect">Hóa đơn bán hàng gián tiếp</value>
+  <value column="PrintName" original="Invoice">Hóa đơn</value>
+  <value column="DocumentNote" original="Document Type Note for general and promotional text.">Ghi chú loại chứng từ cho nội dung chung và khuyến mãi.</value>
+ </row>
+ <row id="118" trl="Y">
+  <value column="Name" original="AR Credit Memo">Giấy báo có bán hàng (AR)</value>
+  <value column="PrintName" original="Credit Memo">Giấy báo có</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="119" trl="Y">
+  <value column="Name" original="AR Receipt">Phiếu thu</value>
+  <value column="PrintName" original="Receipt">Phiếu nhập kho</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="120" trl="Y">
+  <value column="Name" original="MM Shipment">Phiếu xuất kho giao hàng</value>
+  <value column="PrintName" original="Delivery Note">Phiếu giao hàng</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="121" trl="Y">
+  <value column="Name" original="MM Shipment Indirect">Phiếu xuất kho gián tiếp</value>
+  <value column="PrintName" original="Delivery Note">Phiếu giao hàng</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="122" trl="Y">
+  <value column="Name" original="MM Receipt">Phiếu nhập kho</value>
+  <value column="PrintName" original="Vendor Delivery">Phiếu giao hàng nhà cung cấp</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="123" trl="Y">
+  <value column="Name" original="AP Invoice">Hóa đơn mua hàng</value>
+  <value column="PrintName" original="Vendor Invoice">Hóa đơn mua hàng</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="124" trl="Y">
+  <value column="Name" original="AP CreditMemo">Giấy báo có phải trả</value>
+  <value column="PrintName" original="Vendor Credit Memo">Giấy báo có nhà cung cấp</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="125" trl="Y">
+  <value column="Name" original="AP Payment">Phiếu chi</value>
+  <value column="PrintName" original="Vendor Payment">Phiếu chi nhà cung cấp</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="126" trl="Y">
+  <value column="Name" original="Purchase Order">Đơn mua hàng</value>
+  <value column="PrintName" original="Purchase Order">Đơn mua hàng</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="127" trl="Y">
+  <value column="Name" original="Purchase Requisition">Yêu cầu mua hàng</value>
+  <value column="PrintName" original="Purchase Requisition">Yêu cầu mua hàng</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="128" trl="Y">
+  <value column="Name" original="Quotation">Báo giá</value>
+  <value column="PrintName" original="Quotation">Báo giá</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="129" trl="Y">
+  <value column="Name" original="Proposal">Báo giá</value>
+  <value column="PrintName" original="Proposal">Báo giá</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="130" trl="Y">
+  <value column="Name" original="Prepay Order">Đơn hàng trả trước</value>
+  <value column="PrintName" original="Prepay Order">Đơn hàng trả trước</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="131" trl="Y">
+  <value column="Name" original="Customer Return Material">Khách hàng trả hàng</value>
+  <value column="PrintName" original="Customer Return Material Authorization">Phiếu trả hàng của khách hàng (RMA)</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="132" trl="Y">
+  <value column="Name" original="Standard Order">Đơn hàng chuẩn</value>
+  <value column="PrintName" original="Order Confirmation">Xác nhận đơn hàng</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="133" trl="Y">
+  <value column="Name" original="On Credit Order">Đơn hàng ghi nợ</value>
+  <value column="PrintName" original="Order Confirmation">Xác nhận đơn hàng</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="134" trl="Y">
+  <value column="Name" original="Warehouse Order">Đơn hàng xuất kho</value>
+  <value column="PrintName" original="Order Confirmation">Xác nhận đơn hàng</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="135" trl="Y">
+  <value column="Name" original="POS Order">Đơn hàng POS</value>
+  <value column="PrintName" original="Order Confirmation">Xác nhận đơn hàng</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="136" trl="Y">
+  <value column="Name" original="Project Issue">Xuất dùng cho dự án</value>
+  <value column="PrintName" original="Project Issue">Xuất dùng cho dự án</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="137" trl="Y">
+  <value column="Name" original="Payment Allocation">Phân bổ thanh toán</value>
+  <value column="PrintName" original="Payment Allocation">Phân bổ thanh toán</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="138" trl="Y">
+  <value column="Name" original="Match Invoice">Đối chiếu hóa đơn</value>
+  <value column="PrintName" original="Match Invoice">Đối chiếu hóa đơn</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="139" trl="Y">
+  <value column="Name" original="Material Production">Sản xuất vật tư</value>
+  <value column="PrintName" original="Material Production">Sản xuất vật tư</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="140" trl="Y">
+  <value column="Name" original="GL Document">Chứng từ sổ cái</value>
+  <value column="PrintName" original="GL Document">Chứng từ sổ cái</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="141" trl="Y">
+  <value column="Name" original="Cash Journal">Sổ quỹ tiền mặt</value>
+  <value column="PrintName" original="Cash Journal">Sổ quỹ tiền mặt</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="142" trl="Y">
+  <value column="Name" original="Match PO">Đối chiếu PO</value>
+  <value column="PrintName" original="Match PO">Đối chiếu PO</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="143" trl="Y">
+  <value column="Name" original="Material Movement">Chuyển kho vật tư</value>
+  <value column="PrintName" original="Material Movement">Chuyển kho vật tư</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="144" trl="Y">
+  <value column="Name" original="Material Physical Inventory">Kiểm kê vật tư thực tế</value>
+  <value column="PrintName" original="Material Physical Inventory">Kiểm kê vật tư thực tế</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="145" trl="Y">
+  <value column="Name" original="AR Pro Forma Invoice">Hóa đơn chiếu lệ bán hàng</value>
+  <value column="PrintName" original="AR Pro Forma Invoice">Hóa đơn chiếu lệ bán hàng</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="146" trl="Y">
+  <value column="Name" original="Bank Statement">Sổ phụ ngân hàng</value>
+  <value column="PrintName" original="Bank Statement">Sổ phụ ngân hàng</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="147" trl="Y">
+  <value column="Name" original="MM Receipt with Confirmation">Phiếu nhập kho có xác nhận</value>
+  <value column="PrintName" original="Vendor Delivery">Phiếu giao hàng nhà cung cấp</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="148" trl="Y">
+  <value column="Name" original="MM Shipment with Pick">Phiếu xuất kho có lấy hàng</value>
+  <value column="PrintName" original="Delivery Note">Phiếu giao hàng</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="149" trl="Y">
+  <value column="Name" original="MM Customer Return">Nhập kho khách hàng trả hàng</value>
+  <value column="PrintName" original="Return Material">Trả hàng vật tư</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="150" trl="Y">
+  <value column="Name" original="Vendor Return Material">Trả hàng nhà cung cấp</value>
+  <value column="PrintName" original="Vendor Return Material Authorization">Phiếu trả hàng nhà cung cấp (RMA)</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="151" trl="Y">
+  <value column="Name" original="MM Vendor Return">Xuất kho trả nhà cung cấp</value>
+  <value column="PrintName" original="Vendor Return Material">Trả hàng nhà cung cấp</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50000" trl="Y">
+  <value column="Name" original="Payroll">Bảng lương</value>
+  <value column="PrintName" original="Payroll">Bảng lương</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50001" trl="Y">
+  <value column="Name" original="GL Journal Batch">Lô bút toán tổng hợp</value>
+  <value column="PrintName" original="Journal Batch">Lô bút toán</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50002" trl="Y">
+  <value column="Name" original="Manufacturing Order">Lệnh sản xuất</value>
+  <value column="PrintName" original="Manufacturing Order">Lệnh sản xuất</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50010" trl="Y">
+  <value column="Name" original="Maintenance Order">Lệnh bảo trì</value>
+  <value column="PrintName" original="Maintenance Order">Lệnh bảo trì</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50011" trl="Y">
+  <value column="Name" original="Quality Order">Lệnh kiểm tra chất lượng</value>
+  <value column="PrintName" original="Quality Order">Lệnh kiểm tra chất lượng</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50012" trl="Y">
+  <value column="Name" original="Distribution Order">Lệnh điều chuyển</value>
+  <value column="PrintName" original="Distribution Order">Lệnh điều chuyển</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="50013" trl="Y">
+  <value column="Name" original="Manufacturing Cost Collector">Tập hợp chi phí sản xuất</value>
+  <value column="PrintName" original="Manufacturing Cost Collector">Tập hợp chi phí sản xuất</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="200000" trl="Y">
+  <value column="Name" original="Internal Use Inventory">Xuất dùng nội bộ</value>
+  <value column="PrintName" original="Internal Use Inventory">Xuất dùng nội bộ</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="200001" trl="Y">
+  <value column="Name" original="Asset Addition">Ghi tăng tài sản</value>
+  <value column="PrintName" original="Asset Addition">Ghi tăng tài sản</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="200002" trl="Y">
+  <value column="Name" original="Asset Depreciation">Khấu hao tài sản</value>
+  <value column="PrintName" original="Asset Depreciation">Khấu hao tài sản</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="200003" trl="Y">
+  <value column="Name" original="Asset Disposal">Thanh lý tài sản</value>
+  <value column="PrintName" original="Asset Disposal">Thanh lý tài sản</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="200004" trl="Y">
+  <value column="Name" original="Cost Adjustment">Điều chỉnh giá vốn</value>
+  <value column="PrintName" original="Cost Adjustment">Điều chỉnh giá vốn</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="200026" trl="Y">
+  <value column="Name" original="Warehouse Purchase Order">Đơn mua hàng theo kho</value>
+  <value column="PrintName" original="Warehouse Purchase Order">Đơn mua hàng theo kho</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+ <row id="200027" trl="Y">
+  <value column="Name" original="Point of Purchase Order">Đơn mua hàng tại quầy</value>
+  <value column="PrintName" original="POP Order">Đơn mua hàng tại quầy (POP)</value>
+  <value column="DocumentNote" original=""/>
+ </row>
+</idempiereTrl>

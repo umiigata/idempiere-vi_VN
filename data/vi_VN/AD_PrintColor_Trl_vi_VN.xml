@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--iDempiere(r) Vietnamese translation (vi_VN)--><!--<!DOCTYPE idempiereTrl PUBLIC "-//iDempiere//DTD iDempiere Translation 1.0//EN" "https://raw.githubusercontent.com/idempiere/idempiere/refs/heads/master/utils_dev/trl/idempiereTrl.dtd">--><idempiereTrl language="vi_VN" table="AD_PrintColor">
+ <row id="100" trl="Y">
+  <value column="Name" original="Black">Đen</value>
+ </row>
+ <row id="102" trl="Y">
+  <value column="Name" original="Red">Đỏ</value>
+ </row>
+ <row id="103" trl="Y">
+  <value column="Name" original="Green">Xanh lục</value>
+ </row>
+ <row id="104" trl="Y">
+  <value column="Name" original="Blue">Xanh dương</value>
+ </row>
+ <row id="105" trl="Y">
+  <value column="Name" original="Gray dark">Xám đậm</value>
+ </row>
+ <row id="106" trl="Y">
+  <value column="Name" original="Gray">Xám</value>
+ </row>
+ <row id="107" trl="Y">
+  <value column="Name" original="Gray light">Xám nhạt</value>
+ </row>
+ <row id="108" trl="Y">
+  <value column="Name" original="White">Trắng</value>
+ </row>
+ <row id="109" trl="Y">
+  <value column="Name" original="Cyan">Xanh lơ</value>
+ </row>
+ <row id="110" trl="Y">
+  <value column="Name" original="Magenta">Đỏ tía</value>
+ </row>
+ <row id="111" trl="Y">
+  <value column="Name" original="Orange">Cam</value>
+ </row>
+ <row id="112" trl="Y">
+  <value column="Name" original="Pink">Hồng</value>
+ </row>
+ <row id="113" trl="Y">
+  <value column="Name" original="Yellow">Vàng</value>
+ </row>
+ <row id="114" trl="Y">
+  <value column="Name" original="Blue dark">Xanh dương đậm</value>
+ </row>
+ <row id="115" trl="Y">
+  <value column="Name" original="Gray white">Xám trắng</value>
+ </row>
+ <row id="116" trl="Y">
+  <value column="Name" original="Green dark">Xanh lá đậm</value>
+ </row>
+ <row id="117" trl="Y">
+  <value column="Name" original="Green black">Xanh lá đen</value>
+ </row>
+ <row id="119" trl="Y">
+  <value column="Name" original="Blue black">Xanh dương đen</value>
+ </row>
+ <row id="120" trl="Y">
+  <value column="Name" original="Brown">Nâu</value>
+ </row>
+ <row id="121" trl="Y">
+  <value column="Name" original="Brown dark">Nâu đậm</value>
+ </row>
+ <row id="200000" trl="Y">
+  <value column="Name" original="Metabase Red">Đỏ Metabase</value>
+ </row>
+ <row id="200001" trl="Y">
+  <value column="Name" original="Metabase Yellow">Vàng Metabase</value>
+ </row>
+ <row id="200002" trl="Y">
+  <value column="Name" original="Metabase Green">Xanh lá Metabase</value>
+ </row>
+</idempiereTrl>
