@@ -13,6 +13,14 @@ import xml.etree.ElementTree as ET
 XML_DIR = "data/vi_VN"
 ZIP_OUT = "vi_VN.zip"
 PH = re.compile(r"\{\d+[^}]*\}|@[#$]?[A-Za-z_][A-Za-z0-9_.#$:]*@|%[sdf]|\$\{[^}]*\}|</?[A-Za-z][^<>]*>|\\n")
+COL_LIMITS = {
+    "Name": 60, "PrintName": 60, "PO_Name": 60, "PO_PrintName": 60,
+    "RegionName": 60, "Title": 60, "DomainLabel": 60, "RangeLabel": 60,
+    "PrintNameSuffix": 60, "Greeting": 60,
+    "Description": 255, "PO_Description": 255, "Placeholder": 255,
+    "Placeholder2": 255, "Meta_Keywords": 255,
+    "CurSymbol": 10, "UOMSymbol": 10, "TaxIndicator": 10,
+}
 
 
 def iter_rows():
@@ -30,7 +38,7 @@ def iter_rows():
 
 def cmd_check():
     files = sorted(glob.glob(os.path.join(XML_DIR, "*.xml")))
-    bad_xml = bad_ph = empty_vi = total = 0
+    bad_xml = bad_ph = empty_vi = too_long = total = 0
     for path in files:
         try:
             root = ET.parse(path).getroot()
@@ -44,13 +52,18 @@ def cmd_check():
                 if not en.strip():
                     continue
                 total += 1
+                col = v.get("column")
+                lim = COL_LIMITS.get(col, 2000)
                 if not vi.strip():
                     empty_vi += 1
                 elif sorted(PH.findall(en)) != sorted(PH.findall(vi)):
                     bad_ph += 1
-                    print(f"[PLACEHOLDER] {os.path.basename(path)} id={row.get('id')} {v.get('column')}: {en[:60]} -> {vi[:60]}")
-    print(f"Đã kiểm tra {len(files)} file ({total} giá trị): XML lỗi={bad_xml}, rỗng={empty_vi}, lệch placeholder={bad_ph}")
-    return 0 if (bad_xml == 0 and empty_vi == 0 and bad_ph == 0) else 1
+                    print(f"[PLACEHOLDER] {os.path.basename(path)} id={row.get('id')} {col}: {en[:60]} -> {vi[:60]}")
+                elif len(vi) > lim:
+                    too_long += 1
+                    print(f"[QUÁ DÀI] {os.path.basename(path)} id={row.get('id')} {col}: {len(vi)} > {lim}")
+    print(f"Đã kiểm tra {len(files)} file ({total} giá trị): XML lỗi={bad_xml}, rỗng={empty_vi}, lệch placeholder={bad_ph}, quá dài={too_long}")
+    return 0 if (bad_xml == 0 and empty_vi == 0 and bad_ph == 0 and too_long == 0) else 1
 
 
 def cmd_search(kw):

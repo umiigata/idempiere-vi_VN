@@ -1132,41 +1132,25 @@ Nó trả lời câu hỏi: các thành phần của sản phẩm là gì?</valu
  <row id="53008" trl="Y">
   <value column="Name" original="MRP Notice">Thông báo MRP</value>
   <value column="Description" original="View MRP Notices">Xem thông báo MRP</value>
-  <value column="Help" original="The system creates messages while performing processes. In this window you can view them.&#10;&#10;MRP Notice&#10;It is a group of messages generated for the MRP process. It indicates to the scheduler the actions he needs to do to reach the Master Production Schedule. The action messages are set as notices for the planner when he sign up the Compiere session.&#10;&#10;The possible action messages are:&#10;&#10;MRP Code&#9; Action Message&#10;MRP - 001&#9; Beginning Quantity Less Than Zero.&#10;MRP - 020&#9; Create - A Supply Order should be created to satisfy a negative projected on hand balance.&#10;This message is only generate if Create Plan is No or if a new requirement appears the time fence.&#10;&#10;MRP - 030&#9; De Expedite - Indicates that a scheduled supply order is due before it is needed&#10;and should be delayed, or demand rescheduled to an earlier date.&#10;&#10;MRP - 040&#9; Expedite - Indicates that a scheduled supply order is due after is needed&#10;and should be rescheduled to an earlier date, or demand rescheduled to a later date.&#10;&#10;MRP - 050&#9; Cancel - Indicate that a scheduled supply order is no longer needed and should be deleted.&#10;MRP - 060&#9; Release Due For - Indicate that a schedule order should be released.&#10;MRP - 070&#9; Release Past Due For - Indicate that a supply order was not released when it was due,&#10;and should be either released or expedited now, or the demand rescheduled for a later date.&#10;&#10;MRP - 080&#9; Quantity Less than Minimum - Indicates that a supply order was created for&#10;a quantity less than the minimum quantity set in the product planning&#10;&#10;MRP - 090&#9; Quantity Less than Maximum - Indicates that a supply order was created for a quantity&#10;for a quantity greater than than maximum quantity set in the product planning&#10;&#10;MRP - 100&#9; Past Due Time Fence - Indicates that there is an unsatisfied material requirement inside&#10;the planning time fence for this item. You should either manually schedule and expedite orders to&#10;&#10;fill this demand or delay fulfillment of the requirement that created the demand.&#10;&#10;MRP - 110&#9; No exists Dem">Hệ thống tạo các thông điệp trong quá trình thực hiện tiến trình. Trong cửa sổ này bạn có thể xem chúng.
+  <value column="Help" original="The system creates messages while performing processes. In this window you can view them.&#10;&#10;MRP Notice&#10;It is a group of messages generated for the MRP process. It indicates to the scheduler the actions he needs to do to reach the Master Production Schedule. The action messages are set as notices for the planner when he sign up the Compiere session.&#10;&#10;The possible action messages are:&#10;&#10;MRP Code&#9; Action Message&#10;MRP - 001&#9; Beginning Quantity Less Than Zero.&#10;MRP - 020&#9; Create - A Supply Order should be created to satisfy a negative projected on hand balance.&#10;This message is only generate if Create Plan is No or if a new requirement appears the time fence.&#10;&#10;MRP - 030&#9; De Expedite - Indicates that a scheduled supply order is due before it is needed&#10;and should be delayed, or demand rescheduled to an earlier date.&#10;&#10;MRP - 040&#9; Expedite - Indicates that a scheduled supply order is due after is needed&#10;and should be rescheduled to an earlier date, or demand rescheduled to a later date.&#10;&#10;MRP - 050&#9; Cancel - Indicate that a scheduled supply order is no longer needed and should be deleted.&#10;MRP - 060&#9; Release Due For - Indicate that a schedule order should be released.&#10;MRP - 070&#9; Release Past Due For - Indicate that a supply order was not released when it was due,&#10;and should be either released or expedited now, or the demand rescheduled for a later date.&#10;&#10;MRP - 080&#9; Quantity Less than Minimum - Indicates that a supply order was created for&#10;a quantity less than the minimum quantity set in the product planning&#10;&#10;MRP - 090&#9; Quantity Less than Maximum - Indicates that a supply order was created for a quantity&#10;for a quantity greater than than maximum quantity set in the product planning&#10;&#10;MRP - 100&#9; Past Due Time Fence - Indicates that there is an unsatisfied material requirement inside&#10;the planning time fence for this item. You should either manually schedule and expedite orders to&#10;&#10;fill this demand or delay fulfillment of the requirement that created the demand.&#10;&#10;MRP - 110&#9; No exists Dem">Hệ thống tạo các thông điệp trong quá trình thực hiện tiến trình. Bạn có thể xem chúng tại cửa sổ này.
 
 Thông báo MRP
-Đây là nhóm các thông điệp được tạo cho tiến trình MRP. Nó chỉ ra cho người lập lịch các hành động cần thực hiện để đạt được Kế hoạch sản xuất tổng thể (MPS). Các thông điệp hành động được thiết lập làm thông báo cho người lập kế hoạch khi đăng nhập phiên làm việc Compiere.
+Nhóm thông điệp của tiến trình MRP, chỉ ra cho người lập lịch các hành động cần thực hiện để đạt Kế hoạch sản xuất tổng thể (MPS). Các thông điệp hành động được gửi tới người lập kế hoạch khi đăng nhập.
 
-Các thông điệp hành động có thể có là:
+Các thông điệp hành động:
 
-Mã MRP	 Thông điệp hành động
-MRP - 001	 Số lượng đầu kỳ nhỏ hơn không.
-MRP - 020	 Tạo mới (Create) - Cần tạo một lệnh cung ứng để bù đắp số dư tồn kho dự kiến bị âm.
-Thông báo này chỉ được tạo nếu Tạo kế hoạch (Create Plan) là Không hoặc có nhu cầu mới xuất hiện trong hàng rào thời gian.
-
-MRP - 030	 Giãn tiến độ (De Expedite) - Cho biết một lệnh cung ứng đã lên lịch sẽ đến hạn trước khi cần
-và nên được lùi lại, hoặc dời nhu cầu sang ngày sớm hơn.
-
-MRP - 040	 Đẩy nhanh (Expedite) - Cho biết một lệnh cung ứng đã lên lịch đến hạn sau thời điểm cần
-và nên được dời lịch sang ngày sớm hơn, hoặc dời nhu cầu sang ngày muộn hơn.
-
-MRP - 050	 Hủy (Cancel) - Cho biết một lệnh cung ứng đã lên lịch không còn cần thiết và nên bị xóa.
-MRP - 060	 Phát hành đến hạn (Release Due For) - Cho biết một lệnh đã lên lịch cần được phát hành.
-MRP - 070	 Phát hành quá hạn (Release Past Due For) - Cho biết một lệnh cung ứng đã không được phát hành khi đến hạn,
-và cần được phát hành hoặc đẩy nhanh ngay bây giờ, hoặc dời nhu cầu sang ngày muộn hơn.
-
-MRP - 080	 Số lượng nhỏ hơn tối thiểu (Quantity Less than Minimum) - Cho biết một lệnh cung ứng đã được tạo với
-số lượng nhỏ hơn số lượng tối thiểu được thiết lập trong dữ liệu hoạch định sản phẩm
-
-MRP - 090	 Số lượng lớn hơn tối đa (Quantity Less than Maximum) - Cho biết một lệnh cung ứng đã được tạo với số lượng
-lớn hơn số lượng tối đa được thiết lập trong dữ liệu hoạch định sản phẩm
-
-MRP - 100	 Quá hạn hàng rào thời gian (Past Due Time Fence) - Cho biết có một nhu cầu nguyên vật liệu chưa được đáp ứng nằm trong
-hàng rào thời gian hoạch định cho mặt hàng này. Bạn nên tự lập lịch và đẩy nhanh các lệnh để
-
-đáp ứng nhu cầu này hoặc trì hoãn việc thực hiện yêu cầu đã tạo ra nhu cầu đó.
-
-MRP - 110	 Không tồn tại nhu cầu (No exists Dem)</value>
+Mã MRP	Thông điệp hành động
+MRP - 001	Số lượng đầu kỳ nhỏ hơn không.
+MRP - 020	Tạo mới - Cần tạo lệnh cung ứng để bù số dư tồn kho dự kiến bị âm. Chỉ tạo khi Tạo kế hoạch là Không hoặc có nhu cầu mới trong hàng rào thời gian.
+MRP - 030	Giãn tiến độ - Lệnh cung ứng đã lên lịch đến hạn trước khi cần, nên lùi lịch lại hoặc dời nhu cầu sang ngày sớm hơn.
+MRP - 040	Đẩy nhanh - Lệnh cung ứng đã lên lịch đến hạn sau khi cần, nên dời lịch sang ngày sớm hơn hoặc dời nhu cầu sang ngày muộn hơn.
+MRP - 050	Hủy - Lệnh cung ứng đã lên lịch không còn cần thiết và nên xóa.
+MRP - 060	Phát hành đến hạn - Lệnh đã lên lịch cần được phát hành.
+MRP - 070	Phát hành quá hạn - Lệnh cung ứng chưa được phát hành khi đến hạn, cần phát hành/đẩy nhanh ngay hoặc dời nhu cầu sang ngày muộn hơn.
+MRP - 080	SL nhỏ hơn tối thiểu - Lệnh cung ứng tạo ra có số lượng nhỏ hơn mức tối thiểu trong dữ liệu hoạch định sản phẩm.
+MRP - 090	SL lớn hơn tối đa - Lệnh cung ứng tạo ra có số lượng lớn hơn mức tối đa trong dữ liệu hoạch định sản phẩm.
+MRP - 100	Quá hạn hàng rào thời gian - Có nhu cầu nguyên vật liệu chưa được đáp ứng trong hàng rào thời gian hoạch định của mặt hàng này. Hãy tự lập lịch và đẩy nhanh lệnh hoặc trì hoãn yêu cầu phát sinh nhu cầu đó.
+MRP - 110	Không tồn tại nhu cầu (No exists Dem)</value>
  </row>
  <row id="53009" trl="Y">
   <value column="Name" original="Manufacturing Order">Lệnh sản xuất</value>
