@@ -12,6 +12,9 @@ Gói Việt hóa toàn bộ giao diện và Từ điển ứng dụng (Applicati
 | `data/vi_VN/` | Thư mục chứa từng file `*_Trl_vi_VN.xml` riêng lẻ (dễ rà soát và mở Pull Request chỉnh sửa). |
 | `sql/01_enable_vi_VN.sql` | Script SQL (PostgreSQL) kích hoạt ngôn ngữ `vi_VN` (`IsSystemLanguage='Y'`, `IsLoginLocale='Y'`, định dạng ngày `dd/MM/yyyy`, dấu phẩy thập phân). |
 | `sql/02_vn_regions_2025.sql` | Script SQL (PostgreSQL) nạp **34 tỉnh/thành phố Việt Nam** sau sáp nhập theo Nghị quyết 202/2025/QH15 vào `C_Region` & `C_Region_Trl`. |
+| `sql/03_vn_address_format.sql` | Script SQL (PostgreSQL) thêm ô Tỉnh/Thành phố vào form nhập và dòng địa chỉ in của Việt Nam. |
+| `sql/04_vn_wards_2026.sql` | Script SQL (PostgreSQL) nạp **3.321 phường/xã/đặc khu** (dữ liệu đến 20/09/2026) kèm mã bưu chính vào `C_City`. Nguồn: [thanglequoc/vietnamese-provinces-database](https://github.com/thanglequoc/vietnamese-provinces-database) v5.2.0, giấy phép MIT (xem `THIRD-PARTY-NOTICES.md`). |
+| `data/gardenworld/vi_VN/` | Nhãn tiếng Việt cho mẫu in đơn hàng của doanh nghiệp demo **GardenWorld**. Không nằm trong `vi_VN.zip`. |
 | `properties/vtpassword_messages_vi.properties` | Thông báo quy tắc mật khẩu bằng tiếng Việt (đặt vào `org.adempiere.base/src/org/compiere/model/` nếu build từ mã nguồn). |
 | `GLOSSARY.md` | Bảng thuật ngữ chuẩn hóa EN → VI dùng xuyên suốt gói dịch. |
 | `tools/review.py` | Công cụ kiểm tra XML/placeholder, tra cứu thuật ngữ, xuất CSV đối chiếu EN–VI và đóng gói `vi_VN.zip`. |
@@ -40,9 +43,20 @@ Chọn **1 trong 2 cách**:
    - **Import Mode**: `Update` (hoặc `Merge`).
 4. Nhấn **Import** và chọn file `vi_VN.zip`.
 
-### Bước 4: (Tùy chọn) Nạp 34 tỉnh/thành phố Việt Nam
+### Bước 4: (Tùy chọn) Nạp tỉnh/thành phố, phường/xã và mẫu địa chỉ Việt Nam
+Sao lưu CSDL trước, rồi chạy **đúng thứ tự** (chạy lại nhiều lần vẫn an toàn):
 ```bash
 psql -U adempiere -d idempiere -f sql/02_vn_regions_2025.sql
+psql -U adempiere -d idempiere -f sql/03_vn_address_format.sql
+psql -U adempiere -d idempiere -f sql/04_vn_wards_2026.sql
+```
+- iDempiere không có ô phường/xã riêng nên phường/xã nằm ở ô **Thành phố**. Chọn tỉnh trước, rồi gõ tên phường/xã để hiện gợi ý.
+- Tên lưu dạng `Cầu Giấy (Phường)` vì iDempiere chỉ tìm theo phần đầu của tên.
+- Form địa chỉ không tự điền mã bưu chính.
+
+(Tùy chọn) Nạp nhãn mẫu in đơn hàng của GardenWorld, dừng server trước khi chạy:
+```bash
+sh $IDEMPIERE_HOME/utils/RUN_TrlImport.sh vi_VN /đường-dẫn-đầy-đủ/idempiere-vi_VN/data/gardenworld/vi_VN
 ```
 
 ### Bước 5: Đồng bộ thuật ngữ & làm mới bộ nhớ đệm

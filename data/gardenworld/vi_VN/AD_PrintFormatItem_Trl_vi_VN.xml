@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<idempiereTrl language="vi_VN" table="AD_PrintFormatItem">
+ <row id="620" trl="Y">
+  <value column="PrintName" original="Date Promised   :">Ngày giao :</value>
+ </row>
+ <row id="621" trl="Y">
+  <value column="PrintName" original="Customer No     :">Mã khách hàng :</value>
+ </row>
+ <row id="622" trl="Y">
+  <value column="PrintName" original="Reference No    :">Số tham chiếu :</value>
+ </row>
+ <row id="623" trl="Y">
+  <value column="PrintName" original="Order Reference :">Tham chiếu đơn :</value>
+ </row>
+ <row id="624" trl="Y">
+  <value column="PrintName" original="Sales Consultant        :">Nhân viên bán :</value>
+ </row>
+ <row id="647" trl="Y">
+  <value column="PrintName" original="Qty">SL</value>
+ </row>
+ <row id="648" trl="Y">
+  <value column="PrintName" original="UoM">ĐVT</value>
+ </row>
+ <row id="649" trl="Y">
+  <value column="PrintName" original="Description">Diễn giải</value>
+ </row>
+ <row id="650" trl="Y">
+  <value column="PrintName" original="List Price">Giá niêm yết</value>
+ </row>
+ <row id="651" trl="Y">
+  <value column="PrintName" original="Discount %">Chiết khấu %</value>
+ </row>
+ <row id="652" trl="Y">
+  <value column="PrintName" original="Unit Price">Đơn giá</value>
+ </row>
+ <row id="653" trl="Y">
+  <value column="PrintName" original="Line Net">Thành tiền</value>
+ </row>
+ <row id="654" trl="Y">
+  <value column="PrintName" original="Description">Mô tả</value>
+ </row>
+ <row id="655" trl="Y">
+  <value column="PrintName" original="Doc Note">Ghi chú</value>
+ </row>
+ <row id="656" trl="Y">
+  <value column="PrintName" original="Resource Description">Mô tả nguồn lực</value>
+ </row>
+</idempiereTrl>
