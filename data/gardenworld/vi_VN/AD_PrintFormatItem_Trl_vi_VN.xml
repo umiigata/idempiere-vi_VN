@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <idempiereTrl language="vi_VN" table="AD_PrintFormatItem">
  <row id="620" trl="Y">
-  <value column="PrintName" original="Date Promised   :">Ngày giao :</value>
+  <value column="PrintName" original="Date Promised&#9;:">Ngày hẹn giao	:</value>
  </row>
  <row id="621" trl="Y">
-  <value column="PrintName" original="Customer No     :">Mã khách hàng :</value>
+  <value column="PrintName" original="Customer No&#9;:">Mã khách hàng	:</value>
  </row>
  <row id="622" trl="Y">
-  <value column="PrintName" original="Reference No    :">Số tham chiếu :</value>
+  <value column="PrintName" original="Reference No&#9;:">Số tham chiếu	:</value>
  </row>
  <row id="623" trl="Y">
-  <value column="PrintName" original="Order Reference :">Tham chiếu đơn :</value>
+  <value column="PrintName" original="Order Reference&#9;:">Tham chiếu đơn	:</value>
  </row>
  <row id="624" trl="Y">
-  <value column="PrintName" original="Sales Consultant        :">Nhân viên bán :</value>
+  <value column="PrintName" original="Sales Consultant&#9;:">NV kinh doanh	:</value>
  </row>
  <row id="647" trl="Y">
   <value column="PrintName" original="Qty">SL</value>
@@ -37,12 +37,93 @@
   <value column="PrintName" original="Line Net">Thành tiền</value>
  </row>
  <row id="654" trl="Y">
-  <value column="PrintName" original="Description">Mô tả</value>
+  <value column="PrintName" original="Description">Diễn giải</value>
  </row>
  <row id="655" trl="Y">
-  <value column="PrintName" original="Doc Note">Ghi chú</value>
+  <value column="PrintName" original="Doc Note">Ghi chú CT</value>
  </row>
  <row id="656" trl="Y">
   <value column="PrintName" original="Resource Description">Mô tả nguồn lực</value>
+ </row>
+ <row id="685" trl="Y">
+  <value column="PrintName" original="Sales Order &#9;:">Đơn bán hàng	:</value>
+ </row>
+ <row id="687" trl="Y">
+  <value column="PrintName" original="Customer No&#9;:">Mã khách hàng	:</value>
+ </row>
+ <row id="688" trl="Y">
+  <value column="PrintName" original="Reference No&#9;:">Số tham chiếu	:</value>
+ </row>
+ <row id="689" trl="Y">
+  <value column="PrintName" original="Order Reference&#9;:">Tham chiếu đơn	:</value>
+ </row>
+ <row id="690" trl="Y">
+  <value column="PrintName" original="Sales Consultant&#9;:">NV kinh doanh	:</value>
+ </row>
+ <row id="713" trl="Y">
+  <value column="PrintName" original="Qty">SL</value>
+ </row>
+ <row id="714" trl="Y">
+  <value column="PrintName" original="UoM">ĐVT</value>
+ </row>
+ <row id="715" trl="Y">
+  <value column="PrintName" original="Description">Diễn giải</value>
+ </row>
+ <row id="716" trl="Y">
+  <value column="PrintName" original="List Price">Giá niêm yết</value>
+ </row>
+ <row id="717" trl="Y">
+  <value column="PrintName" original="Discount %">Chiết khấu %</value>
+ </row>
+ <row id="718" trl="Y">
+  <value column="PrintName" original="Unit Price">Đơn giá</value>
+ </row>
+ <row id="719" trl="Y">
+  <value column="PrintName" original="Line Net">Thành tiền</value>
+ </row>
+ <row id="720" trl="Y">
+  <value column="PrintName" original="Description">Diễn giải</value>
+ </row>
+ <row id="721" trl="Y">
+  <value column="PrintName" original="Doc Note">Ghi chú CT</value>
+ </row>
+ <row id="722" trl="Y">
+  <value column="PrintName" original="Resource Description">Mô tả nguồn lực</value>
+ </row>
+ <row id="749" trl="Y">
+  <value column="PrintName" original="Sales Order &#9;:">Đơn bán hàng	:</value>
+ </row>
+ <row id="751" trl="Y">
+  <value column="PrintName" original="Customer No&#9;:">Mã khách hàng	:</value>
+ </row>
+ <row id="752" trl="Y">
+  <value column="PrintName" original="Reference No&#9;:">Số tham chiếu	:</value>
+ </row>
+ <row id="753" trl="Y">
+  <value column="PrintName" original="Order Reference&#9;:">Tham chiếu đơn	:</value>
+ </row>
+ <row id="754" trl="Y">
+  <value column="PrintName" original="Warehouse  &#9;:">Kho giao nhận	:</value>
+ </row>
+ <row id="775" trl="Y">
+  <value column="PrintName" original="Qty">SL</value>
+ </row>
+ <row id="776" trl="Y">
+  <value column="PrintName" original="UoM">ĐVT</value>
+ </row>
+ <row id="777" trl="Y">
+  <value column="PrintName" original="Description">Diễn giải</value>
+ </row>
+ <row id="766" trl="Y">
+  <value column="PrintName" original="Locator">Vị trí kho</value>
+ </row>
+ <row id="1425" trl="Y">
+  <value column="PrintName" original="Backordered">Còn nợ giao</value>
+ </row>
+ <row id="778" trl="Y">
+  <value column="PrintName" original="Description">Diễn giải</value>
+ </row>
+ <row id="779" trl="Y">
+  <value column="PrintName" original="Doc Note">Ghi chú CT</value>
  </row>
 </idempiereTrl>
