@@ -84,4 +84,4 @@ python3 tools/review.py pack                   # Kiểm tra và đóng gói lạ
 
 ## Giấy phép
 
-Phát hành theo giấy phép **GNU General Public License v2.0 (GPL-2.0)** — xem [LICENSE](LICENSE).
+Phát hành theo giấy phép **GNU General Public License v2.0 (GPL-2.0)**, phiên bản 2 hoặc (tùy bạn chọn) bất kỳ phiên bản nào về sau — xem [LICENSE](LICENSE).
