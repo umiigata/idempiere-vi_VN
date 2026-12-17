@@ -1060,4 +1060,28 @@ Sử dụng '@TableName@' sẽ tự động đổi thành bảng hiện tại kh
   <value column="Help" original="The values of the actual Attribute Instances.">Giá trị của các bản thể thuộc tính thực tế.</value>
   <value column="Placeholder" original=""/>
  </row>
+ <row id="2871" trl="Y">
+  <value column="Name" original="Rate">Thuế suất</value>
+  <value column="Description" original="Rate or Tax or Exchange">Thuế suất tính theo phần trăm</value>
+  <value column="Help" original="The Rate indicates the percentage to be multiplied by the source to arrive at the tax or exchange amount.">Thuế suất cho biết phần trăm được nhân với giá trị tính thuế để ra tiền thuế. Ví dụ nhập 10 cho thuế 10%.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="54492" trl="Y">
+  <value column="Name" original="Rate">Thuế suất</value>
+  <value column="Description" original="Rate or Tax or Exchange">Thuế suất tính theo phần trăm</value>
+  <value column="Help" original="The Rate indicates the percentage to be multiplied by the source to arrive at the tax or exchange amount.">Thuế suất cho biết phần trăm được nhân với giá trị tính thuế để ra tiền thuế. Ví dụ nhập 10 cho thuế 10%.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="54518" trl="Y">
+  <value column="Name" original="Rate">Thuế suất</value>
+  <value column="Description" original="Rate or Tax or Exchange">Thuế suất tính theo phần trăm</value>
+  <value column="Help" original="The Rate indicates the percentage to be multiplied by the source to arrive at the tax or exchange amount.">Thuế suất cho biết phần trăm được nhân với giá trị tính thuế để ra tiền thuế. Ví dụ nhập 10 cho thuế 10%.</value>
+  <value column="Placeholder" original=""/>
+ </row>
+ <row id="207822" trl="Y">
+  <value column="Name" original="Rate">Thuế suất</value>
+  <value column="Description" original="Rate or Tax or Exchange">Thuế suất tính theo phần trăm</value>
+  <value column="Help" original="The Rate indicates the percentage to be multiplied by the source to arrive at the tax or exchange amount.">Thuế suất cho biết phần trăm được nhân với giá trị tính thuế để ra tiền thuế. Ví dụ nhập 10 cho thuế 10%.</value>
+  <value column="Placeholder" original=""/>
+ </row>
 </idempiereTrl>
